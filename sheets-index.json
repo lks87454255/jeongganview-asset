@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-28T22:37:36Z",
+  "generated": "2026-11-28T23:49:12Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -157,7 +157,7 @@
           "beat": "3/4",
           "rows": 12,
           "pages": 1,
-          "sha256": "c7e20b13f965f56c821c999cb1117ebb190cf00b26729de63890b02d19c78794",
+          "sha256": "4eaa50c048a11430ca48b47969b35f15811bc49b238eaabeb3fbd23a84c3a5b8",
           "status": "판독 초안(검수 전)",
           "source": "2권 15쪽"
         },
@@ -626,7 +626,7 @@
           "beat": "4/4",
           "rows": 16,
           "pages": 1,
-          "sha256": "62ddad6bd00dd70109659345d1cff695d45f05bea18b7be95717ea0d1f01c90c",
+          "sha256": "f5e8bb34adc3df5243fcfc08ceea78bd9c6b4a848c710c2ababfec850f807d35",
           "status": "판독 초안(검수 전)",
           "source": "2권 92쪽"
         },
@@ -1172,7 +1172,7 @@
           "beat": "4/4",
           "rows": 16,
           "pages": 2,
-          "sha256": "05cfb18793fc1d1a92dd6ba09e67dee64677dfbbde5f2ccd364b2415303b6d7b",
+          "sha256": "c915f23c38d8dd8cf79d231ec946caccad5047b88151e100975c0e085f4b7247",
           "status": "판독 초안(검수 전)",
           "source": "1권 90쪽"
         },
@@ -1620,7 +1620,7 @@
           "beat": "4/4",
           "rows": 16,
           "pages": 1,
-          "sha256": "607853545d001c3104175b84c9cc06d758618f9e0338e68988e78d47e25a2b92",
+          "sha256": "a4c0b38f21f116fb730b452864c627e562c9c24301033a84a470e523d3d97d42",
           "status": "판독 초안(검수 전)",
           "source": "2권 92쪽"
         },
@@ -1676,7 +1676,7 @@
           "beat": "3/4",
           "rows": 12,
           "pages": 2,
-          "sha256": "2ca8e307e0905084b070daf7cc1bdc6e566c393a374aa09b151ed6bceb7786c8",
+          "sha256": "0a10c43309dc65d37558f32fabce3fe8f193595d5cd66d8927e0f59f062157ca",
           "status": "판독 초안(검수 전)",
           "source": "2권 116쪽"
         },
@@ -1844,7 +1844,7 @@
           "beat": "4/4",
           "rows": 16,
           "pages": 1,
-          "sha256": "0f6e9b1902b14128f30be982e638f0a119fb04f04a0e9ea4c9f5c30ddb8d48fb",
+          "sha256": "3e9fe00ad501133f62e71aeb49d4b0d6271daae879a427592b20ade9e857fdd7",
           "status": "판독 초안(검수 전)",
           "source": "2권 92쪽"
         },
@@ -2334,7 +2334,7 @@
           "beat": "4/4",
           "rows": 12,
           "pages": 3,
-          "sha256": "fa61c7ee2e76c8261da6e467dd3f10451e9ee741250ecac7c4f43b87af02bfd1",
+          "sha256": "868ff19e5a9755bbe7090f0f66f5fc35a210d95e79bbe84449559d290e8997c0",
           "status": "판독 초안(검수 전)",
           "source": "2권 146쪽"
         }
@@ -2397,7 +2397,7 @@
           "beat": "4/4",
           "rows": 16,
           "pages": 2,
-          "sha256": "95a5329cb6fa606a0616dde898ae0744d91819fd8738cb870436a491b05f8058",
+          "sha256": "d668e1ece3b89642b23760d3b79ef81dfd20311eeb9097c5ace8750c9c19160f",
           "status": "판독 초안(검수 전)",
           "source": "2권 162쪽"
         },
@@ -2873,7 +2873,7 @@
           "beat": "정악",
           "rows": 8,
           "pages": 9,
-          "sha256": "9823e365056c136b931ac34e76aadc3d10f5578a7acb002aff7544ea8770b5fe",
+          "sha256": "3c5753e7bdbb163a0b672e05fc34fa0a99ae29be36cdd302728f8edbdc67a846",
           "status": "판독 초안(검수 전)",
           "source": "2권 205쪽"
         },
@@ -2911,11 +2911,11 @@
           "fileName": "대금산조 진양.csv",
           "path": "sheets/대금율보/csv/산조·시나위/대금산조 진양.csv",
           "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/sheets/%EB%8C%80%EA%B8%88%EC%9C%A8%EB%B3%B4/csv/%EC%82%B0%EC%A1%B0%C2%B7%EC%8B%9C%EB%82%98%EC%9C%84/%EB%8C%80%EA%B8%88%EC%82%B0%EC%A1%B0%20%EC%A7%84%EC%96%91.csv",
-          "sizeBytes": 3356,
+          "sizeBytes": 3386,
           "beat": "정악",
           "rows": 6,
           "pages": 3,
-          "sha256": "22183f1ba7d0644d6b67689e9bade254e2214b00280c63bfffd7aa3a659a9937",
+          "sha256": "c144afd6dae00b989c9ef0c685267d0286bc85d329d991125ad2f6f1ecfa6306",
           "status": "판독 초안(검수 전)",
           "source": "2권 198쪽"
         },
@@ -3027,7 +3027,7 @@
           "beat": "4/4",
           "rows": 16,
           "pages": 1,
-          "sha256": "ecb944e7a87e046642e18fbc5e85df7a85a58d37636456cc8a9b8cf413fc8b82",
+          "sha256": "a38f9174eb83126b325c76f1d8925d88e4a6f7f50b77041420dd2f41009c1adc",
           "status": "판독 초안(검수 전)",
           "source": "2권 156쪽"
         },
@@ -3352,11 +3352,11 @@
           "fileName": "염불승.csv",
           "path": "sheets/대금율보/csv/찬불가/염불승.csv",
           "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/sheets/%EB%8C%80%EA%B8%88%EC%9C%A8%EB%B3%B4/csv/%EC%B0%AC%EB%B6%88%EA%B0%80/%EC%97%BC%EB%B6%88%EC%8A%B9.csv",
-          "sizeBytes": 1349,
+          "sizeBytes": 1367,
           "beat": "4/4",
           "rows": 16,
           "pages": 1,
-          "sha256": "2dcde4b5fcbd64ebbc33593d1e8ac0e7149ddec5fb939769151e69dfe2be3064",
+          "sha256": "b286c9286aeac50fceaea0373cda5083495d2da154b342568fff9f6da8773de9",
           "status": "판독 초안(검수 전)",
           "source": "2권 72쪽"
         },
@@ -3370,7 +3370,7 @@
           "beat": "4/4",
           "rows": 16,
           "pages": 1,
-          "sha256": "4d1abb19830189c09953d8e0fbd30e044242b3b4a3e61fbbeb4342683ae0c3f0",
+          "sha256": "3867c8fbee223a6fee5b09279d491184e902cf1d3b312ce48254d244b9ecf889",
           "status": "판독 초안(검수 전)",
           "source": "2권 73쪽"
         },
@@ -3524,7 +3524,7 @@
           "beat": "4/4",
           "rows": 16,
           "pages": 1,
-          "sha256": "6f703feadd8caf3734db2e428572a8ab25f92a0ea0ea11b81362e2cc2fc6c2ab",
+          "sha256": "e3dabaa41db80a05ceda95dd152012166e7d1aa08d534f20b148d0ecd50233af",
           "status": "판독 초안(검수 전)",
           "source": "2권 229쪽"
         },
@@ -3650,7 +3650,7 @@
           "beat": "4/4",
           "rows": 16,
           "pages": 1,
-          "sha256": "a3b7c4a6da7189bfd9688e53893e3f274dd0b63c2104c93e6a530dcf89a9af25",
+          "sha256": "065ad270c7e26fecc6d014a6e3c06fc6d29de68b7fff9486f2a3e7054c686522",
           "status": "판독 초안(검수 전)",
           "source": "2권 59쪽"
         },
@@ -3846,7 +3846,7 @@
           "beat": "3/4",
           "rows": 12,
           "pages": 1,
-          "sha256": "daee481cf193571c3562298796b734341f4f9da485856dc69bfc3c3086a48b12",
+          "sha256": "e8aae34ea36643fc8173c765136e301c952dc18177987b8b2ecf7e949899b4b3",
           "status": "판독 초안(검수 전)",
           "source": "2권 43쪽"
         },
@@ -4308,7 +4308,7 @@
           "beat": "4/4",
           "rows": 16,
           "pages": 1,
-          "sha256": "b86a0ae904f7c2c3d276320e2005ceaad7afac564cdcf83a8d46fce9b4963a60",
+          "sha256": "c5b5e3071d050fd68e2339d2d1f2cf837ee84084ee353dadf188a753756aee79",
           "status": "판독 초안(검수 전)",
           "source": "2권 215쪽"
         },
@@ -4364,7 +4364,7 @@
           "beat": "3/4",
           "rows": 12,
           "pages": 1,
-          "sha256": "4557f42a6f5c60f8b14466e83d0bcb45e061826325e68a4ce8bd5b8816c53ea8",
+          "sha256": "e3035bffffc762e119b1f101bcb3921e1c704d8a527ffb16d8f30eab210af1c5",
           "status": "판독 초안(검수 전)",
           "source": "2권 28쪽"
         },
@@ -4448,7 +4448,7 @@
           "beat": "3/4",
           "rows": 12,
           "pages": 1,
-          "sha256": "37f8f3dd81ae4b6127826e5883ff81a365064260bf979f814e14c4ecd9174a39",
+          "sha256": "ac87e5f61f3283c6454991c97bf7b0decf7a8eccded99e801235b07fbb96e3b7",
           "status": "판독 초안(검수 전)",
           "source": "2권 214쪽"
         },
@@ -4560,7 +4560,7 @@
           "beat": "4/4",
           "rows": 16,
           "pages": 1,
-          "sha256": "e6fc527865e1515db19884bf4adfd0d65acdf7249ae7e4a3bcd662037669529e",
+          "sha256": "466f5e1c8b3c3d6a7a0b27610c3974fcb2f7ebeec15feef764ca69b5f4d30944",
           "status": "판독 초안(검수 전)",
           "source": "2권 221쪽"
         },
@@ -4658,7 +4658,7 @@
           "beat": "4/4",
           "rows": 24,
           "pages": 1,
-          "sha256": "979740ba95121d833e9f461e0b7b60404f88008ebef7be3c1d54ad088755f5ad",
+          "sha256": "4bff9642275f5b28069118c3613dd05f30d7fd444f9779e4b8f69fbc1fd91dae",
           "status": "판독 초안(검수 전)",
           "source": "1권 253쪽"
         },
@@ -5050,7 +5050,7 @@
           "beat": "4/4",
           "rows": 16,
           "pages": 1,
-          "sha256": "7ca91d5deaad2941366942b4cb1ca68df3c601934b2efc75b67120034aac54d6",
+          "sha256": "98e308b1bef2964d1f9dca914c406439c6e3b9c6577d2c3d944b838fa88150c9",
           "status": "판독 초안(검수 전)",
           "source": "2권 51쪽"
         },
@@ -5176,7 +5176,7 @@
           "beat": "3/4",
           "rows": 12,
           "pages": 2,
-          "sha256": "57535feb4245148bb0e1f7e6e7bbf83250853cb48b7b729f7105811acd7df873",
+          "sha256": "f85dcff4c8653549ecb92f960444a9ce42509ec797376b2e795d87dda44e88ef",
           "status": "판독 초안(검수 전)",
           "source": "2권 55쪽"
         },
@@ -5386,7 +5386,7 @@
           "beat": "3/4",
           "rows": 12,
           "pages": 1,
-          "sha256": "bd7f8043ea309c9a9c4fa4c62c1a5751e0f54e3557a66f496f02a7ee0de0bbe8",
+          "sha256": "463136b6a2ef7b3f04338c9e574e55247a1127615b5358183cb1d7f4ae37bab7",
           "status": "판독 초안(검수 전)",
           "source": "2권 214쪽"
         },
@@ -5575,7 +5575,7 @@
           "beat": "4/4",
           "rows": 16,
           "pages": 1,
-          "sha256": "f789ca26b435fa868472ded1c0e726d6762018aaf8a0a6d04554ade8a3c0f055",
+          "sha256": "53221abb2ec1aa199eab34ef07ed98aee1eb785dbd8c33ce635b21633b138a9f",
           "status": "판독 초안(검수 전)",
           "source": "2권 78쪽"
         },
@@ -5967,7 +5967,7 @@
           "beat": "3/4",
           "rows": 12,
           "pages": 2,
-          "sha256": "fc6ec342aea4e29e5b875cd22d064d439cb0570b6bd75e692f9c9efd3cbf8aa8",
+          "sha256": "ef154dd7249c2dd3598165bae8513775f8537f8f888c033bbe3b90e09664bfcd",
           "status": "판독 초안(검수 전)",
           "source": "1권 60쪽"
         },
@@ -6205,7 +6205,7 @@
           "beat": "4/4",
           "rows": 16,
           "pages": 2,
-          "sha256": "c3c5d56555da3c5a79be0e8367766df1747926fe7b026f5fb88152616d5df470",
+          "sha256": "a39225c2aab95681767725667c8181aed12c34a3a89f984b0d424a8ae7a68501",
           "status": "판독 초안(검수 전)",
           "source": "2권 65쪽"
         },
@@ -6261,7 +6261,7 @@
           "beat": "4/4",
           "rows": 16,
           "pages": 1,
-          "sha256": "ea431f6fb8253087db970c91859a59ee342942503c9959e19ab212d9c83eec6e",
+          "sha256": "226d52c7c0f25d241dab5688c3a842cc577c9b1224ff1f39295777f66b41a5ee",
           "status": "판독 초안(검수 전)",
           "source": "1권 86쪽"
         },
