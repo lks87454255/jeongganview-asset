@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-29T07:24:25Z",
+  "generated": "2026-11-29T07:33:40Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -3288,7 +3288,7 @@
             }
           ],
           "hasSync": true,
-          "syncDurationSec": 368
+          "syncDurationSec": 326
         },
         {
           "name": "청성곡-하진규",
