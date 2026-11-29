@@ -94,6 +94,24 @@ def find_blocks(S):
             pitch = abs(lines[0][1] - lines[-1][1]) / (lines[-1][0] - lines[0][0])
             while lines[0][0] > 1 and lines[0][1] + pitch < MARGIN_X:
                 lines.insert(0, (lines[0][0] - 1, lines[0][1] + pitch))
+            # 머리 숫자 대신 다른 표시(p93 2줄 '. .')가 찍힌 줄: 앞뒤 번호 사이를 간격으로 채움 (2026-11-29)
+            filled = [lines[0]]
+            for n, x in lines[1:]:
+                pn, px = filled[-1]
+                for k in range(pn + 1, n):
+                    filled.append((k, px + (x - px) * (k - pn) / (n - pn)))
+                filled.append((n, x))
+            lines = filled
+        # 머리 번호 오른쪽에 번호 없는 율명 줄(p103·104 '후렴' 두 줄)이 있으면 앞 줄로 넣고 번호를 다시 매김 (2026-11-29)
+        if len(lines) > 1:
+            def has_yul(x):
+                return any(s["font"].startswith(YUL_FONT) and abs(s["xc"] - x) < pitch * 0.3 and top < s["yc"] < bottom
+                           for s in S)
+            while lines[0][1] + pitch < MARGIN_X and has_yul(lines[0][1] + pitch):
+                lines.insert(0, (lines[0][0] - 1, lines[0][1] + pitch))
+            if lines[0][0] < 1:
+                d0 = 1 - lines[0][0]
+                lines = [(n + d0, x) for n, x in lines]
         blocks.append(dict(lines=lines, rows=[r["yc"] for r in rows], top=top))
     return blocks
 
