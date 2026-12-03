@@ -59,12 +59,12 @@
     "2": [
       {
         "gridId": 1,
-        "cols": 5,
+        "cols": 4,
         "rows": 12,
         "columnConfigs": [
           {
             "colIndex": 1,
-            "startRow": 10,
+            "startRow": 1,
             "endRow": 12
           },
           {
@@ -81,16 +81,11 @@
             "colIndex": 4,
             "startRow": 1,
             "endRow": 12
-          },
-          {
-            "colIndex": 5,
-            "startRow": 1,
-            "endRow": 12
           }
         ],
-        "x": 0.063,
+        "x": 0.2445,
         "y": 0.0832,
-        "width": 0.9076,
+        "width": 0.7261,
         "height": 0.8954,
         "title": "Arirang & Amazing grace"
       }

@@ -1,7 +1,7 @@
 {
  "version": 1,
  "pdf": "book/산조/Arirang & Amazing grace.pdf",
- "note": "음원: Arirang_Amazing_grace.mp3 — Arirang & Amazing grace.mp3 그대로(G장조, 다시 인코딩하지 않음). 앵커 = 정간마다. 두 음원 크로마를 합쳐(반음 맞춤·시간차 0.65초) 정간보 율명 차례와 구간 DP 로 맞댐, 간주(①쪽 끝 ~ ②쪽 1열 10행)는 기다림. scripts/make_amazing_arirang.py sync",
+ "note": "음원: Arirang_Amazing_grace.mp3 — Arirang & Amazing grace.mp3 그대로(G장조, 다시 인코딩하지 않음). 앵커 = 정간마다. 두 음원 크로마를 합쳐(반음 맞춤·시간차 0.65초) 정간보 율명 차례와 구간 DP 로 맞댐, 간주(①쪽 8열 9행 끝 ~ 10행)는 기다림. scripts/make_amazing_arirang.py sync",
  "tracks": [
   {
    "clipid": "asset:sync-audio/Arirang_Amazing_grace.mp3",
@@ -688,381 +688,360 @@
      "row": 9.0
     },
     {
-     "t": 117900,
-     "page": 1,
-     "grid": 1,
-     "col": 8,
-     "row": 10.0
-    },
-    {
-     "t": 119000,
-     "page": 1,
-     "grid": 1,
-     "col": 8,
-     "row": 11.0
-    },
-    {
-     "t": 120000,
-     "page": 1,
-     "grid": 1,
-     "col": 8,
-     "row": 12.0
-    },
-    {
      "t": 139000,
-     "page": 2,
+     "page": 1,
      "grid": 1,
-     "col": 1,
+     "col": 8,
      "row": 9.0
     },
     {
      "t": 139900,
-     "page": 2,
+     "page": 1,
      "grid": 1,
-     "col": 1,
+     "col": 8,
      "row": 10.0
     },
     {
      "t": 140800,
-     "page": 2,
+     "page": 1,
      "grid": 1,
-     "col": 1,
+     "col": 8,
      "row": 11.0
     },
     {
      "t": 141700,
      "page": 2,
      "grid": 1,
-     "col": 2,
+     "col": 1,
      "row": 0.0
     },
     {
      "t": 142600,
      "page": 2,
      "grid": 1,
-     "col": 2,
+     "col": 1,
      "row": 1.0
     },
     {
      "t": 143500,
      "page": 2,
      "grid": 1,
-     "col": 2,
+     "col": 1,
      "row": 2.0
     },
     {
      "t": 144500,
      "page": 2,
      "grid": 1,
-     "col": 2,
+     "col": 1,
      "row": 3.0
     },
     {
      "t": 145400,
      "page": 2,
      "grid": 1,
-     "col": 2,
+     "col": 1,
      "row": 4.0
     },
     {
      "t": 146300,
      "page": 2,
      "grid": 1,
-     "col": 2,
+     "col": 1,
      "row": 5.0
     },
     {
      "t": 147300,
      "page": 2,
      "grid": 1,
-     "col": 2,
+     "col": 1,
      "row": 6.0
     },
     {
      "t": 148200,
      "page": 2,
      "grid": 1,
-     "col": 2,
+     "col": 1,
      "row": 7.0
     },
     {
      "t": 149100,
      "page": 2,
      "grid": 1,
-     "col": 2,
+     "col": 1,
      "row": 8.0
     },
     {
      "t": 150100,
      "page": 2,
      "grid": 1,
-     "col": 2,
+     "col": 1,
      "row": 9.0
     },
     {
      "t": 151000,
      "page": 2,
      "grid": 1,
-     "col": 2,
+     "col": 1,
      "row": 10.0
     },
     {
      "t": 151900,
      "page": 2,
      "grid": 1,
-     "col": 2,
+     "col": 1,
      "row": 11.0
     },
     {
      "t": 152800,
      "page": 2,
      "grid": 1,
-     "col": 3,
+     "col": 2,
      "row": 0.0
     },
     {
      "t": 153700,
      "page": 2,
      "grid": 1,
-     "col": 3,
+     "col": 2,
      "row": 1.0
     },
     {
      "t": 154600,
      "page": 2,
      "grid": 1,
-     "col": 3,
+     "col": 2,
      "row": 2.0
     },
     {
      "t": 155600,
      "page": 2,
      "grid": 1,
-     "col": 3,
+     "col": 2,
      "row": 3.0
     },
     {
      "t": 156500,
      "page": 2,
      "grid": 1,
-     "col": 3,
+     "col": 2,
      "row": 4.0
     },
     {
      "t": 157500,
      "page": 2,
      "grid": 1,
-     "col": 3,
+     "col": 2,
      "row": 5.0
     },
     {
      "t": 158500,
      "page": 2,
      "grid": 1,
-     "col": 3,
+     "col": 2,
      "row": 6.0
     },
     {
      "t": 159500,
      "page": 2,
      "grid": 1,
-     "col": 3,
+     "col": 2,
      "row": 7.0
     },
     {
      "t": 160400,
      "page": 2,
      "grid": 1,
-     "col": 3,
+     "col": 2,
      "row": 8.0
     },
     {
      "t": 161300,
      "page": 2,
      "grid": 1,
-     "col": 3,
+     "col": 2,
      "row": 9.0
     },
     {
      "t": 162200,
      "page": 2,
      "grid": 1,
-     "col": 3,
+     "col": 2,
      "row": 10.0
     },
     {
      "t": 163100,
      "page": 2,
      "grid": 1,
-     "col": 3,
+     "col": 2,
      "row": 11.0
     },
     {
      "t": 164000,
      "page": 2,
      "grid": 1,
-     "col": 4,
+     "col": 3,
      "row": 0.0
     },
     {
      "t": 164900,
      "page": 2,
      "grid": 1,
-     "col": 4,
+     "col": 3,
      "row": 1.0
     },
     {
      "t": 165800,
      "page": 2,
      "grid": 1,
-     "col": 4,
+     "col": 3,
      "row": 2.0
     },
     {
      "t": 166600,
      "page": 2,
      "grid": 1,
-     "col": 4,
+     "col": 3,
      "row": 3.0
     },
     {
      "t": 167500,
      "page": 2,
      "grid": 1,
-     "col": 4,
+     "col": 3,
      "row": 4.0
     },
     {
      "t": 168400,
      "page": 2,
      "grid": 1,
-     "col": 4,
+     "col": 3,
      "row": 5.0
     },
     {
      "t": 169200,
      "page": 2,
      "grid": 1,
-     "col": 4,
+     "col": 3,
      "row": 6.0
     },
     {
      "t": 170100,
      "page": 2,
      "grid": 1,
-     "col": 4,
+     "col": 3,
      "row": 7.0
     },
     {
      "t": 171000,
      "page": 2,
      "grid": 1,
-     "col": 4,
+     "col": 3,
      "row": 8.0
     },
     {
      "t": 171900,
      "page": 2,
      "grid": 1,
-     "col": 4,
+     "col": 3,
      "row": 9.0
     },
     {
      "t": 172800,
      "page": 2,
      "grid": 1,
-     "col": 4,
+     "col": 3,
      "row": 10.0
     },
     {
      "t": 173700,
      "page": 2,
      "grid": 1,
-     "col": 4,
+     "col": 3,
      "row": 11.0
     },
     {
      "t": 174600,
      "page": 2,
      "grid": 1,
-     "col": 5,
+     "col": 4,
      "row": 0.0
     },
     {
      "t": 175500,
      "page": 2,
      "grid": 1,
-     "col": 5,
+     "col": 4,
      "row": 1.0
     },
     {
      "t": 176400,
      "page": 2,
      "grid": 1,
-     "col": 5,
+     "col": 4,
      "row": 2.0
     },
     {
      "t": 177300,
      "page": 2,
      "grid": 1,
-     "col": 5,
+     "col": 4,
      "row": 3.0
     },
     {
      "t": 178100,
      "page": 2,
      "grid": 1,
-     "col": 5,
+     "col": 4,
      "row": 4.0
     },
     {
      "t": 179000,
      "page": 2,
      "grid": 1,
-     "col": 5,
+     "col": 4,
      "row": 5.0
     },
     {
      "t": 179900,
      "page": 2,
      "grid": 1,
-     "col": 5,
+     "col": 4,
      "row": 6.0
     },
     {
      "t": 180800,
      "page": 2,
      "grid": 1,
-     "col": 5,
+     "col": 4,
      "row": 7.0
     },
     {
      "t": 181700,
      "page": 2,
      "grid": 1,
-     "col": 5,
+     "col": 4,
      "row": 8.0
     },
     {
      "t": 182600,
      "page": 2,
      "grid": 1,
-     "col": 5,
+     "col": 4,
      "row": 9.0
     },
     {
      "t": 183500,
      "page": 2,
      "grid": 1,
-     "col": 5,
+     "col": 4,
      "row": 10.0
     },
     {
      "t": 184400,
      "page": 2,
      "grid": 1,
-     "col": 5,
+     "col": 4,
      "row": 11.0
     },
     {
@@ -1331,7 +1310,7 @@
      31700
     ],
     [
-     120000,
+     116800,
      139000
     ],
     [
