@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-03T14:35:03Z",
+  "generated": "2026-12-03T14:37:12Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -3316,7 +3316,7 @@
           "fileName": "Arirang & Amazing grace.pdf",
           "path": "book/산조/Arirang & Amazing grace.pdf",
           "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/%EC%82%B0%EC%A1%B0/Arirang%20%26%20Amazing%20grace.pdf",
-          "sizeBytes": 140613,
+          "sizeBytes": 139754,
           "pageCount": 3,
           "songs": [
             {
@@ -3364,7 +3364,7 @@
           "fileName": "아리랑 & 어메이징 그레이스.pdf",
           "path": "book/산조/아리랑 & 어메이징 그레이스.pdf",
           "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/%EC%82%B0%EC%A1%B0/%EC%95%84%EB%A6%AC%EB%9E%91%20%26%20%EC%96%B4%EB%A9%94%EC%9D%B4%EC%A7%95%20%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%8A%A4.pdf",
-          "sizeBytes": 144804,
+          "sizeBytes": 143747,
           "pageCount": 3,
           "songs": [
             {
