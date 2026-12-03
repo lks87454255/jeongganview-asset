@@ -1,7 +1,7 @@
 {
  "version": 1,
  "pdf": "book/산조/Arirang & Amazing grace.pdf",
- "note": "음원: Arirang_Amazing_grace.mp3 — Arirang & Amazing grace.mp3 그대로(G장조, 다시 인코딩하지 않음). 앵커 = 정간마다. 두 음원 크로마를 합쳐(반음 맞춤·시간차 0.65초) 정간보 율명 차례와 구간 DP 로 맞댐, 간주(①쪽 8열 9행 끝 ~ 10행)는 기다림. scripts/make_amazing_arirang.py sync",
+ "note": "음원: Arirang_Amazing_grace.mp3 — Arirang & Amazing grace.mp3 그대로(G장조, 다시 인코딩하지 않음). 앵커 = 정간마다. 두 음원 크로마를 합쳐(반음 맞춤·시간차 0.65초) 정간보 율명 차례와 구간 DP 로 맞댐, 간주는 ①쪽 8열 4마디(10행 끝)에서 기다림. scripts/make_amazing_arirang.py sync",
  "tracks": [
   {
    "clipid": "asset:sync-audio/Arirang_Amazing_grace.mp3",
@@ -688,11 +688,11 @@
      "row": 9.0
     },
     {
-     "t": 139000,
+     "t": 117700,
      "page": 1,
      "grid": 1,
      "col": 8,
-     "row": 9.0
+     "row": 10.0
     },
     {
      "t": 139900,
@@ -1310,8 +1310,8 @@
      31700
     ],
     [
-     116800,
-     139000
+     117700,
+     139900
     ],
     [
      217300,
