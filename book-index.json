@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-04T21:35:16Z",
+  "generated": "2026-12-04T21:40:43Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -167,6 +167,38 @@
           ],
           "hasSync": true,
           "syncDurationSec": 292
+        },
+        {
+          "name": "아리랑 & 어메이징 그레이스-크리스탈",
+          "fileName": "아리랑 & 어메이징 그레이스-크리스탈.pdf",
+          "path": "book/AI 음원/아리랑 & 어메이징 그레이스-크리스탈.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EC%95%84%EB%A6%AC%EB%9E%91%20%26%20%EC%96%B4%EB%A9%94%EC%9D%B4%EC%A7%95%20%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%8A%A4-%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%83%88.pdf",
+          "sizeBytes": 135592,
+          "pageCount": 3,
+          "songs": [
+            {
+              "title": "아리랑 & 어메이징 그레이스-크리스탈",
+              "page": 1
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 171
+        },
+        {
+          "name": "아리랑 & 어메이징 그레이스-팡팡",
+          "fileName": "아리랑 & 어메이징 그레이스-팡팡.pdf",
+          "path": "book/AI 음원/아리랑 & 어메이징 그레이스-팡팡.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EC%95%84%EB%A6%AC%EB%9E%91%20%26%20%EC%96%B4%EB%A9%94%EC%9D%B4%EC%A7%95%20%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%8A%A4-%ED%8C%A1%ED%8C%A1.pdf",
+          "sizeBytes": 296085,
+          "pageCount": 11,
+          "songs": [
+            {
+              "title": "아리랑 & 어메이징 그레이스-팡팡",
+              "page": 1
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 321
         },
         {
           "name": "아리랑 & 어메이징 그레이스",
@@ -3374,38 +3406,6 @@
           ],
           "hasSync": true,
           "syncDurationSec": 496
-        },
-        {
-          "name": "아리랑 & 어메이징 그레이스-크리스탈",
-          "fileName": "아리랑 & 어메이징 그레이스-크리스탈.pdf",
-          "path": "book/산조/아리랑 & 어메이징 그레이스-크리스탈.pdf",
-          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/%EC%82%B0%EC%A1%B0/%EC%95%84%EB%A6%AC%EB%9E%91%20%26%20%EC%96%B4%EB%A9%94%EC%9D%B4%EC%A7%95%20%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%8A%A4-%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%83%88.pdf",
-          "sizeBytes": 135592,
-          "pageCount": 3,
-          "songs": [
-            {
-              "title": "아리랑 & 어메이징 그레이스-크리스탈",
-              "page": 1
-            }
-          ],
-          "hasSync": true,
-          "syncDurationSec": 171
-        },
-        {
-          "name": "아리랑 & 어메이징 그레이스-팡팡",
-          "fileName": "아리랑 & 어메이징 그레이스-팡팡.pdf",
-          "path": "book/산조/아리랑 & 어메이징 그레이스-팡팡.pdf",
-          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/%EC%82%B0%EC%A1%B0/%EC%95%84%EB%A6%AC%EB%9E%91%20%26%20%EC%96%B4%EB%A9%94%EC%9D%B4%EC%A7%95%20%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%8A%A4-%ED%8C%A1%ED%8C%A1.pdf",
-          "sizeBytes": 296085,
-          "pageCount": 11,
-          "songs": [
-            {
-              "title": "아리랑 & 어메이징 그레이스-팡팡",
-              "page": 1
-            }
-          ],
-          "hasSync": true,
-          "syncDurationSec": 321
         },
         {
           "name": "춤산조",
