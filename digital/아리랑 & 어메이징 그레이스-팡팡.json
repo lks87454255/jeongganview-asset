@@ -5,7 +5,7 @@
  "fonts": "noto",
  "page_label": "song",
  "uniform_max_pt": 28.0,
- "note": "신나는 팝 편곡 음원 카드 — 악보는 아리랑 & 어메이징 그레이스 와 같다(같은 곡 데이터를 복사, scripts/arrange_amazing_pop.py data). 음원 아리랑_어메이징_그레이스_팡팡_Gb_v1.m4a. 원본 악보 메모: 어메이징 그레이스 + 아리랑(산조대금, 원본 G♭ · 3/4 · 6관청) — 음원 아리랑 & 어메이징 그레이스.mp3(G♭장조). 원본: docs/발표곡/KakaoTalk_Photo_2026-12-03-21-58-29 002·003·001.jpeg(①②③쪽). ①쪽 아리랑 → 어메이징(원본 9열 간주 칸 지움), ②·③쪽 어메이징 | 아리랑 두 열 한 쌍(동시에 연주, 그리드 한 열), ③쪽 끝 쌍은 둘째 쌍 되풀이. 율명은 원본 그대로, 헤더 조·코드만 음원 조. scripts/make_amazing_arirang.py",
+ "note": "신나는 팝 편곡 음원 카드(4·5쪽 = 2·3쪽 온음 위 A♭ 되풀이) — 악보는 아리랑 & 어메이징 그레이스 와 같다(같은 곡 데이터를 복사, scripts/arrange_amazing_pop.py data). 음원 아리랑_어메이징_그레이스_팡팡_Gb_v3.m4a. 원본 악보 메모: 어메이징 그레이스 + 아리랑(산조대금, 원본 G♭ · 3/4 · 6관청) — 음원 아리랑 & 어메이징 그레이스.mp3(G♭장조). 원본: docs/발표곡/KakaoTalk_Photo_2026-12-03-21-58-29 002·003·001.jpeg(①②③쪽). ①쪽 아리랑 → 어메이징(원본 9열 간주 칸 지움), ②·③쪽 어메이징 | 아리랑 두 열 한 쌍(동시에 연주, 그리드 한 열), ③쪽 끝 쌍은 둘째 쌍 되풀이. 율명은 원본 그대로, 헤더 조·코드만 음원 조. scripts/make_amazing_arirang.py",
  "songs": [
   {
    "title": "아리랑 & 어메이징 그레이스-팡팡",
@@ -806,6 +806,28 @@
      "size_pt": 8.5,
      "align": "center",
      "chord": true
+    },
+    {
+     "t": "C♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.5,
+     "y": 422.5,
+     "size": 10.0,
+     "size_pt": 10.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.5,
+     "y": 610.75,
+     "size": 10.0,
+     "size_pt": 10.0,
+     "align": "center",
+     "chord": true
     }
    ],
    "blocks": [
@@ -873,6 +895,533 @@
       "1": "淋|ㅡ|淋|淋|㴌|汰|㴌|汰/㴌|潢/南|林|ㅡ|ㅡ",
       "2": "潢|ㅡ/汰|潢/汰|㴌/汰|潢/南|林/南|潢|ㅡ/汰|潢|潢|ㅡ|ㅡ",
       "3": "潢|ㅡ/汰|潢/汰|㴌/汰|潢/南|林/南|潢|ㅡ/汰|潢|潢|ㅡ|ㅡ"
+     },
+     "pad_cols": [
+      [
+       17.5,
+       133.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kind": "jeonggan",
+   "px": [
+    595,
+    841
+   ],
+   "rect": [
+    0,
+    0,
+    595.0,
+    841.0
+   ],
+   "size": [
+    595.0,
+    841.0
+   ],
+   "janggu": [],
+   "songs": [
+    {
+     "ids": [
+      1
+     ],
+     "title": null,
+     "name": "아리랑 & 어메이징 그레이스-팡팡"
+    }
+   ],
+   "outline_pt": 1.1,
+   "uniform_size": true,
+   "texts": [
+    {
+     "t": "아리랑 & 어메이징 그레이스-팡팡",
+     "dir": "h",
+     "font": "kob",
+     "x": 297.5,
+     "y": 0,
+     "size": 18,
+     "size_pt": 18.0,
+     "align": "center",
+     "header_of": 1,
+     "dy_pt": 17.0
+    },
+    {
+     "t": "산조대금 A♭ · 온음 위",
+     "dir": "h",
+     "font": "ko",
+     "x": 572,
+     "y": 0,
+     "size": 11,
+     "size_pt": 11.0,
+     "align": "right",
+     "header_of": 1,
+     "dy_pt": 8.0
+    },
+    {
+     "t": "3/4",
+     "dir": "h",
+     "font": "ko",
+     "x": 572,
+     "y": 0,
+     "size": 11,
+     "size_pt": 11.0,
+     "align": "right",
+     "header_of": 1,
+     "dy_pt": 27.0
+    },
+    {
+     "t": "어메이징   아리랑",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.5,
+     "y": 0,
+     "size": 8,
+     "size_pt": 8.0,
+     "align": "center",
+     "header_of": 1,
+     "dy_pt": 46.0
+    },
+    {
+     "t": "어메이징   아리랑",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.5,
+     "y": 0,
+     "size": 8,
+     "size_pt": 8.0,
+     "align": "center",
+     "header_of": 1,
+     "dy_pt": 46.0
+    },
+    {
+     "t": "어메이징   아리랑",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.5,
+     "y": 0,
+     "size": 8,
+     "size_pt": 8.0,
+     "align": "center",
+     "header_of": 1,
+     "dy_pt": 46.0
+    },
+    {
+     "t": "어메이징   아리랑",
+     "dir": "h",
+     "font": "ko",
+     "x": 75.5,
+     "y": 0,
+     "size": 8,
+     "size_pt": 8.0,
+     "align": "center",
+     "header_of": 1,
+     "dy_pt": 46.0
+    },
+    {
+     "t": "Fm",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.5,
+     "y": 422.5,
+     "size": 8.5,
+     "size_pt": 8.5,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.5,
+     "y": 610.75,
+     "size": 10.0,
+     "size_pt": 10.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Fm",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.5,
+     "y": 234.25,
+     "size": 8.5,
+     "size_pt": 8.5,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.5,
+     "y": 422.5,
+     "size": 10.0,
+     "size_pt": 10.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Fm",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.5,
+     "y": 422.5,
+     "size": 8.5,
+     "size_pt": 8.5,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.5,
+     "y": 610.75,
+     "size": 10.0,
+     "size_pt": 10.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Fm",
+     "dir": "h",
+     "font": "ko",
+     "x": 145.5,
+     "y": 234.25,
+     "size": 8.5,
+     "size_pt": 8.5,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.5,
+     "y": 46.0,
+     "size": 10,
+     "size_pt": 10.0,
+     "align": "center",
+     "chord": true
+    }
+   ],
+   "blocks": [
+    {
+     "gridId": 1,
+     "cols": [
+      [
+       437.5,
+       553.5
+      ],
+      [
+       297.5,
+       413.5
+      ],
+      [
+       157.5,
+       273.5
+      ],
+      [
+       17.5,
+       133.5
+      ]
+     ],
+     "rows": [
+      44.0,
+      106.75,
+      169.5,
+      232.25,
+      295.0,
+      357.75,
+      420.5,
+      483.25,
+      546.0,
+      608.75,
+      671.5,
+      734.25,
+      797.0
+     ],
+     "columnConfigs": [
+      {
+       "colIndex": 1,
+       "startRow": 1,
+       "endRow": 12
+      },
+      {
+       "colIndex": 2,
+       "startRow": 1,
+       "endRow": 12
+      },
+      {
+       "colIndex": 3,
+       "startRow": 1,
+       "endRow": 12
+      },
+      {
+       "colIndex": 4,
+       "startRow": 1,
+       "endRow": 12
+      }
+     ],
+     "measures": [
+      3,
+      6,
+      9
+     ],
+     "breaths": {},
+     "ticks": {},
+     "cells": [
+      "汰|ㅡ|㶋/汰|㶋|ㅡ|㴌|汰|ㅡ|應|南|ㅡ|南",
+      "汰|ㅡ|㶋/汰|㶋|ㅡ|㴌/㶋|湳|ㅡ|ㅡ|ㅡ|ㅡ|㶋",
+      "湳|ㅡ/㶋|湳/㶋|汰|ㅡ|南|應|ㅡ|汰/應|南|ㅡ|南",
+      "汰|ㅡ|㶋/汰|㶋|ㅡ|㴌|汰|ㅡ|ㅡ|ㅡ|ㅡ|△"
+     ],
+     "pairs": {
+      "1": "南|ㅡ/應|南/應|汰|ㅡ/㴌|汰/㴌|㶋|㴌/汰|應|南|ㅡ|ㅡ",
+      "2": "汰|ㅡ/㴌|汰/㴌|㶋/㴌|汰/應|南/應|汰|ㅡ/㴌|汰|汰|ㅡ|ㅡ",
+      "3": "湳|ㅡ|湳|湳|㶋|㴌|㶋|㴌/㶋|汰/應|南|ㅡ|ㅡ",
+      "4": "汰|ㅡ/㴌|汰/㴌|㶋/㴌|汰/應|南/應|汰|ㅡ/㴌|汰|汰|ㅡ|ㅡ"
+     }
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kind": "jeonggan",
+   "px": [
+    595,
+    841
+   ],
+   "rect": [
+    0,
+    0,
+    595.0,
+    841.0
+   ],
+   "size": [
+    595.0,
+    841.0
+   ],
+   "janggu": [],
+   "songs": [
+    {
+     "ids": [
+      1
+     ],
+     "title": null,
+     "name": "아리랑 & 어메이징 그레이스-팡팡"
+    }
+   ],
+   "outline_pt": 1.1,
+   "uniform_size": true,
+   "texts": [
+    {
+     "t": "아리랑 & 어메이징 그레이스-팡팡",
+     "dir": "h",
+     "font": "kob",
+     "x": 297.5,
+     "y": 0,
+     "size": 18,
+     "size_pt": 18.0,
+     "align": "center",
+     "header_of": 1,
+     "dy_pt": 17.0
+    },
+    {
+     "t": "산조대금 A♭ · 온음 위",
+     "dir": "h",
+     "font": "ko",
+     "x": 572,
+     "y": 0,
+     "size": 11,
+     "size_pt": 11.0,
+     "align": "right",
+     "header_of": 1,
+     "dy_pt": 8.0
+    },
+    {
+     "t": "3/4",
+     "dir": "h",
+     "font": "ko",
+     "x": 572,
+     "y": 0,
+     "size": 11,
+     "size_pt": 11.0,
+     "align": "right",
+     "header_of": 1,
+     "dy_pt": 27.0
+    },
+    {
+     "t": "어메이징   아리랑",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.5,
+     "y": 0,
+     "size": 8,
+     "size_pt": 8.0,
+     "align": "center",
+     "header_of": 1,
+     "dy_pt": 46.0
+    },
+    {
+     "t": "어메이징   아리랑",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.5,
+     "y": 0,
+     "size": 8,
+     "size_pt": 8.0,
+     "align": "center",
+     "header_of": 1,
+     "dy_pt": 46.0
+    },
+    {
+     "t": "어메이징   아리랑",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.5,
+     "y": 0,
+     "size": 8,
+     "size_pt": 8.0,
+     "align": "center",
+     "header_of": 1,
+     "dy_pt": 46.0
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.5,
+     "y": 46.0,
+     "size": 10.0,
+     "size_pt": 10.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Fm",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.5,
+     "y": 422.5,
+     "size": 8.5,
+     "size_pt": 8.5,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.5,
+     "y": 610.75,
+     "size": 10.0,
+     "size_pt": 10.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Fm",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.5,
+     "y": 234.25,
+     "size": 8.5,
+     "size_pt": 8.5,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.5,
+     "y": 610.75,
+     "size": 10.0,
+     "size_pt": 10.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Fm",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.5,
+     "y": 234.25,
+     "size": 8.5,
+     "size_pt": 8.5,
+     "align": "center",
+     "chord": true
+    }
+   ],
+   "blocks": [
+    {
+     "gridId": 1,
+     "cols": [
+      [
+       437.5,
+       553.5
+      ],
+      [
+       297.5,
+       413.5
+      ],
+      [
+       157.5,
+       273.5
+      ]
+     ],
+     "rows": [
+      44.0,
+      106.75,
+      169.5,
+      232.25,
+      295.0,
+      357.75,
+      420.5,
+      483.25,
+      546.0,
+      608.75,
+      671.5,
+      734.25,
+      797.0
+     ],
+     "columnConfigs": [
+      {
+       "colIndex": 1,
+       "startRow": 1,
+       "endRow": 12
+      },
+      {
+       "colIndex": 2,
+       "startRow": 1,
+       "endRow": 12
+      },
+      {
+       "colIndex": 3,
+       "startRow": 1,
+       "endRow": 12
+      }
+     ],
+     "measures": [
+      3,
+      6,
+      9
+     ],
+     "breaths": {},
+     "ticks": {},
+     "cells": [
+      "湳|ㅡ/㶋|湳/㶋|汰|ㅡ|南|應|ㅡ|汰/應|南|ㅡ|南",
+      "汰|ㅡ|㶋/汰|㶋|ㅡ|㴌|汰|ㅡ|ㅡ|ㅡ|ㅡ|南",
+      "汰|ㅡ|㶋/汰|㶋|ㅡ|㴌|汰|ㅡ|ㅡ|ㅡ|ㅡ|△"
+     ],
+     "pairs": {
+      "1": "湳|ㅡ|湳|湳|㶋|㴌|㶋|㴌/㶋|汰/應|南|ㅡ|ㅡ",
+      "2": "汰|ㅡ/㴌|汰/㴌|㶋/㴌|汰/應|南/應|汰|ㅡ/㴌|汰|汰|ㅡ|ㅡ",
+      "3": "汰|ㅡ/㴌|汰/㴌|㶋/㴌|汰/應|南/應|汰|ㅡ/㴌|汰|汰|ㅡ|ㅡ"
      },
      "pad_cols": [
       [
