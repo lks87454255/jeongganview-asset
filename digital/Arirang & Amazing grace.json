@@ -1,11 +1,11 @@
 {
  "title": "Arirang & Amazing grace",
- "book": "산조",
+ "book": "AI 음원",
  "source_pdf": "digital/민요-빈쪽.pdf",
  "fonts": "noto",
  "page_label": "song",
  "uniform_max_pt": 28.0,
- "note": "어메이징 그레이스 + 아리랑(산조대금, 원본 G♭ · 3/4 · 6관청) — 음원 Arirang & Amazing grace.mp3(G장조). 원본: docs/발표곡/KakaoTalk_Photo_2026-12-03-21-58-29 002·003·001.jpeg(①②③쪽). ①쪽 아리랑 → 어메이징(원본 9열 간주 칸 지움), ②·③쪽 어메이징 | 아리랑 두 열 한 쌍(동시에 연주, 그리드 한 열), ③쪽 끝 쌍은 둘째 쌍 되풀이. 율명은 원본 그대로, 헤더 조·코드만 음원 조. scripts/make_amazing_arirang.py",
+ "note": "어메이징 그레이스 + 아리랑(산조대금, 원본 G♭ · 3/4 · 6관청) — 음원 Arirang & Amazing grace.mp3(G장조). 원본: docs/음원/KakaoTalk_Photo_2026-12-03-21-58-29 002·003·001.jpeg(①②③쪽). ①쪽 아리랑 → 어메이징(원본 9열 간주 칸 지움), ②·③쪽 어메이징 | 아리랑 두 열 한 쌍(동시에 연주, 그리드 한 열), ③쪽 끝 쌍은 둘째 쌍 되풀이. 율명은 원본 그대로, 헤더 조·코드만 음원 조. scripts/make_amazing_arirang.py",
  "songs": [
   {
    "title": "Arirang & Amazing grace",

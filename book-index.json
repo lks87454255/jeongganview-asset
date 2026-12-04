@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-04T08:29:50Z",
+  "generated": "2026-12-04T21:35:16Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -8,6 +8,22 @@
     {
       "name": "AI 음원",
       "files": [
+        {
+          "name": "Arirang & Amazing grace",
+          "fileName": "Arirang & Amazing grace.pdf",
+          "path": "book/AI 음원/Arirang & Amazing grace.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/Arirang%20%26%20Amazing%20grace.pdf",
+          "sizeBytes": 132910,
+          "pageCount": 3,
+          "songs": [
+            {
+              "title": "Arirang & Amazing grace",
+              "page": 1
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 230
+        },
         {
           "name": "강-산조-Fm",
           "fileName": "강-산조-Fm.pdf",
@@ -151,6 +167,22 @@
           ],
           "hasSync": true,
           "syncDurationSec": 292
+        },
+        {
+          "name": "아리랑 & 어메이징 그레이스",
+          "fileName": "아리랑 & 어메이징 그레이스.pdf",
+          "path": "book/AI 음원/아리랑 & 어메이징 그레이스.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EC%95%84%EB%A6%AC%EB%9E%91%20%26%20%EC%96%B4%EB%A9%94%EC%9D%B4%EC%A7%95%20%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%8A%A4.pdf",
+          "sizeBytes": 136409,
+          "pageCount": 3,
+          "songs": [
+            {
+              "title": "아리랑 & 어메이징 그레이스",
+              "page": 1
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 231
         },
         {
           "name": "어디로 갈거나-산조-Ebm",
@@ -3312,22 +3344,6 @@
       "name": "산조",
       "files": [
         {
-          "name": "Arirang & Amazing grace",
-          "fileName": "Arirang & Amazing grace.pdf",
-          "path": "book/산조/Arirang & Amazing grace.pdf",
-          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/%EC%82%B0%EC%A1%B0/Arirang%20%26%20Amazing%20grace.pdf",
-          "sizeBytes": 130746,
-          "pageCount": 3,
-          "songs": [
-            {
-              "title": "Arirang & Amazing grace",
-              "page": 1
-            }
-          ],
-          "hasSync": true,
-          "syncDurationSec": 230
-        },
-        {
           "name": "산조합주",
           "fileName": "산조합주.pdf",
           "path": "book/산조/산조합주.pdf",
@@ -3390,22 +3406,6 @@
           ],
           "hasSync": true,
           "syncDurationSec": 321
-        },
-        {
-          "name": "아리랑 & 어메이징 그레이스",
-          "fileName": "아리랑 & 어메이징 그레이스.pdf",
-          "path": "book/산조/아리랑 & 어메이징 그레이스.pdf",
-          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/%EC%82%B0%EC%A1%B0/%EC%95%84%EB%A6%AC%EB%9E%91%20%26%20%EC%96%B4%EB%A9%94%EC%9D%B4%EC%A7%95%20%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%8A%A4.pdf",
-          "sizeBytes": 134245,
-          "pageCount": 3,
-          "songs": [
-            {
-              "title": "아리랑 & 어메이징 그레이스",
-              "page": 1
-            }
-          ],
-          "hasSync": true,
-          "syncDurationSec": 231
         },
         {
           "name": "춤산조",
