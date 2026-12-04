@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-04T06:56:26Z",
+  "generated": "2026-12-04T07:23:11Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -3389,7 +3389,7 @@
             }
           ],
           "hasSync": true,
-          "syncDurationSec": 96
+          "syncDurationSec": 176
         },
         {
           "name": "아리랑 & 어메이징 그레이스",
