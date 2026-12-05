@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-05T03:29:59Z",
+  "generated": "2026-12-05T04:29:36Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -183,6 +183,22 @@
           ],
           "hasSync": true,
           "syncDurationSec": 171
+        },
+        {
+          "name": "아리랑 & 어메이징 그레이스-팡팡-정악-Eb",
+          "fileName": "아리랑 & 어메이징 그레이스-팡팡-정악-Eb.pdf",
+          "path": "book/AI 음원/아리랑 & 어메이징 그레이스-팡팡-정악-Eb.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EC%95%84%EB%A6%AC%EB%9E%91%20%26%20%EC%96%B4%EB%A9%94%EC%9D%B4%EC%A7%95%20%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%8A%A4-%ED%8C%A1%ED%8C%A1-%EC%A0%95%EC%95%85-Eb.pdf",
+          "sizeBytes": 217354,
+          "pageCount": 7,
+          "songs": [
+            {
+              "title": "아리랑 & 어메이징 그레이스-팡팡-정악-Eb",
+              "page": 1
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 282
         },
         {
           "name": "아리랑 & 어메이징 그레이스-팡팡",
@@ -3793,6 +3809,6 @@
   "adminCategories": [],
   "_total": {
     "categories": 8,
-    "files": 250
+    "files": 251
   }
 }
