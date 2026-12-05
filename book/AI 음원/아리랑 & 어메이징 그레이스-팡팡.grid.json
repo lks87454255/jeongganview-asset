@@ -1,6 +1,6 @@
 {
   "fileName": "아리랑 & 어메이징 그레이스-팡팡.pdf",
-  "totalPages": 11,
+  "totalPages": 7,
   "pageData": {
     "1": [
       {
@@ -229,7 +229,7 @@
     "7": [
       {
         "gridId": 1,
-        "cols": 4,
+        "cols": 3,
         "rows": 12,
         "columnConfigs": [
           {
@@ -246,152 +246,11 @@
             "colIndex": 3,
             "startRow": 1,
             "endRow": 12
-          },
-          {
-            "colIndex": 4,
-            "startRow": 1,
-            "endRow": 12
           }
         ],
-        "x": 0.0294,
+        "x": 0.2647,
         "y": 0.0832,
-        "width": 0.9412,
-        "height": 0.8954,
-        "title": "아리랑 & 어메이징 그레이스-팡팡"
-      }
-    ],
-    "8": [
-      {
-        "gridId": 1,
-        "cols": 4,
-        "rows": 12,
-        "columnConfigs": [
-          {
-            "colIndex": 1,
-            "startRow": 1,
-            "endRow": 12
-          },
-          {
-            "colIndex": 2,
-            "startRow": 1,
-            "endRow": 12
-          },
-          {
-            "colIndex": 3,
-            "startRow": 1,
-            "endRow": 12
-          },
-          {
-            "colIndex": 4,
-            "startRow": 1,
-            "endRow": 12
-          }
-        ],
-        "x": 0.0294,
-        "y": 0.0832,
-        "width": 0.9412,
-        "height": 0.8954,
-        "title": "아리랑 & 어메이징 그레이스-팡팡"
-      }
-    ],
-    "9": [
-      {
-        "gridId": 1,
-        "cols": 4,
-        "rows": 12,
-        "columnConfigs": [
-          {
-            "colIndex": 1,
-            "startRow": 1,
-            "endRow": 12
-          },
-          {
-            "colIndex": 2,
-            "startRow": 1,
-            "endRow": 12
-          },
-          {
-            "colIndex": 3,
-            "startRow": 1,
-            "endRow": 12
-          },
-          {
-            "colIndex": 4,
-            "startRow": 1,
-            "endRow": 12
-          }
-        ],
-        "x": 0.0294,
-        "y": 0.0832,
-        "width": 0.9412,
-        "height": 0.8954,
-        "title": "아리랑 & 어메이징 그레이스-팡팡"
-      }
-    ],
-    "10": [
-      {
-        "gridId": 1,
-        "cols": 4,
-        "rows": 12,
-        "columnConfigs": [
-          {
-            "colIndex": 1,
-            "startRow": 1,
-            "endRow": 12
-          },
-          {
-            "colIndex": 2,
-            "startRow": 1,
-            "endRow": 12
-          },
-          {
-            "colIndex": 3,
-            "startRow": 1,
-            "endRow": 12
-          },
-          {
-            "colIndex": 4,
-            "startRow": 1,
-            "endRow": 12
-          }
-        ],
-        "x": 0.0294,
-        "y": 0.0832,
-        "width": 0.9412,
-        "height": 0.8954,
-        "title": "아리랑 & 어메이징 그레이스-팡팡"
-      }
-    ],
-    "11": [
-      {
-        "gridId": 1,
-        "cols": 4,
-        "rows": 12,
-        "columnConfigs": [
-          {
-            "colIndex": 1,
-            "startRow": 1,
-            "endRow": 12
-          },
-          {
-            "colIndex": 2,
-            "startRow": 1,
-            "endRow": 12
-          },
-          {
-            "colIndex": 3,
-            "startRow": 1,
-            "endRow": 12
-          },
-          {
-            "colIndex": 4,
-            "startRow": 1,
-            "endRow": 12
-          }
-        ],
-        "x": 0.0294,
-        "y": 0.0832,
-        "width": 0.9412,
+        "width": 0.7059,
         "height": 0.8954,
         "title": "아리랑 & 어메이징 그레이스-팡팡"
       }
