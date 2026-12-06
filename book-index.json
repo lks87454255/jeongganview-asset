@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-05T08:48:34Z",
+  "generated": "2026-12-06T07:48:36Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -29,8 +29,8 @@
           "fileName": "강-산조-Fm.pdf",
           "path": "book/AI 음원/강-산조-Fm.pdf",
           "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EA%B0%95-%EC%82%B0%EC%A1%B0-Fm.pdf",
-          "sizeBytes": 149922,
-          "pageCount": 2,
+          "sizeBytes": 106773,
+          "pageCount": 1,
           "songs": [
             {
               "title": "강",
@@ -3548,6 +3548,22 @@
           "syncDurationSec": 199
         },
         {
+          "name": "강(조재수)-산조-Fm",
+          "fileName": "강(조재수)-산조-Fm.pdf",
+          "path": "book/조재수 대금교본/강(조재수)-산조-Fm.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/%EC%A1%B0%EC%9E%AC%EC%88%98%20%EB%8C%80%EA%B8%88%EA%B5%90%EB%B3%B8/%EA%B0%95%28%EC%A1%B0%EC%9E%AC%EC%88%98%29-%EC%82%B0%EC%A1%B0-Fm.pdf",
+          "sizeBytes": 106793,
+          "pageCount": 1,
+          "songs": [
+            {
+              "title": "강",
+              "page": 1
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 209
+        },
+        {
           "name": "고 본청-산조-Gm",
           "fileName": "고 본청-산조-Gm.pdf",
           "path": "book/조재수 대금교본/고 본청-산조-Gm.pdf",
@@ -3809,6 +3825,6 @@
   "adminCategories": [],
   "_total": {
     "categories": 8,
-    "files": 251
+    "files": 252
   }
 }

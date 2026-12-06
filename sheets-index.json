@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-05T08:48:35Z",
+  "generated": "2026-12-06T07:48:36Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -8010,6 +8010,19 @@
           "status": "PDF 글자 추출(검수 전)"
         },
         {
+          "name": "강",
+          "title": "강",
+          "fileName": "강.csv",
+          "path": "sheets/조재수대금교본/csv/강.csv",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/sheets/%EC%A1%B0%EC%9E%AC%EC%88%98%EB%8C%80%EA%B8%88%EA%B5%90%EB%B3%B8/csv/%EA%B0%95.csv",
+          "sizeBytes": 1525,
+          "beat": "4/4",
+          "rows": 16,
+          "pages": 1,
+          "sha256": "7682b98f62edb075972ff7ee0f187205c744dddf7996b0938c98b5ec1cd285d3",
+          "status": "원본 그림 판독(2026-12-06)"
+        },
+        {
           "name": "고(姑) 본청",
           "title": "고(姑) 본청",
           "fileName": "고(姑) 본청.csv",
@@ -9366,6 +9379,6 @@
   ],
   "_total": {
     "categories": 11,
-    "files": 679
+    "files": 680
   }
 }
