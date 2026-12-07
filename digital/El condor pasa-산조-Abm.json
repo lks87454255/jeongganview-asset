@@ -1,10 +1,10 @@
 {
- "title": "El condor pasa-산조-Fm",
+ "title": "El condor pasa-산조-Abm",
  "book": "조재수 대금교본",
  "source_pdf": "digital/민요-빈쪽.pdf",
  "fonts": "noto",
  "uniform_pt": 23.53,
- "note": "El condor pasa(대금 조재수). 정간보 = 조재수 대금교본 El condor pasa 80쪽 원본(율명·시김새는 판독 CSV, 요성 물결선·숨표 꺾쇠는 원본 쪽 그림에서). 음원 = 사용자가 준 녹음(el condor pasa (철새는날아가고).mp3)을 정간보 음높이로 -3.23반음 옮김(녹음 = 정간보 + 3반음 +23센트). 조 Fm(정간보 黃 = E♭4), 코드 진행 12곳(녹음 반주 화음 A♭m 를 정간보 음높이로). scripts/make_jojaesu_cards.py 박자 4/4 로 고침(사용자 지시 2026-11-27: 마디 4정간, 코드는 4정간 마디마다 가장 오래 울리는 화음). 한 열 16정간(4마디)으로 다시 배치(scripts/relayout_rows.py, 2026-11-27).",
+ "note": "El condor pasa(대금 조재수). 정간보 = 조재수 대금교본 El condor pasa 80쪽 원본(율명·시김새는 판독 CSV, 요성 물결선·숨표 꺾쇠는 원본 쪽 그림에서). 음원 = 사용자가 준 녹음(el condor pasa (철새는날아가고).mp3)을 정간보 음높이로 -3.23반음 옮김(녹음 = 정간보 + 3반음 +23센트). 조 Fm(정간보 黃 = E♭4), 산조 카드: 정악 카드(El condor pasa-정악-Fm)와 율명·정간 같고 음원만 3반음 위(A♭m, 음원 = 정악 음원 Elcondorpasa_Fm_조재수.m4a 를 +3반음, 녹음 원래 조에서 조율 −23센트). 헤더 조·코드 = 음원 조. 코드 진행 12곳(녹음 반주 화음 A♭m 를 정간보 음높이로). scripts/make_jojaesu_cards.py 박자 4/4 로 고침(사용자 지시 2026-11-27: 마디 4정간, 코드는 4정간 마디마다 가장 오래 울리는 화음). 한 열 16정간(4마디)으로 다시 배치(scripts/relayout_rows.py, 2026-11-27).",
  "songs": [
   {
    "title": "El condor pasa",
@@ -56,7 +56,7 @@
      "dy_pt": 17.0
     },
     {
-     "t": "산조대금 Fm",
+     "t": "산조대금 A♭m",
      "dir": "h",
      "font": "ko",
      "x": 572,
@@ -80,7 +80,7 @@
      "dy_pt": 27.0
     },
     {
-     "t": "Fm",
+     "t": "A♭m",
      "dir": "h",
      "font": "ko",
      "x": 565.69,
@@ -91,7 +91,7 @@
      "chord": true
     },
     {
-     "t": "Cm",
+     "t": "E♭m",
      "dir": "h",
      "font": "ko",
      "x": 565.69,
@@ -102,7 +102,7 @@
      "chord": true
     },
     {
-     "t": "Fm",
+     "t": "A♭m",
      "dir": "h",
      "font": "ko",
      "x": 495.69,
@@ -113,7 +113,7 @@
      "chord": true
     },
     {
-     "t": "A♭",
+     "t": "B",
      "dir": "h",
      "font": "ko",
      "x": 425.69,
@@ -124,7 +124,7 @@
      "chord": true
     },
     {
-     "t": "Fm",
+     "t": "A♭m",
      "dir": "h",
      "font": "ko",
      "x": 425.69,
@@ -135,7 +135,7 @@
      "chord": true
     },
     {
-     "t": "A♭",
+     "t": "B",
      "dir": "h",
      "font": "ko",
      "x": 355.69,
@@ -146,7 +146,7 @@
      "chord": true
     },
     {
-     "t": "Fm",
+     "t": "A♭m",
      "dir": "h",
      "font": "ko",
      "x": 285.69,
@@ -157,7 +157,7 @@
      "chord": true
     },
     {
-     "t": "D♭",
+     "t": "E",
      "dir": "h",
      "font": "ko",
      "x": 215.69,
@@ -168,7 +168,7 @@
      "chord": true
     },
     {
-     "t": "A♭",
+     "t": "B",
      "dir": "h",
      "font": "ko",
      "x": 215.69,
@@ -179,7 +179,7 @@
      "chord": true
     },
     {
-     "t": "D♭",
+     "t": "E",
      "dir": "h",
      "font": "ko",
      "x": 145.69,
@@ -190,7 +190,7 @@
      "chord": true
     },
     {
-     "t": "A♭",
+     "t": "B",
      "dir": "h",
      "font": "ko",
      "x": 145.69,
@@ -201,7 +201,7 @@
      "chord": true
     },
     {
-     "t": "Fm",
+     "t": "A♭m",
      "dir": "h",
      "font": "ko",
      "x": 75.69,

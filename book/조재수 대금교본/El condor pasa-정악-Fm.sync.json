@@ -1,11 +1,11 @@
 {
  "version": 1,
- "pdf": "book/조재수 대금교본/El condor pasa-산조-Fm.pdf",
+ "pdf": "book/조재수 대금교본/El condor pasa-정악-Fm.pdf",
  "note": "음원: Elcondorpasa_Fm_조재수.m4a — 사용자가 준 녹음(el condor pasa (철새는날아가고).mp3)을 정간보 음높이로 옮김. 반주 박 추적 + 교본 맞대기(scripts/make_jojaesu_cards.py, 맞음 0.79, 악보 덮음 80%). 연주 순서 3열1행~10열12행 → 3열1행~4열8행 → 7열1행~10열12행 → 3열1행~4열11행 → 7열1행~7열8행(그 밖은 기다림).",
  "tracks": [
   {
    "clipid": "asset:sync-audio/Elcondorpasa_Fm_조재수.m4a",
-   "title": "El condor pasa (Fm, 대금 조재수)",
+   "title": "El condor pasa (정악대금 Fm, 대금 조재수)",
    "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/sync-audio/Elcondorpasa_Fm_%EC%A1%B0%EC%9E%AC%EC%88%98.m4a",
    "bytes": 6398799,
    "durationMs": 198925,
