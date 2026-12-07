@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-07T09:27:08Z",
+  "generated": "2026-12-07T09:29:17Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -7915,7 +7915,7 @@
           "beat": "3/4",
           "rows": 12,
           "pages": 1,
-          "sha256": "66e935777e24bae498e10ec86b64df8b293e4d4c8bb28c5965a5166a18a12a19",
+          "sha256": "393d5dfc5df4a752677a6ab23f03566a3205c5f914b6bc2738e609a3295d144c",
           "status": "PDF 글자 추출(검수 전)"
         },
         {
