@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T05:31:23Z",
+  "generated": "2026-12-08T05:48:02Z",
   "videos": [
     {
       "fileName": "초혼-Bb-율명.mp4",
@@ -8,6 +8,14 @@
       "size": 4570911,
       "duration": 198.4,
       "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%B4%88%ED%98%BC-Bb-%EC%9C%A8%EB%AA%85.jpg"
+    },
+    {
+      "fileName": "평양 아줌마-Bb-율명.mp4",
+      "title": "평양 아줌마-Bb",
+      "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%ED%8F%89%EC%96%91%20%EC%95%84%EC%A4%8C%EB%A7%88-Bb-%EC%9C%A8%EB%AA%85.mp4",
+      "size": 3541754,
+      "duration": 157.0,
+      "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%ED%8F%89%EC%96%91%20%EC%95%84%EC%A4%8C%EB%A7%88-Bb-%EC%9C%A8%EB%AA%85.jpg"
     }
   ]
 }
