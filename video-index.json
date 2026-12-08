@@ -1,11 +1,13 @@
 {
-  "generated": "2026-12-08T02:32:03Z",
+  "generated": "2026-12-08T02:33:28Z",
   "videos": [
     {
       "fileName": "초혼-Bb-율명.mp4",
       "title": "초혼-Bb",
       "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/Video/%EC%B4%88%ED%98%BC-Bb-%EC%9C%A8%EB%AA%85.mp4",
-      "size": 4524678
+      "size": 4524678,
+      "duration": 198.4,
+      "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/Video/%EC%B4%88%ED%98%BC-Bb-%EC%9C%A8%EB%AA%85.jpg"
     }
   ]
 }

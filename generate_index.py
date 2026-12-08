@@ -390,6 +390,40 @@ def report_book_pairs(book_dir: str) -> int:
 VIDEO_SUFFIX = "-율명.mp4"   # 율명을 넣은 영상만 앱 "율명 영상" 메뉴에 보인다(사용자 지시 2026-12-08). 원본 영상은 목록에 넣지 않음
 
 
+def mp4_duration(path: str):
+    """mp4 moov/mvhd 에서 재생 길이(초). 못 읽으면 None (ffprobe 없이)"""
+    import struct
+    try:
+        with open(path, "rb") as f:
+            data_end = os.path.getsize(path)
+            pos = 0
+            while pos < data_end:
+                f.seek(pos)
+                hdr = f.read(8)
+                if len(hdr) < 8:
+                    return None
+                size, kind = struct.unpack(">I4s", hdr)
+                if size == 1:
+                    size = struct.unpack(">Q", f.read(8))[0]
+                if kind == b"moov":
+                    body = f.read(min(size, 1 << 20))
+                    i = body.find(b"mvhd")
+                    if i < 0:
+                        return None
+                    ver = body[i + 4]
+                    if ver == 1:
+                        scale, dur = struct.unpack(">IQ", body[i + 24:i + 36])
+                    else:
+                        scale, dur = struct.unpack(">II", body[i + 16:i + 24])
+                    return round(dur / scale, 1) if scale else None
+                if size < 8:
+                    return None
+                pos += size
+    except OSError:
+        return None
+    return None
+
+
 def scan_video(video_dir: str) -> dict:
     """Video/*-율명.mp4 → video-index.json (앱 YulVideoRepository)"""
     videos = []
@@ -398,12 +432,19 @@ def scan_video(video_dir: str) -> dict:
         path = os.path.join(video_dir, name)
         if is_ignored(name) or not os.path.isfile(path) or not n.lower().endswith(VIDEO_SUFFIX):
             continue
-        videos.append({
+        item = {
             "fileName": n,
             "title": n[: -len(VIDEO_SUFFIX)],
             "url": raw_url("Video", n),
             "size": os.path.getsize(path),
-        })
+        }
+        dur = mp4_duration(path)
+        if dur:
+            item["duration"] = dur
+        thumb = n[:-4] + ".jpg"          # 미리보기 그림(make_yul_video.py 가 만듦): <곡>-율명.jpg
+        if os.path.isfile(os.path.join(video_dir, thumb)):
+            item["thumb"] = raw_url("Video", thumb)
+        videos.append(item)
     return {"generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "videos": videos}
 
 
