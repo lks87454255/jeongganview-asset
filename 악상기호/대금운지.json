@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "note": "대금 안공표(운지법). holes = 1공(머리 쪽)부터 6공까지 6자: ● 막음, ○ 엶, ◐ 반 막음. 1~3공 왼손(검지·장지·약지), 4~6공 오른손. holes 가 null 이면 원본에 없는 음(자료 없음). 음 차례는 높은 음부터(교본 표와 같음). 율명 글자는 앱 Yulmyeong.NAMES. keySemitones = 정악대금 기준(黃 = E♭)에서 올린 반음 수 — 소리·음이름에 쓴다. 사용자 결정 2026-12-08: 정악 = 2021 대금정악보, 산조 = 국악이 꽃피는 나무 21쪽(반음 7개 비워 둠), 淋 운지 두 가지 모두, 정악 맨 위 㳲 추가.",
+  "instruments": [
+    {
+      "id": "jeongak",
+      "name": "정악대금",
+      "keySemitones": 0,
+      "reference": "黃 = E♭",
+      "sources": [
+        "2021 대금정악보(국립국악원) 9쪽 대금 안공표",
+        "국악이 꽃피는 나무 19쪽(㳲 하나)"
+      ],
+      "notes": [
+        {
+          "yul": "㳲",
+          "register": "역취",
+          "holes": "●●○●●●",
+          "source": "국악이 꽃피는 나무 19쪽",
+          "memo": "국악이 꽃피는 나무 19쪽(2021 대금정악보에는 없음, 사용자 지시로 넣음)"
+        },
+        {
+          "yul": "㶂",
+          "register": "역취",
+          "holes": "○○○●●●",
+          "source": "2021 대금정악보 9쪽",
+          "memo": "책에는 潢으로 인쇄(높이는 중청황)"
+        },
+        {
+          "yul": "㶐",
+          "register": "역취",
+          "holes": "●○○●●●",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "潕",
+          "register": "역취",
+          "holes": "●○○○○●",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "湳",
+          "register": "역취",
+          "holes": "●●○○○●",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "洟",
+          "register": "역취",
+          "holes": "●●●○○●",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "淋",
+          "register": "역취",
+          "holes": "○●●●○●",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "㶋",
+          "register": "평취",
+          "holes": "○●●●○○",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "㳞",
+          "register": "평취",
+          "holes": "○○○○○●",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "㴌",
+          "register": "평취",
+          "holes": "●○○○○●",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "浹",
+          "register": "평취",
+          "holes": "●○●○○○",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "汰",
+          "register": "평취",
+          "holes": "●●○○○○",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "汏",
+          "register": "평취",
+          "holes": "●●◐○○○",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "潢",
+          "register": "평취",
+          "holes": "●●●○○○",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "應",
+          "register": "평취",
+          "holes": "●●●●○○",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "無",
+          "register": "평취",
+          "holes": "●●●●○●",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "南",
+          "register": "평취",
+          "holes": "●●●●●○",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "夷",
+          "register": "평취",
+          "holes": "●●●●●◐",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "林",
+          "register": "평취",
+          "holes": "○●●●●●",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "㽔",
+          "register": "저취",
+          "holes": "○○○○○○",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "仲",
+          "register": "저취",
+          "holes": "○●●○○●",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "姑",
+          "register": "저취",
+          "holes": "●○○○○●",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "夾",
+          "register": "저취",
+          "holes": "●○●○○●",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "太",
+          "register": "저취",
+          "holes": "●●○○○●",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "大",
+          "register": "저취",
+          "holes": "●●◐○○○",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "黃",
+          "register": "저취",
+          "holes": "●●●○○○",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "㒣",
+          "register": "저취",
+          "holes": "●●●●○○",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "㒇",
+          "register": "저취",
+          "holes": "●●●●○●",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "㑲",
+          "register": "저취",
+          "holes": "●●●●●○",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "侇",
+          "register": "저취",
+          "holes": "●●●●●◐",
+          "source": "2021 대금정악보 9쪽"
+        },
+        {
+          "yul": "㑣",
+          "register": "저취",
+          "holes": "●●●●●●",
+          "source": "2021 대금정악보 9쪽"
+        }
+      ]
+    },
+    {
+      "id": "sanjo",
+      "name": "산조대금",
+      "keySemitones": 3,
+      "reference": "黃 = F♯ (㑣 = C♯ 기준)",
+      "sources": [
+        "국악이 꽃피는 나무 21쪽 산조대금 안공법"
+      ],
+      "notes": [
+        {
+          "yul": "㳲",
+          "register": "역취",
+          "holes": "●●○●●●",
+          "source": "국악이 꽃피는 나무 21쪽"
+        },
+        {
+          "yul": "㶂",
+          "register": "역취",
+          "holes": "○○○●●●",
+          "source": "국악이 꽃피는 나무 21쪽"
+        },
+        {
+          "yul": "㶐",
+          "register": "역취",
+          "holes": "●○○○○●",
+          "source": "국악이 꽃피는 나무 21쪽"
+        },
+        {
+          "yul": "潕",
+          "register": "역취",
+          "holes": "●◐○○○●",
+          "source": "국악이 꽃피는 나무 21쪽",
+          "memo": "책은 2공 위 반 막음(◓)"
+        },
+        {
+          "yul": "湳",
+          "register": "역취",
+          "holes": "●●○○○●",
+          "source": "국악이 꽃피는 나무 21쪽"
+        },
+        {
+          "yul": "洟",
+          "register": "역취",
+          "holes": null,
+          "source": null,
+          "memo": "자료 없음(원본 표에 없는 반음)"
+        },
+        {
+          "yul": "淋",
+          "register": "역취",
+          "holes": "●●●○○●",
+          "source": "국악이 꽃피는 나무 21쪽",
+          "memo": "운지 두 가지(책 그대로)"
+        },
+        {
+          "yul": "淋",
+          "register": "역취",
+          "holes": "○●●●●●",
+          "source": "국악이 꽃피는 나무 21쪽",
+          "memo": "운지 두 가지(책 그대로)"
+        },
+        {
+          "yul": "㶋",
+          "register": "평취",
+          "holes": "○○○○○●",
+          "source": "국악이 꽃피는 나무 21쪽",
+          "memo": "책에 청중 㳞 과 같은 운지로 인쇄"
+        },
+        {
+          "yul": "㳞",
+          "register": "평취",
+          "holes": "○○○○○●",
+          "source": "국악이 꽃피는 나무 21쪽"
+        },
+        {
+          "yul": "㴌",
+          "register": "평취",
+          "holes": "●○○○○●",
+          "source": "국악이 꽃피는 나무 21쪽"
+        },
+        {
+          "yul": "浹",
+          "register": "평취",
+          "holes": null,
+          "source": null,
+          "memo": "자료 없음(원본 표에 없는 반음)"
+        },
+        {
+          "yul": "汰",
+          "register": "평취",
+          "holes": "●●○○○○",
+          "source": "국악이 꽃피는 나무 21쪽"
+        },
+        {
+          "yul": "汏",
+          "register": "평취",
+          "holes": null,
+          "source": null,
+          "memo": "자료 없음(원본 표에 없는 반음)"
+        },
+        {
+          "yul": "潢",
+          "register": "평취",
+          "holes": "●●●○○○",
+          "source": "국악이 꽃피는 나무 21쪽"
+        },
+        {
+          "yul": "應",
+          "register": "평취",
+          "holes": "●●●●○○",
+          "source": "국악이 꽃피는 나무 21쪽"
+        },
+        {
+          "yul": "無",
+          "register": "평취",
+          "holes": "●●●●○●",
+          "source": "국악이 꽃피는 나무 21쪽"
+        },
+        {
+          "yul": "南",
+          "register": "평취",
+          "holes": "●●●●●○",
+          "source": "국악이 꽃피는 나무 21쪽"
+        },
+        {
+          "yul": "夷",
+          "register": "평취",
+          "holes": null,
+          "source": null,
+          "memo": "자료 없음(원본 표에 없는 반음)"
+        },
+        {
+          "yul": "林",
+          "register": "평취",
+          "holes": "○●●●●●",
+          "source": "국악이 꽃피는 나무 21쪽"
+        },
+        {
+          "yul": "㽔",
+          "register": "저취",
+          "holes": "○●●○○●",
+          "source": "국악이 꽃피는 나무 21쪽",
+          "memo": "책에 중 仲 과 같은 운지로 인쇄"
+        },
+        {
+          "yul": "仲",
+          "register": "저취",
+          "holes": "○●●○○●",
+          "source": "국악이 꽃피는 나무 21쪽"
+        },
+        {
+          "yul": "姑",
+          "register": "저취",
+          "holes": "●○○○○●",
+          "source": "국악이 꽃피는 나무 21쪽"
+        },
+        {
+          "yul": "夾",
+          "register": "저취",
+          "holes": null,
+          "source": null,
+          "memo": "자료 없음(원본 표에 없는 반음)"
+        },
+        {
+          "yul": "太",
+          "register": "저취",
+          "holes": "●●○○○○",
+          "source": "국악이 꽃피는 나무 21쪽"
+        },
+        {
+          "yul": "大",
+          "register": "저취",
+          "holes": null,
+          "source": null,
+          "memo": "자료 없음(원본 표에 없는 반음)"
+        },
+        {
+          "yul": "黃",
+          "register": "저취",
+          "holes": "●●●○○○",
+          "source": "국악이 꽃피는 나무 21쪽"
+        },
+        {
+          "yul": "㒣",
+          "register": "저취",
+          "holes": "●●●●○○",
+          "source": "국악이 꽃피는 나무 21쪽"
+        },
+        {
+          "yul": "㒇",
+          "register": "저취",
+          "holes": "●●●●○●",
+          "source": "국악이 꽃피는 나무 21쪽"
+        },
+        {
+          "yul": "㑲",
+          "register": "저취",
+          "holes": "●●●●●○",
+          "source": "국악이 꽃피는 나무 21쪽"
+        },
+        {
+          "yul": "侇",
+          "register": "저취",
+          "holes": null,
+          "source": null,
+          "memo": "자료 없음(원본 표에 없는 반음)"
+        },
+        {
+          "yul": "㑣",
+          "register": "저취",
+          "holes": "●●●●●●",
+          "source": "국악이 꽃피는 나무 21쪽",
+          "memo": "기준음"
+        }
+      ]
+    }
+  ]
+}
