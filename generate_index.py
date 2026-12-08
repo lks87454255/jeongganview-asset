@@ -387,6 +387,26 @@ def report_book_pairs(book_dir: str) -> int:
 
 
 # ── 메인 ──────────────────────────────────────────────────────
+VIDEO_SUFFIX = "-율명.mp4"   # 율명을 넣은 영상만 앱 "율명 영상" 메뉴에 보인다(사용자 지시 2026-12-08). 원본 영상은 목록에 넣지 않음
+
+
+def scan_video(video_dir: str) -> dict:
+    """Video/*-율명.mp4 → video-index.json (앱 YulVideoRepository)"""
+    videos = []
+    for name in sorted(os.listdir(video_dir)):
+        n = nfc(name)
+        path = os.path.join(video_dir, name)
+        if is_ignored(name) or not os.path.isfile(path) or not n.lower().endswith(VIDEO_SUFFIX):
+            continue
+        videos.append({
+            "fileName": n,
+            "title": n[: -len(VIDEO_SUFFIX)],
+            "url": raw_url("Video", n),
+            "size": os.path.getsize(path),
+        })
+    return {"generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "videos": videos}
+
+
 def main():
     base_dir   = os.path.dirname(os.path.abspath(__file__))
     audio_dir  = os.path.join(base_dir, "audio")
@@ -424,6 +444,15 @@ def main():
         print(f"✅ book-index.json   {t['categories']}개 카테고리 / {t['files']}개 파일\n")
     else:
         print(f"⚠️  book/ 디렉토리 없음: {book_dir}\n")
+
+    # ── video ──
+    video_dir = os.path.join(base_dir, "Video")
+    video_out = os.path.join(base_dir, "video-index.json")
+    if os.path.isdir(video_dir):
+        video_data = scan_video(video_dir)
+        with open(video_out, "w", encoding="utf-8") as f:
+            json.dump(video_data, f, ensure_ascii=False, indent=2)
+        print(f"✅ video-index.json  율명 영상 {len(video_data['videos'])}개\n")
 
     print("📄 생성된 파일:")
     print(f"   {audio_out}")
