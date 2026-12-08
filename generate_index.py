@@ -425,7 +425,7 @@ def mp4_duration(path: str):
 
 
 def scan_video(video_dir: str) -> dict:
-    """Video/*-율명.mp4 → video-index.json (앱 YulVideoRepository)"""
+    """video/*-율명.mp4 → video-index.json (앱 YulVideoRepository)"""
     videos = []
     for name in sorted(os.listdir(video_dir)):
         n = nfc(name)
@@ -435,7 +435,7 @@ def scan_video(video_dir: str) -> dict:
         item = {
             "fileName": n,
             "title": n[: -len(VIDEO_SUFFIX)],
-            "url": raw_url("Video", n),
+            "url": raw_url("video", n),
             "size": os.path.getsize(path),
         }
         dur = mp4_duration(path)
@@ -443,7 +443,7 @@ def scan_video(video_dir: str) -> dict:
             item["duration"] = dur
         thumb = n[:-4] + ".jpg"          # 미리보기 그림(make_yul_video.py 가 만듦): <곡>-율명.jpg
         if os.path.isfile(os.path.join(video_dir, thumb)):
-            item["thumb"] = raw_url("Video", thumb)
+            item["thumb"] = raw_url("video", thumb)
         videos.append(item)
     return {"generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "videos": videos}
 
@@ -487,7 +487,7 @@ def main():
         print(f"⚠️  book/ 디렉토리 없음: {book_dir}\n")
 
     # ── video ──
-    video_dir = os.path.join(base_dir, "Video")
+    video_dir = os.path.join(base_dir, "video")
     video_out = os.path.join(base_dir, "video-index.json")
     if os.path.isdir(video_dir):
         video_data = scan_video(video_dir)
