@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-07T09:39:04Z",
+  "generated": "2026-12-10T01:58:06Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -415,6 +415,46 @@
           ],
           "hasSync": true,
           "syncDurationSec": 217
+        },
+        {
+          "name": "훨훨훨-단소-Bbm",
+          "fileName": "훨훨훨-단소-Bbm.pdf",
+          "path": "book/AI 음원/훨훨훨-단소-Bbm.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%ED%9B%A8%ED%9B%A8%ED%9B%A8-%EB%8B%A8%EC%86%8C-Bbm.pdf",
+          "sizeBytes": 176585,
+          "pageCount": 2,
+          "songs": [
+            {
+              "title": "훨훨훨",
+              "page": 1
+            },
+            {
+              "title": "훨훨훨",
+              "page": 2
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 211
+        },
+        {
+          "name": "훨훨훨-정악-Fm",
+          "fileName": "훨훨훨-정악-Fm.pdf",
+          "path": "book/AI 음원/훨훨훨-정악-Fm.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%ED%9B%A8%ED%9B%A8%ED%9B%A8-%EC%A0%95%EC%95%85-Fm.pdf",
+          "sizeBytes": 174576,
+          "pageCount": 2,
+          "songs": [
+            {
+              "title": "훨훨훨",
+              "page": 1
+            },
+            {
+              "title": "훨훨훨",
+              "page": 2
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 211
         }
       ]
     },
@@ -3841,6 +3881,6 @@
   "adminCategories": [],
   "_total": {
     "categories": 8,
-    "files": 253
+    "files": 255
   }
 }
