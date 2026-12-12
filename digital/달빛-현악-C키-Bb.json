@@ -1,5 +1,5 @@
 {
- "title": "달빛-현악-C키-B",
+ "title": "달빛-현악-C키-Bb",
  "book": "AI 음원",
  "source_pdf": "digital/달빛-스캔.pdf",
  "fonts": "noto",
@@ -11,7 +11,7 @@
   }
  ],
  "uniform_pt": 21.03,
- "note": "카드 이름 달빛-현악-C키-B(사용자 지시 2026-12-12). 달빛-현악-C♯키-B(예전 이름 달빛-현악-산조-B) 카드(digital/달빛.json)의 정간보(율명·그리드·앵커)를 그대로 쓰고 음원만 길이·박 그대로 반음 내림(B장조 → B♭장조). 가사열 화음 이름도 반음 내려 적음(B→B♭, C♯m→Cm, D♯→D, D♯m→Dm, F♯→F, F♯7→F7, G♯m→Gm), 헤더 산조대금 B → C키 대금 B♭. 음원 sync-audio/달빛_피아노현악_Bb_v1.m4a = 달빛_피아노현악_B_v3.m4a 를 ffmpeg rubberband pitch=2^(-1/12) tempo=1 formant=preserved, +0.45dB·리미터 −1.5dBFS → −14.0 LUFS, 시각 어긋남 0. 글꼴: 앱 Noto Serif. 만드는 법: digital/달빛-현악-정악-Ab.json 을 복사해 글자만 바꿈.",
+ "note": "카드 이름 달빛-현악-C키-Bb(처음 이름 달빛-현악-C키-B, 사용자 지시 2026-12-12). 달빛-현악-C♯키-B(예전 이름 달빛-현악-산조-B) 카드(digital/달빛.json)의 정간보(율명·그리드·앵커)를 그대로 쓰고 음원만 길이·박 그대로 반음 내림(B장조 → B♭장조). 가사열 화음 이름도 반음 내려 적음(B→B♭, C♯m→Cm, D♯→D, D♯m→Dm, F♯→F, F♯7→F7, G♯m→Gm), 헤더 산조대금 B → C키 대금 B♭. 음원 sync-audio/달빛_피아노현악_Bb_v1.m4a = 달빛_피아노현악_B_v3.m4a 를 ffmpeg rubberband pitch=2^(-1/12) tempo=1 formant=preserved, +0.45dB·리미터 −1.5dBFS → −14.0 LUFS, 시각 어긋남 0. 글꼴: 앱 Noto Serif. 만드는 법: digital/달빛-현악-정악-Ab.json 을 복사해 글자만 바꿈.",
  "pages": [
   {
    "n": 1,

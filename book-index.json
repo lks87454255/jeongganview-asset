@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-12T07:31:48Z",
+  "generated": "2026-12-12T07:56:43Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -89,10 +89,10 @@
           "syncDurationSec": 232
         },
         {
-          "name": "달빛-현악-C키-B",
-          "fileName": "달빛-현악-C키-B.pdf",
-          "path": "book/AI 음원/달빛-현악-C키-B.pdf",
-          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EB%8B%AC%EB%B9%9B-%ED%98%84%EC%95%85-C%ED%82%A4-B.pdf",
+          "name": "달빛-현악-C키-Bb",
+          "fileName": "달빛-현악-C키-Bb.pdf",
+          "path": "book/AI 음원/달빛-현악-C키-Bb.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EB%8B%AC%EB%B9%9B-%ED%98%84%EC%95%85-C%ED%82%A4-Bb.pdf",
           "sizeBytes": 114185,
           "pageCount": 1,
           "songs": [
