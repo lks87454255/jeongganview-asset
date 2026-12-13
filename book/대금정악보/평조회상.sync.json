@@ -3120,7 +3120,7 @@
     "page": 7,
     "grid": 1,
     "col": 1,
-    "row": 6
+    "row": 7.0
    },
    "anchors": [
     {
@@ -3509,11 +3509,18 @@
      "row": 5.0
     },
     {
-     "t": 182200,
+     "t": 180650,
      "page": 7,
      "grid": 1,
      "col": 1,
      "row": 6.0
+    },
+    {
+     "t": 182200,
+     "page": 7,
+     "grid": 1,
+     "col": 1,
+     "row": 7.0
     }
    ],
    "durationMs": 182298,
@@ -3543,7 +3550,7 @@
      "medianMoveMs": 301,
      "maxMoveMs": 301
     },
-    "dolFix": "2026-12-13 7쪽 1열 돌장 = 이 음원 171.2~182.2초(대금 음높이로 읽음)"
+    "dolFix": "2026-12-13 7쪽 돌장(1열 10행) 1~7행 = 이 음원 171.2~182.2초, 8~10행은 상현도드리 음원 처음(대금 음높이로 읽음)"
    }
   },
   {
@@ -3553,8 +3560,8 @@
    "from": {
     "page": 7,
     "grid": 1,
-    "col": 3,
-    "row": 0
+    "col": 1,
+    "row": 7.0
    },
    "to": {
     "page": 8,
@@ -3567,510 +3574,531 @@
      "t": 0,
      "page": 7,
      "grid": 1,
-     "col": 3,
-     "row": 0.0
+     "col": 1,
+     "row": 7.0
+    },
+    {
+     "t": 300,
+     "page": 7,
+     "grid": 1,
+     "col": 1,
+     "row": 7.0
+    },
+    {
+     "t": 2050,
+     "page": 7,
+     "grid": 1,
+     "col": 1,
+     "row": 8.0
+    },
+    {
+     "t": 3900,
+     "page": 7,
+     "grid": 1,
+     "col": 1,
+     "row": 9.0
     },
     {
      "t": 5850,
      "page": 7,
-     "grid": 1,
-     "col": 3,
+     "grid": 2,
+     "col": 2,
      "row": 0.0
     },
     {
      "t": 7050,
      "page": 7,
-     "grid": 1,
-     "col": 3,
+     "grid": 2,
+     "col": 2,
      "row": 1.0
     },
     {
      "t": 8300,
      "page": 7,
-     "grid": 1,
-     "col": 3,
+     "grid": 2,
+     "col": 2,
      "row": 2.0
     },
     {
      "t": 9600,
      "page": 7,
-     "grid": 1,
-     "col": 3,
+     "grid": 2,
+     "col": 2,
      "row": 3.0
     },
     {
      "t": 11100,
      "page": 7,
-     "grid": 1,
-     "col": 3,
+     "grid": 2,
+     "col": 2,
      "row": 4.0
     },
     {
      "t": 12400,
      "page": 7,
-     "grid": 1,
-     "col": 3,
+     "grid": 2,
+     "col": 2,
      "row": 5.0
     },
     {
      "t": 14000,
      "page": 7,
-     "grid": 1,
-     "col": 4,
+     "grid": 2,
+     "col": 3,
      "row": 0.0
     },
     {
      "t": 16957,
      "page": 7,
-     "grid": 1,
-     "col": 4,
+     "grid": 2,
+     "col": 3,
      "row": 2.0
     },
     {
      "t": 19934,
      "page": 7,
-     "grid": 1,
-     "col": 4,
+     "grid": 2,
+     "col": 3,
      "row": 4.0
     },
     {
      "t": 22981,
      "page": 7,
-     "grid": 1,
-     "col": 5,
+     "grid": 2,
+     "col": 4,
      "row": 0.0
     },
     {
      "t": 25767,
      "page": 7,
-     "grid": 1,
-     "col": 5,
+     "grid": 2,
+     "col": 4,
      "row": 2.0
     },
     {
      "t": 28556,
      "page": 7,
-     "grid": 1,
-     "col": 5,
+     "grid": 2,
+     "col": 4,
      "row": 4.0
     },
     {
      "t": 31351,
      "page": 7,
-     "grid": 1,
-     "col": 6,
+     "grid": 2,
+     "col": 5,
      "row": 0.0
     },
     {
      "t": 34369,
      "page": 7,
-     "grid": 1,
-     "col": 6,
+     "grid": 2,
+     "col": 5,
      "row": 2.0
     },
     {
      "t": 37208,
      "page": 7,
-     "grid": 1,
-     "col": 6,
+     "grid": 2,
+     "col": 5,
      "row": 4.0
     },
     {
      "t": 39839,
      "page": 7,
-     "grid": 1,
-     "col": 7,
+     "grid": 2,
+     "col": 6,
      "row": 0.0
     },
     {
      "t": 42501,
      "page": 7,
-     "grid": 1,
-     "col": 7,
+     "grid": 2,
+     "col": 6,
      "row": 2.0
     },
     {
      "t": 45127,
      "page": 7,
-     "grid": 1,
-     "col": 7,
+     "grid": 2,
+     "col": 6,
      "row": 4.0
     },
     {
      "t": 47739,
      "page": 7,
-     "grid": 1,
-     "col": 8,
+     "grid": 2,
+     "col": 7,
      "row": 0.0
     },
     {
      "t": 50550,
      "page": 7,
-     "grid": 1,
-     "col": 8,
+     "grid": 2,
+     "col": 7,
      "row": 2.0
     },
     {
      "t": 53361,
      "page": 7,
-     "grid": 1,
-     "col": 8,
+     "grid": 2,
+     "col": 7,
      "row": 4.0
     },
     {
      "t": 56141,
      "page": 7,
-     "grid": 1,
-     "col": 9,
+     "grid": 2,
+     "col": 8,
      "row": 0.0
     },
     {
      "t": 58735,
      "page": 7,
-     "grid": 1,
-     "col": 9,
+     "grid": 2,
+     "col": 8,
      "row": 2.0
     },
     {
      "t": 61229,
      "page": 7,
-     "grid": 1,
-     "col": 9,
+     "grid": 2,
+     "col": 8,
      "row": 4.0
     },
     {
      "t": 63671,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 1,
      "row": 0.0
     },
     {
      "t": 66215,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 1,
      "row": 2.0
     },
     {
      "t": 68795,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 1,
      "row": 4.0
     },
     {
      "t": 71532,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 2,
      "row": 0.0
     },
     {
      "t": 74329,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 2,
      "row": 2.0
     },
     {
      "t": 76867,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 2,
      "row": 4.0
     },
     {
      "t": 79385,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 3,
      "row": 0.0
     },
     {
      "t": 81903,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 3,
      "row": 2.0
     },
     {
      "t": 84498,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 3,
      "row": 4.0
     },
     {
      "t": 87371,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 4,
      "row": 0.0
     },
     {
      "t": 90304,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 4,
      "row": 2.0
     },
     {
      "t": 93003,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 4,
      "row": 4.0
     },
     {
      "t": 95571,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 5,
      "row": 0.0
     },
     {
      "t": 98090,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 5,
      "row": 2.0
     },
     {
      "t": 100594,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 5,
      "row": 4.0
     },
     {
      "t": 103189,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 6,
      "row": 0.0
     },
     {
      "t": 106008,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 6,
      "row": 2.0
     },
     {
      "t": 108744,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 6,
      "row": 4.0
     },
     {
      "t": 111459,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 7,
      "row": 0.0
     },
     {
      "t": 114243,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 7,
      "row": 2.0
     },
     {
      "t": 116828,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 7,
      "row": 4.0
     },
     {
      "t": 119375,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 8,
      "row": 0.0
     },
     {
      "t": 121977,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 8,
      "row": 2.0
     },
     {
      "t": 124532,
      "page": 7,
-     "grid": 2,
+     "grid": 3,
      "col": 8,
      "row": 4.0
     },
     {
      "t": 127026,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 1,
      "row": 0.0
     },
     {
      "t": 129608,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 1,
      "row": 2.0
     },
     {
      "t": 132264,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 1,
      "row": 4.0
     },
     {
      "t": 134834,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 2,
      "row": 0.0
     },
     {
      "t": 137345,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 2,
      "row": 2.0
     },
     {
      "t": 139867,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 2,
      "row": 4.0
     },
     {
      "t": 142448,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 3,
      "row": 0.0
     },
     {
      "t": 144987,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 3,
      "row": 2.0
     },
     {
      "t": 147507,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 3,
      "row": 4.0
     },
     {
      "t": 150045,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 4,
      "row": 0.0
     },
     {
      "t": 152558,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 4,
      "row": 2.0
     },
     {
      "t": 155050,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 4,
      "row": 4.0
     },
     {
      "t": 157543,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 5,
      "row": 0.0
     },
     {
      "t": 160095,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 5,
      "row": 2.0
     },
     {
      "t": 162747,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 5,
      "row": 4.0
     },
     {
      "t": 165258,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 6,
      "row": 0.0
     },
     {
      "t": 167607,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 6,
      "row": 2.0
     },
     {
      "t": 169954,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 6,
      "row": 4.0
     },
     {
      "t": 172399,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 7,
      "row": 0.0
     },
     {
      "t": 174962,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 7,
      "row": 2.0
     },
     {
      "t": 177549,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 7,
      "row": 4.0
     },
     {
      "t": 180092,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 8,
      "row": 0.0
     },
     {
      "t": 182559,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 8,
      "row": 2.0
     },
     {
      "t": 185033,
      "page": 7,
-     "grid": 3,
+     "grid": 4,
      "col": 8,
      "row": 4.0
     },
@@ -4341,7 +4369,7 @@
      "medianMoveMs": 636,
      "maxMoveMs": 1029
     },
-    "dolFix": "2026-12-13 7쪽 2열(장구 장단) 건너뜀. 1장 첫 열(3열) = 5.85초, 3열은 대금 음높이로 정간마다"
+    "dolFix": "2026-12-13 돌장 8~10행 = 0.3~5.85초, 7쪽 장구 장단 열 건너뜀, 1장 첫 열 = 5.85초"
    }
   },
   {

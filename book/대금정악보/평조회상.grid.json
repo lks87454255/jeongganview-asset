@@ -450,16 +450,28 @@
   "7": [
    {
     "gridId": 1,
-    "cols": 9,
-    "rows": 6,
+    "cols": 1,
+    "rows": 10,
     "columnConfigs": [
      {
       "colIndex": 1,
       "startRow": 1,
-      "endRow": 6
-     },
+      "endRow": 10
+     }
+    ],
+    "x": 0.7542,
+    "y": 0.16,
+    "width": 0.0794,
+    "height": 0.3859,
+    "title": "평조회상 · 상현도드리"
+   },
+   {
+    "gridId": 2,
+    "cols": 8,
+    "rows": 6,
+    "columnConfigs": [
      {
-      "colIndex": 2,
+      "colIndex": 1,
       "startRow": 1,
       "endRow": 6,
       "skipRows": [
@@ -470,6 +482,11 @@
        5,
        6
       ]
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 6
      },
      {
       "colIndex": 3,
@@ -500,21 +517,16 @@
       "colIndex": 8,
       "startRow": 1,
       "endRow": 6
-     },
-     {
-      "colIndex": 9,
-      "startRow": 1,
-      "endRow": 6
      }
     ],
     "x": 0.1187,
     "y": 0.1595,
-    "width": 0.7149,
+    "width": 0.6355,
     "height": 0.2339,
     "title": "평조회상 · 상현도드리"
    },
    {
-    "gridId": 2,
+    "gridId": 3,
     "cols": 8,
     "rows": 6,
     "columnConfigs": [
@@ -566,7 +578,7 @@
     "title": "평조회상 · 상현도드리"
    },
    {
-    "gridId": 3,
+    "gridId": 4,
     "cols": 8,
     "rows": 6,
     "columnConfigs": [
