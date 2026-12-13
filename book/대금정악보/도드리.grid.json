@@ -947,50 +947,6 @@
     "height": 0.2996,
     "title": "도드리 · 웃도드리"
    }
-  ],
-  "9": [
-   {
-    "gridId": 1,
-    "cols": 6,
-    "rows": 6,
-    "columnConfigs": [
-     {
-      "colIndex": 1,
-      "startRow": 1,
-      "endRow": 6
-     },
-     {
-      "colIndex": 2,
-      "startRow": 1,
-      "endRow": 6
-     },
-     {
-      "colIndex": 3,
-      "startRow": 1,
-      "endRow": 6
-     },
-     {
-      "colIndex": 4,
-      "startRow": 1,
-      "endRow": 6
-     },
-     {
-      "colIndex": 5,
-      "startRow": 1,
-      "endRow": 6
-     },
-     {
-      "colIndex": 6,
-      "startRow": 1,
-      "endRow": 6
-     }
-    ],
-    "x": 0.3601,
-    "y": 0.6367,
-    "width": 0.4766,
-    "height": 0.2996,
-    "title": "도드리 · 웃도드리"
-   }
   ]
  }
 }
