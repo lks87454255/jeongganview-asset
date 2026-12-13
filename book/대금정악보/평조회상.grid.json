@@ -461,7 +461,15 @@
      {
       "colIndex": 2,
       "startRow": 1,
-      "endRow": 6
+      "endRow": 6,
+      "skipRows": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ]
      },
      {
       "colIndex": 3,
