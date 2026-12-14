@@ -6,47 +6,47 @@
       {
         "gridId": 1,
         "cols": 8,
-        "rows": 16,
+        "rows": 24,
         "columnConfigs": [
           {
             "colIndex": 1,
             "startRow": 1,
-            "endRow": 16
+            "endRow": 24
           },
           {
             "colIndex": 2,
             "startRow": 1,
-            "endRow": 16
+            "endRow": 24
           },
           {
             "colIndex": 3,
             "startRow": 1,
-            "endRow": 16
+            "endRow": 24
           },
           {
             "colIndex": 4,
             "startRow": 1,
-            "endRow": 16
+            "endRow": 24
           },
           {
             "colIndex": 5,
             "startRow": 1,
-            "endRow": 16
+            "endRow": 24
           },
           {
             "colIndex": 6,
             "startRow": 1,
-            "endRow": 16
+            "endRow": 24
           },
           {
             "colIndex": 7,
             "startRow": 1,
-            "endRow": 16
+            "endRow": 24
           },
           {
             "colIndex": 8,
             "startRow": 1,
-            "endRow": 16
+            "endRow": 24
           }
         ],
         "x": 0.0294,
@@ -60,32 +60,32 @@
       {
         "gridId": 1,
         "cols": 5,
-        "rows": 16,
+        "rows": 24,
         "columnConfigs": [
           {
             "colIndex": 1,
             "startRow": 1,
-            "endRow": 16
+            "endRow": 24
           },
           {
             "colIndex": 2,
             "startRow": 1,
-            "endRow": 16
+            "endRow": 24
           },
           {
             "colIndex": 3,
             "startRow": 1,
-            "endRow": 16
+            "endRow": 24
           },
           {
             "colIndex": 4,
             "startRow": 1,
-            "endRow": 16
+            "endRow": 24
           },
           {
             "colIndex": 5,
             "startRow": 1,
-            "endRow": 16
+            "endRow": 24
           }
         ],
         "x": 0.3824,
@@ -108,5 +108,5 @@
       "grid": 1
     }
   ],
-  "beatsPerBar": 4
+  "beatsPerBar": 2
 }
