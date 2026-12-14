@@ -10,7 +10,7 @@
         "columnConfigs": [
           {
             "colIndex": 1,
-            "startRow": 1,
+            "startRow": 22,
             "endRow": 24
           },
           {
@@ -59,7 +59,7 @@
     "2": [
       {
         "gridId": 1,
-        "cols": 5,
+        "cols": 6,
         "rows": 24,
         "columnConfigs": [
           {
@@ -86,11 +86,16 @@
             "colIndex": 5,
             "startRow": 1,
             "endRow": 24
+          },
+          {
+            "colIndex": 6,
+            "startRow": 1,
+            "endRow": 18
           }
         ],
-        "x": 0.3824,
+        "x": 0.2647,
         "y": 0.0832,
-        "width": 0.5882,
+        "width": 0.7059,
         "height": 0.8954,
         "title": "훨훨훨-C♯m · 훨훨훨"
       }
