@@ -5,12 +5,12 @@
     "1": [
       {
         "gridId": 1,
-        "cols": 8,
+        "cols": 6,
         "rows": 24,
         "columnConfigs": [
           {
             "colIndex": 1,
-            "startRow": 22,
+            "startRow": 1,
             "endRow": 24
           },
           {
@@ -35,16 +35,6 @@
           },
           {
             "colIndex": 6,
-            "startRow": 1,
-            "endRow": 24
-          },
-          {
-            "colIndex": 7,
-            "startRow": 1,
-            "endRow": 24
-          },
-          {
-            "colIndex": 8,
             "startRow": 1,
             "endRow": 24
           }
@@ -90,12 +80,12 @@
           {
             "colIndex": 6,
             "startRow": 1,
-            "endRow": 18
+            "endRow": 24
           }
         ],
-        "x": 0.2647,
+        "x": 0.0294,
         "y": 0.0832,
-        "width": 0.7059,
+        "width": 0.9412,
         "height": 0.8954,
         "title": "훨훨훨-Bbm · 훨훨훨"
       }
