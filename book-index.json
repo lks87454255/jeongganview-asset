@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-14T05:25:35Z",
+  "generated": "2026-12-14T05:33:25Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -437,7 +437,7 @@
           "fileName": "훨훨훨-Bbm.pdf",
           "path": "book/AI 음원/훨훨훨-Bbm.pdf",
           "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%ED%9B%A8%ED%9B%A8%ED%9B%A8-Bbm.pdf",
-          "sizeBytes": 155163,
+          "sizeBytes": 154903,
           "pageCount": 2,
           "songs": [
             {
@@ -457,7 +457,7 @@
           "fileName": "훨훨훨-C♯m.pdf",
           "path": "book/AI 음원/훨훨훨-C♯m.pdf",
           "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%ED%9B%A8%ED%9B%A8%ED%9B%A8-C%E2%99%AFm.pdf",
-          "sizeBytes": 154325,
+          "sizeBytes": 154065,
           "pageCount": 2,
           "songs": [
             {
