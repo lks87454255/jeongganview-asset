@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-16T13:34:22Z",
+  "generated": "2026-12-16T13:37:38Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -5482,6 +5482,20 @@
           "source": "2권 30쪽"
         },
         {
+          "name": "In the arms of an angel",
+          "title": "In the arms of an angel",
+          "fileName": "In the arms of an angel.csv",
+          "path": "sheets/대금율보/csv/외국곡·창작곡/In the arms of an angel.csv",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/sheets/%EB%8C%80%EA%B8%88%EC%9C%A8%EB%B3%B4/csv/%EC%99%B8%EA%B5%AD%EA%B3%A1%C2%B7%EC%B0%BD%EC%9E%91%EA%B3%A1/In%20the%20arms%20of%20an%20angel.csv",
+          "sizeBytes": 4272,
+          "beat": "3/4",
+          "rows": 12,
+          "pages": 4,
+          "sha256": "f08c2747986194ffd596fa2922fef95c9994454623746c0acb9865899545f202",
+          "status": "오선보 판독(2026-12-16)",
+          "source": "Sarah McLachlan 'Angel'(1997) 리드시트(D장조 6/8), A♭장조로 옮김"
+        },
+        {
           "name": "L'IMMENSITA",
           "title": "L'IMMENSITA",
           "fileName": "L'IMMENSITA.csv",
@@ -9393,6 +9407,6 @@
   ],
   "_total": {
     "categories": 11,
-    "files": 681
+    "files": 682
   }
 }
