@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-16T08:46:57Z",
+  "generated": "2026-12-16T12:43:19Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -32,7 +32,9 @@
               "title": "Angel",
               "page": 4
             }
-          ]
+          ],
+          "hasSync": true,
+          "syncDurationSec": 270
         },
         {
           "name": "Arirang & Amazing grace",

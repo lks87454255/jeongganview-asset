@@ -4,7 +4,7 @@
  "source_pdf": "digital/민요-빈쪽.pdf",
  "fonts": "noto",
  "uniform_pt": 28,
- "note": "Angel(Sarah McLachlan, 1997) 정악대금 A♭장조. 원본: 에셋 print/Angel-1.jpg·Angel-2.jpg(오선 리드시트 C장조, 3/4, ♩=117)를 +8반음 옮김. 곡 차례 못갖춘마디 → 1~73 → D.S. 2~67 → Coda 74~88 을 펼쳐 한 열 4마디. 가사·음원 없음. scripts/make_angel.py",
+ "note": "Angel(Sarah McLachlan, 1997) 정악대금 A♭장조. 원본: 에셋 print/Angel-1.jpg·Angel-2.jpg(오선 리드시트 C장조, 3/4, ♩=117)를 +8반음 옮김. 곡 차례 못갖춘마디 → 1~73 → D.S. 2~67 → Coda 74~88 을 펼쳐 한 열 4마디. 가사 없음. 음원 sync-audio/Angel_Ab_v1.m4a(원곡 D♭ → 5반음 내림). scripts/make_angel.py",
  "songs": [
   {
    "title": "Angel",
