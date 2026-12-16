@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-16T13:05:33Z",
+  "generated": "2026-12-16T13:34:21Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -51,6 +51,34 @@
           ],
           "hasSync": true,
           "syncDurationSec": 230
+        },
+        {
+          "name": "In the arms of an angel-정악-Ab",
+          "fileName": "In the arms of an angel-정악-Ab.pdf",
+          "path": "book/AI 음원/In the arms of an angel-정악-Ab.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/In%20the%20arms%20of%20an%20angel-%EC%A0%95%EC%95%85-Ab.pdf",
+          "sizeBytes": 215274,
+          "pageCount": 4,
+          "songs": [
+            {
+              "title": "In the arms of an angel",
+              "page": 1
+            },
+            {
+              "title": "In the arms of an angel",
+              "page": 2
+            },
+            {
+              "title": "In the arms of an angel",
+              "page": 3
+            },
+            {
+              "title": "In the arms of an angel",
+              "page": 4
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 270
         },
         {
           "name": "그 저녁 무렵부터 새벽이 오기까지-정악-Bbm",
@@ -3981,6 +4009,6 @@
   "adminCategories": [],
   "_total": {
     "categories": 8,
-    "files": 260
+    "files": 261
   }
 }
