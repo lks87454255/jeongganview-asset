@@ -1,14 +1,14 @@
 {
  "version": 1,
  "pdf": "book/AI 음원/Angel-정악-Ab.pdf",
- "note": "음원: Angel_Ab_v1.m4a — Angel.mp3(Sarah McLachlan 'Angel', 유튜브 941CdaJUl4E 소리, D♭장조 4:30)를 5반음 내림(rubberband, 빠르기·길이 그대로, −14 LUFS, 사용자 지시 2026-12-16). ♩=117.05(한 마디 1.5378초), 못갖춘마디 첫 박 11.385초(앞은 전주, 1열 처음에서 기다림). 곡 차례 1~73 → D.S. 2~67 → Coda 74~88 이 음원과 같음(악보 선율·화음 크로마 ↔ 음원 크로마 정렬로 확인, 박은 소리 시작 세기에 맞춤, 8마디마다 어긋남 ±0.025초). 끝 249.74초 뒤 후주는 끝 자리에서 기다림. 앵커는 정간마다. scripts/make_angel.py --sync",
+ "note": "음원: Angel_Ab_MR_v2.m4a — Angel.mp3(Sarah McLachlan 'Angel', 유튜브 941CdaJUl4E 소리, D♭장조 4:30)에서 목소리를 빼고(Demucs htdemucs, 사용자 지시 2026-12-16) 5반음 내림(rubberband, 빠르기·길이 그대로, −14 LUFS, 사용자 지시 2026-12-16). ♩=117.05(한 마디 1.5378초), 못갖춘마디 첫 박 11.385초(앞은 전주, 1열 처음에서 기다림). 곡 차례 1~73 → D.S. 2~67 → Coda 74~88 이 음원과 같음(악보 선율·화음 크로마 ↔ 음원 크로마 정렬로 확인, 박은 소리 시작 세기에 맞춤, 8마디마다 어긋남 ±0.025초). 끝 249.74초 뒤 후주는 끝 자리에서 기다림. 앵커는 정간마다. scripts/make_angel.py --sync",
  "tracks": [
   {
-   "clipid": "asset:sync-audio/Angel_Ab_v1.m4a",
-   "title": "Angel (Sarah McLachlan, A♭)",
-   "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/sync-audio/Angel_Ab_v1.m4a",
-   "bytes": 8602919,
-   "durationMs": 270002,
+   "clipid": "asset:sync-audio/Angel_Ab_MR_v2.m4a",
+   "title": "Angel MR (A♭, 목소리 뺌)",
+   "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/sync-audio/Angel_Ab_MR_v2.m4a",
+   "bytes": 8634226,
+   "durationMs": 269935,
    "from": {
     "page": 1,
     "grid": 1,
@@ -3299,7 +3299,7 @@
     ],
     [
      249744,
-     270002
+     269935
     ]
    ],
    "anchorSource": "score-audio"
