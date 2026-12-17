@@ -5,7 +5,7 @@
  "fonts": "noto",
  "page_label": "song",
  "uniform_max_pt": 28.0,
- "note": "발표곡 카드 — 악보는 Arirang & Amazing grace 와 같다(같은 곡 데이터를 복사, scripts/arrange_amazing_p2_pangpang.py data). 음원 Arirang_Amazing_grace_팡팡_Gb_v1.m4a(G_v4 를 반음 내려 G♭, 2026-12-18 사용자 지시): 1·3쪽 원래 음원 그대로, 2쪽만 팡팡 소리. 원본 악보 메모: 어메이징 그레이스 + 아리랑(산조대금, 원본 G♭ · 3/4 · 6관청) — 음원 Arirang & Amazing grace.mp3(G장조). 원본: docs/음원/KakaoTalk_Photo_2026-12-03-21-58-29 002·003·001.jpeg(①②③쪽). ①쪽 아리랑 → 어메이징(원본 9열 간주 칸 지움), ②·③쪽 어메이징 | 아리랑 두 열 한 쌍(동시에 연주, 그리드 한 열), ③쪽 끝 쌍은 둘째 쌍 되풀이. 율명은 원본 그대로, 헤더 조·코드는 G♭(원본 조, 음원도 G♭ 로 내림). scripts/make_amazing_arirang.py",
+ "note": "발표곡 카드 — 악보는 Arirang & Amazing grace 와 같다(같은 곡 데이터를 복사, scripts/arrange_amazing_p2_pangpang.py data). 음원 Arirang_Amazing_grace_팡팡_Gb_v2.m4a(원래 녹음만 반음 내리고 2쪽은 G♭ 으로 합성, 2026-12-18 사용자 지시): 1·3쪽 원래 음원 그대로, 2쪽만 팡팡 소리. 원본 악보 메모: 어메이징 그레이스 + 아리랑(산조대금, 원본 G♭ · 3/4 · 6관청) — 음원 Arirang & Amazing grace.mp3(G장조). 원본: docs/음원/KakaoTalk_Photo_2026-12-03-21-58-29 002·003·001.jpeg(①②③쪽). ①쪽 아리랑 → 어메이징(원본 9열 간주 칸 지움), ②·③쪽 어메이징 | 아리랑 두 열 한 쌍(동시에 연주, 그리드 한 열), ③쪽 끝 쌍은 둘째 쌍 되풀이. 율명은 원본 그대로, 헤더 조·코드는 G♭(원본 조, 음원도 G♭ 로 내림). scripts/make_amazing_arirang.py",
  "songs": [
   {
    "title": "Arirang & Amazing grace-팡팡",
