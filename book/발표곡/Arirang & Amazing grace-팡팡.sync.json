@@ -1,13 +1,13 @@
 {
  "version": 1,
  "pdf": "book/발표곡/Arirang & Amazing grace-팡팡.pdf",
- "note": "음원: Arirang_Amazing_grace_팡팡_G_v4.m4a — Arirang_Amazing_grace.mp3(G장조)의 1쪽(0~141.7초)·3쪽(185.3초~끝)은 그대로, 2쪽만 팡팡 소리로 바꿔 끼움(1정간 0.54초, 1·2열 팡팡 첫 회, 3·4열 몰아치기 + 일렉 기타, 2쪽 시작·3열 시작 팡, 끝 마디 스네어 롤). 1쪽 앵커 = 원래 그대로, 2쪽 = 정간마다, 3쪽 = 원래 앵커 -17.68초. scripts/arrange_amazing_p2_pangpang.py audio",
+ "note": "음원: Arirang_Amazing_grace_팡팡_Gb_v1.m4a — 팡팡_G_v4 를 반음 내려 G♭(ffmpeg rubberband, 길이·앵커 그대로, 2026-12-18 사용자 지시). G_v4: Arirang_Amazing_grace.mp3(G장조)의 1쪽(0~141.7초)·3쪽(185.3초~끝)은 그대로, 2쪽만 팡팡 소리로 바꿔 끼움(1정간 0.54초, 1·2열 팡팡 첫 회, 3·4열 몰아치기 + 일렉 기타, 2쪽 시작·3열 시작 팡, 끝 마디 스네어 롤). 1쪽 앵커 = 원래 그대로, 2쪽 = 정간마다, 3쪽 = 원래 앵커 -17.68초. scripts/arrange_amazing_p2_pangpang.py audio",
  "tracks": [
   {
-   "clipid": "asset:sync-audio/Arirang_Amazing_grace_팡팡_G_v4.m4a",
+   "clipid": "asset:sync-audio/Arirang_Amazing_grace_팡팡_Gb_v1.m4a",
    "title": "Arirang & Amazing grace-팡팡",
-   "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/sync-audio/Arirang_Amazing_grace_%ED%8C%A1%ED%8C%A1_G_v4.m4a",
-   "bytes": 5154321,
+   "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/sync-audio/Arirang_Amazing_grace_%ED%8C%A1%ED%8C%A1_Gb_v1.m4a",
+   "bytes": 5154382,
    "durationMs": 212755,
    "from": {
     "page": 1,
