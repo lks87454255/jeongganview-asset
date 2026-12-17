@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-16T13:37:36Z",
+  "generated": "2026-12-17T06:29:30Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -3507,6 +3507,22 @@
       "name": "발표곡",
       "files": [
         {
+          "name": "Arirang & Amazing grace-팡팡",
+          "fileName": "Arirang & Amazing grace-팡팡.pdf",
+          "path": "book/발표곡/Arirang & Amazing grace-팡팡.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/%EB%B0%9C%ED%91%9C%EA%B3%A1/Arirang%20%26%20Amazing%20grace-%ED%8C%A1%ED%8C%A1.pdf",
+          "sizeBytes": 137280,
+          "pageCount": 3,
+          "songs": [
+            {
+              "title": "Arirang & Amazing grace-팡팡",
+              "page": 1
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 213
+        },
+        {
           "name": "청성곡-하진규-실황",
           "fileName": "청성곡-하진규-실황.pdf",
           "path": "book/발표곡/청성곡-하진규-실황.pdf",
@@ -4009,6 +4025,6 @@
   "adminCategories": [],
   "_total": {
     "categories": 8,
-    "files": 261
+    "files": 262
   }
 }
