@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T02:32:32Z",
+  "generated": "2026-12-19T06:39:08Z",
   "videos": [
     {
       "fileName": "귀연-산조-Ab-율명.mp4",
@@ -144,6 +144,14 @@
       "size": 4533225,
       "duration": 305.2,
       "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%82%AC%EB%9E%91%ED%95%9C%20%ED%9B%84%EC%97%90-Cm-%EC%9C%A8%EB%AA%85.jpg"
+    },
+    {
+      "fileName": "사명-Cm-율명.mp4",
+      "title": "사명-Cm",
+      "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%82%AC%EB%AA%85-Cm-%EC%9C%A8%EB%AA%85.mp4",
+      "size": 3210317,
+      "duration": 201.0,
+      "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%82%AC%EB%AA%85-Cm-%EC%9C%A8%EB%AA%85.jpg"
     },
     {
       "fileName": "새타령-Cm-율명.mp4",
@@ -304,6 +312,30 @@
       "size": 2134108,
       "duration": 147.2,
       "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%A0%95%EB%8F%99%EB%8C%80%EA%B0%90-Eb-%EC%9C%A8%EB%AA%85.jpg"
+    },
+    {
+      "fileName": "조각배-Cm-율명.mp4",
+      "title": "조각배-Cm",
+      "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%A1%B0%EA%B0%81%EB%B0%B0-Cm-%EC%9C%A8%EB%AA%85.mp4",
+      "size": 3386616,
+      "duration": 226.9,
+      "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%A1%B0%EA%B0%81%EB%B0%B0-Cm-%EC%9C%A8%EB%AA%85.jpg"
+    },
+    {
+      "fileName": "조각배-Dm-율명.mp4",
+      "title": "조각배-Dm",
+      "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%A1%B0%EA%B0%81%EB%B0%B0-Dm-%EC%9C%A8%EB%AA%85.mp4",
+      "size": 3167003,
+      "duration": 212.7,
+      "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%A1%B0%EA%B0%81%EB%B0%B0-Dm-%EC%9C%A8%EB%AA%85.jpg"
+    },
+    {
+      "fileName": "조각배-Gm-율명.mp4",
+      "title": "조각배-Gm",
+      "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%A1%B0%EA%B0%81%EB%B0%B0-Gm-%EC%9C%A8%EB%AA%85.mp4",
+      "size": 3389114,
+      "duration": 227.1,
+      "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%A1%B0%EA%B0%81%EB%B0%B0-Gm-%EC%9C%A8%EB%AA%85.jpg"
     },
     {
       "fileName": "주의 친절한 팔에 안기세-Bbm-율명.mp4",
