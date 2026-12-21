@@ -1,0 +1,1208 @@
+{
+ "title": "다향-단소-Ebm",
+ "book": "AI 음원",
+ "source_pdf": "digital/민요-빈쪽.pdf",
+ "fonts": "noto",
+ "uniform_pt": 23.53,
+ "note": "다향-정악-Cm 을 단3도(세 율) 올린 단소 판(사용자 지시 2026-12-20: 林仲林 으로 시작). 율명 黃=E♭4 기준으로 모두 +3율, 반주 화음 이름도 +3반음(Cm → E♭m 등), 헤더 '단소 E♭m'. 정간·배치·쉼표는 다향-정악-Cm 그대로. 원본: 국악이 꽃피는 나무 70·71쪽(곡번호 35, 작곡 지원석). 음원: 다향_Cm_v3.m4a 를 단3도 올린 다향_Ebm_v1.m4a(ffmpeg rubberband pitch=2^(3/12), 길이 그대로 → 싱크 시각 같음). 글꼴: 앱 Noto Serif. 정간보 연주 'AI 음원' 분류.",
+ "songs": [
+  {
+   "title": "다향",
+   "page": 1,
+   "grid": 1
+  }
+ ],
+ "pages": [
+  {
+   "n": 1,
+   "kind": "jeonggan",
+   "px": [
+    595,
+    841
+   ],
+   "rect": [
+    0,
+    0,
+    595.0,
+    841.0
+   ],
+   "size": [
+    595.0,
+    841.0
+   ],
+   "janggu": [],
+   "songs": [
+    {
+     "ids": [
+      1
+     ],
+     "title": null,
+     "name": "다향"
+    }
+   ],
+   "outline_pt": 1.1,
+   "uniform_size": true,
+   "texts": [
+    {
+     "t": "다향",
+     "dir": "h",
+     "font": "kob",
+     "x": 297.5,
+     "y": 0,
+     "size": 18,
+     "size_pt": 18.0,
+     "align": "center",
+     "header_of": 1,
+     "dy_pt": 17.0
+    },
+    {
+     "t": "단소 E♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 572,
+     "y": 0,
+     "size": 11,
+     "size_pt": 11.0,
+     "align": "right",
+     "header_of": 1,
+     "dy_pt": 8.0
+    },
+    {
+     "t": "4/4",
+     "dir": "h",
+     "font": "ko",
+     "x": 572,
+     "y": 0,
+     "size": 11,
+     "size_pt": 11.0,
+     "align": "right",
+     "header_of": 1,
+     "dy_pt": 27.0
+    },
+    {
+     "t": "B♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 46.0,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.69,
+     "y": 140.12,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G♭maj7",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 140.12,
+     "size": 6.47,
+     "size_pt": 6.47,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 328.38,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "D♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 516.62,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 46.0,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 140.12,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 328.38,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "D♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 516.62,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 140.12,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 328.38,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 704.88,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 46.0,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "D♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 140.12,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G♭maj7",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 234.25,
+     "size": 6.47,
+     "size_pt": 6.47,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 328.38,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 516.62,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 704.88,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 145.69,
+     "y": 46.0,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "D♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 145.69,
+     "y": 140.12,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 145.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 145.69,
+     "y": 328.38,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G♭maj7",
+     "dir": "h",
+     "font": "ko",
+     "x": 145.69,
+     "y": 516.62,
+     "size": 6.47,
+     "size_pt": 6.47,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 145.69,
+     "y": 704.88,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 75.69,
+     "y": 140.12,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 75.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 75.69,
+     "y": 328.38,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 75.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 75.69,
+     "y": 516.62,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 75.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    }
+   ],
+   "blocks": [
+    {
+     "gridId": 1,
+     "cols": [
+      [
+       507.5,
+       553.88
+      ],
+      [
+       437.5,
+       483.88
+      ],
+      [
+       367.5,
+       413.88
+      ],
+      [
+       297.5,
+       343.88
+      ],
+      [
+       227.5,
+       273.88
+      ],
+      [
+       157.5,
+       203.88
+      ],
+      [
+       87.5,
+       133.88
+      ],
+      [
+       17.5,
+       63.88
+      ]
+     ],
+     "rows": [
+      44.0,
+      91.06,
+      138.12,
+      185.19,
+      232.25,
+      279.31,
+      326.38,
+      373.44,
+      420.5,
+      467.56,
+      514.62,
+      561.69,
+      608.75,
+      655.81,
+      702.88,
+      749.94,
+      797.0
+     ],
+     "columnConfigs": [
+      {
+       "colIndex": 1,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 2,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 3,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 4,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 5,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 6,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 7,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 8,
+       "startRow": 1,
+       "endRow": 16
+      }
+     ],
+     "measures": [
+      4,
+      8,
+      12
+     ],
+     "breaths": {},
+     "ticks": {},
+     "cells": [
+      "林仲/林||||林無潢/林|||ㅡ/△|潢無/潢||||無浹㳞/潢|||ㅡ/△",
+      "潕㶂/淋||||潕㶂潕/淋|||ㅡ/△|浹㳞/潢||||浹㳞浹/潢|||ㅡ/△",
+      "潢汰/浹|ㅡ/淋|汰|ㅡ/浹汰|潢/林||||潢汰/浹|ㅡ/淋|㳞/潕|ㅡ/㶂潕|淋㳞/淋|||",
+      "潕/㶂|淋/㳞|淋潕/淋|ㅡ/㳞浹|㳞/淋|浹/㳞|潢|△/潢汰|浹|ㅡ/淋|㳞/汰|ㅡ/浹汰|潢無/潢|||",
+      "無/潢|ㅡ/林仲|林|ㅡ/仲夾|仲/林|ㅡ/夾仲|黃|ㅡ/黃林|仲|ㅡ/林仲夾|仲|ㅡ/夾仲|林/無|ㅡ/潢無|林仲/林|ㅡ",
+      "林無/潢|ㅡ/浹|汰|ㅡ/浹㳞|林/汰|ㅡ/浹汰|潢無/潢|ㅡ|潢汰/浹|ㅡ/林|㳞|ㅡ/浹㳞|淋/㳞|ㅡ/浹㳞|淋㳞/淋|ㅡ/潕",
+      "㶂/淋|ㅡ/潕㶂|潕/㳞|ㅡ/淋潕|淋/㳞|浹/ㅡ㳞浹|潢無/潢|△/潢汰|浹/潢|ㅡ/汰浹|汰/無|ㅡ/汰浹|汰|ㅡ/浹汰|潢無/潢|ㅡ",
+      "林/無|無/潢|林㳞/林|ㅡ/林無|潢/浹|浹/㳞浹|潢無/潢|△/潢汰|浹|ㅡ/淋|㳞|ㅡ/潕㶂潕|淋㳞/淋|||△/淋潕"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kind": "jeonggan",
+   "px": [
+    595,
+    841
+   ],
+   "rect": [
+    0,
+    0,
+    595.0,
+    841.0
+   ],
+   "size": [
+    595.0,
+    841.0
+   ],
+   "janggu": [],
+   "songs": [
+    {
+     "ids": [
+      1
+     ],
+     "title": null,
+     "name": "다향"
+    }
+   ],
+   "outline_pt": 1.1,
+   "uniform_size": true,
+   "texts": [
+    {
+     "t": "다향",
+     "dir": "h",
+     "font": "kob",
+     "x": 297.5,
+     "y": 0,
+     "size": 18,
+     "size_pt": 18.0,
+     "align": "center",
+     "header_of": 1,
+     "dy_pt": 17.0
+    },
+    {
+     "t": "단소 E♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 572,
+     "y": 0,
+     "size": 11,
+     "size_pt": 11.0,
+     "align": "right",
+     "header_of": 1,
+     "dy_pt": 8.0
+    },
+    {
+     "t": "4/4",
+     "dir": "h",
+     "font": "ko",
+     "x": 572,
+     "y": 0,
+     "size": 11,
+     "size_pt": 11.0,
+     "align": "right",
+     "header_of": 1,
+     "dy_pt": 27.0
+    },
+    {
+     "t": "E♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 46.0,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G♭maj7",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 140.12,
+     "size": 6.47,
+     "size_pt": 6.47,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G♭maj7",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 516.62,
+     "size": 6.47,
+     "size_pt": 6.47,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 704.88,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.69,
+     "y": 46.0,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G♭maj7",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.69,
+     "y": 234.25,
+     "size": 6.47,
+     "size_pt": 6.47,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.69,
+     "y": 328.38,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.69,
+     "y": 704.88,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G♭maj7",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 140.12,
+     "size": 6.47,
+     "size_pt": 6.47,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G♭maj7",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 516.62,
+     "size": 6.47,
+     "size_pt": 6.47,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 704.88,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G♭maj7",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 140.12,
+     "size": 6.47,
+     "size_pt": 6.47,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G♭maj7",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 516.62,
+     "size": 6.47,
+     "size_pt": 6.47,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 704.88,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 328.38,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 516.62,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 704.88,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭m7",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 140.12,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 328.38,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 516.62,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "D♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 704.88,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭m",
+     "dir": "h",
+     "font": "ko",
+     "x": 145.69,
+     "y": 140.12,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    }
+   ],
+   "blocks": [
+    {
+     "gridId": 1,
+     "cols": [
+      [
+       507.5,
+       553.88
+      ],
+      [
+       437.5,
+       483.88
+      ],
+      [
+       367.5,
+       413.88
+      ],
+      [
+       297.5,
+       343.88
+      ],
+      [
+       227.5,
+       273.88
+      ],
+      [
+       157.5,
+       203.88
+      ],
+      [
+       87.5,
+       133.88
+      ]
+     ],
+     "rows": [
+      44.0,
+      91.06,
+      138.12,
+      185.19,
+      232.25,
+      279.31,
+      326.38,
+      373.44,
+      420.5,
+      467.56,
+      514.62,
+      561.69,
+      608.75,
+      655.81,
+      702.88,
+      749.94,
+      797.0
+     ],
+     "columnConfigs": [
+      {
+       "colIndex": 1,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 2,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 3,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 4,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 5,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 6,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 7,
+       "startRow": 1,
+       "endRow": 16
+      }
+     ],
+     "measures": [
+      4,
+      8,
+      12
+     ],
+     "breaths": {},
+     "ticks": {},
+     "cells": [
+      "㶂/淋|ㅡ/㶂㴺|㳲/淋|ㅡ/㳲㴺|㳲/㶂|㶂/潕|㶂潕/㶂|△/潕|㶂/淋|ㅡ/㶂㴺|㳲/淋|ㅡ/㴺㳲|㶂/潕|潕/㶂|淋㳞/淋|△/潕",
+      "㳞|ㅡ/浹㳞|淋/㳞|ㅡ/浹汰|浹/淋|汰/淋|潢|△/潢淋|㳞|ㅡ/淋㳞浹|㳞|ㅡ/浹㳞|淋/潕|ㅡ/淋|潕/㶂|ㅡ",
+      "㶂㳲/㴺|ㅡ|㴺㳲|ㅡ|㶂㳲/㴺|ㅡ|㴺㳲|ㅡ|㶂㳲㴺/淋|㶂/㴺|㴺/㳲|ㅡ/㶂㳲|㴺/淋|㶂/㴺|㴺㳲/㶂|潕",
+      "㶂㳲/㴺|ㅡ|㴺㳲|ㅡ|㶂㳲/㴺|ㅡ|㴺㳲|ㅡ|㶂㳲㴺/淋|㶂/㴺|㴺/㳲|ㅡ/㶂㳲|㴺/淋|㶂/㴺|㴺㳲/㶂|潕/淋",
+      "㶂潕/㶂|ㅡ|ㅡ|ㅡ|潕/㶂|淋/㳞|淋|淋/㳞/浹|㳞/淋|浹/㳞|潢無/潢|ㅡ|潕/㶂|淋/㳞|淋潕/淋|ㅡ/㳞浹",
+      "㳞/淋|浹/淋|㳞浹/潢|ㅡ|潢浹||汰||潢汰/浹||汰||潢汰/浹|ㅡ/淋|㳞/無|ㅡ/汰浹",
+      "汰||潢|ㅡ||||||||||||"
+     ],
+     "pad_cols": [
+      [
+       17.5,
+       63.88
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

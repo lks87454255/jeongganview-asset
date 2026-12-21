@@ -1,0 +1,665 @@
+{
+ "version": 1,
+ "pdf": "book/가곡/남창 우조 우편.pdf",
+ "note": "anchorSource=janggu: 장구 주기 앵커(scripts/build_janggu_sync_anchors.py). anchorSource=melody: 대금 음 바뀜 정간 경계 추적 + 칸 글자 검사(scripts/build_melody_sync_anchors.py). 그 밖: 첫 소리·끝 소리 앵커 2개(scripts/build_daegeum_sync_maps.py).",
+ "tracks": [
+  {
+   "clipid": "38417",
+   "title": "11-12. 남창 우조 우편(봉황대상)",
+   "bytes": 5437844,
+   "from": {
+    "page": 1,
+    "grid": 1,
+    "col": 1,
+    "row": 7
+   },
+   "to": {
+    "page": 2,
+    "grid": 1,
+    "col": 10,
+    "row": 7.0
+   },
+   "anchors": [
+    {
+     "t": 601,
+     "page": 1,
+     "grid": 1,
+     "col": 1,
+     "row": 7.0
+    },
+    {
+     "t": 2062,
+     "page": 1,
+     "grid": 1,
+     "col": 1,
+     "row": 9.0
+    },
+    {
+     "t": 3888,
+     "page": 1,
+     "grid": 1,
+     "col": 2,
+     "row": 1.0
+    },
+    {
+     "t": 6208,
+     "page": 1,
+     "grid": 1,
+     "col": 2,
+     "row": 3.0
+    },
+    {
+     "t": 8447,
+     "page": 1,
+     "grid": 1,
+     "col": 2,
+     "row": 5.0
+    },
+    {
+     "t": 10829,
+     "page": 1,
+     "grid": 1,
+     "col": 2,
+     "row": 7.0
+    },
+    {
+     "t": 13182,
+     "page": 1,
+     "grid": 1,
+     "col": 2,
+     "row": 9.0
+    },
+    {
+     "t": 15285,
+     "page": 1,
+     "grid": 1,
+     "col": 3,
+     "row": 1.0
+    },
+    {
+     "t": 17252,
+     "page": 1,
+     "grid": 1,
+     "col": 3,
+     "row": 3.0
+    },
+    {
+     "t": 19392,
+     "page": 1,
+     "grid": 1,
+     "col": 3,
+     "row": 5.0
+    },
+    {
+     "t": 21516,
+     "page": 1,
+     "grid": 1,
+     "col": 3,
+     "row": 7.0
+    },
+    {
+     "t": 23720,
+     "page": 1,
+     "grid": 1,
+     "col": 3,
+     "row": 9.0
+    },
+    {
+     "t": 25882,
+     "page": 1,
+     "grid": 1,
+     "col": 4,
+     "row": 1.0
+    },
+    {
+     "t": 27843,
+     "page": 1,
+     "grid": 1,
+     "col": 4,
+     "row": 3.0
+    },
+    {
+     "t": 29673,
+     "page": 1,
+     "grid": 1,
+     "col": 4,
+     "row": 5.0
+    },
+    {
+     "t": 31463,
+     "page": 1,
+     "grid": 1,
+     "col": 4,
+     "row": 7.0
+    },
+    {
+     "t": 33765,
+     "page": 1,
+     "grid": 1,
+     "col": 4,
+     "row": 9.0
+    },
+    {
+     "t": 36172,
+     "page": 1,
+     "grid": 1,
+     "col": 5,
+     "row": 1.0
+    },
+    {
+     "t": 38037,
+     "page": 1,
+     "grid": 1,
+     "col": 5,
+     "row": 3.0
+    },
+    {
+     "t": 39903,
+     "page": 1,
+     "grid": 1,
+     "col": 5,
+     "row": 5.0
+    },
+    {
+     "t": 41881,
+     "page": 1,
+     "grid": 1,
+     "col": 5,
+     "row": 7.0
+    },
+    {
+     "t": 43830,
+     "page": 1,
+     "grid": 1,
+     "col": 5,
+     "row": 9.0
+    },
+    {
+     "t": 45885,
+     "page": 1,
+     "grid": 1,
+     "col": 6,
+     "row": 1.0
+    },
+    {
+     "t": 48202,
+     "page": 1,
+     "grid": 1,
+     "col": 6,
+     "row": 3.0
+    },
+    {
+     "t": 50374,
+     "page": 1,
+     "grid": 1,
+     "col": 6,
+     "row": 5.0
+    },
+    {
+     "t": 52049,
+     "page": 1,
+     "grid": 1,
+     "col": 6,
+     "row": 7.0
+    },
+    {
+     "t": 53897,
+     "page": 1,
+     "grid": 1,
+     "col": 6,
+     "row": 9.0
+    },
+    {
+     "t": 56032,
+     "page": 1,
+     "grid": 1,
+     "col": 7,
+     "row": 1.0
+    },
+    {
+     "t": 58140,
+     "page": 1,
+     "grid": 1,
+     "col": 7,
+     "row": 3.0
+    },
+    {
+     "t": 60053,
+     "page": 1,
+     "grid": 1,
+     "col": 7,
+     "row": 5.0
+    },
+    {
+     "t": 62025,
+     "page": 1,
+     "grid": 1,
+     "col": 7,
+     "row": 7.0
+    },
+    {
+     "t": 63918,
+     "page": 1,
+     "grid": 1,
+     "col": 7,
+     "row": 9.0
+    },
+    {
+     "t": 65298,
+     "page": 1,
+     "grid": 1,
+     "col": 8,
+     "row": 1.0
+    },
+    {
+     "t": 66591,
+     "page": 1,
+     "grid": 1,
+     "col": 8,
+     "row": 3.0
+    },
+    {
+     "t": 68592,
+     "page": 1,
+     "grid": 1,
+     "col": 8,
+     "row": 5.0
+    },
+    {
+     "t": 71162,
+     "page": 1,
+     "grid": 1,
+     "col": 8,
+     "row": 7.0
+    },
+    {
+     "t": 73544,
+     "page": 1,
+     "grid": 1,
+     "col": 8,
+     "row": 9.0
+    },
+    {
+     "t": 75622,
+     "page": 2,
+     "grid": 1,
+     "col": 1,
+     "row": 1.0
+    },
+    {
+     "t": 77592,
+     "page": 2,
+     "grid": 1,
+     "col": 1,
+     "row": 3.0
+    },
+    {
+     "t": 79546,
+     "page": 2,
+     "grid": 1,
+     "col": 1,
+     "row": 5.0
+    },
+    {
+     "t": 81371,
+     "page": 2,
+     "grid": 1,
+     "col": 1,
+     "row": 7.0
+    },
+    {
+     "t": 83357,
+     "page": 2,
+     "grid": 1,
+     "col": 1,
+     "row": 9.0
+    },
+    {
+     "t": 85574,
+     "page": 2,
+     "grid": 1,
+     "col": 2,
+     "row": 1.0
+    },
+    {
+     "t": 87578,
+     "page": 2,
+     "grid": 1,
+     "col": 2,
+     "row": 3.0
+    },
+    {
+     "t": 89399,
+     "page": 2,
+     "grid": 1,
+     "col": 2,
+     "row": 5.0
+    },
+    {
+     "t": 91273,
+     "page": 2,
+     "grid": 1,
+     "col": 2,
+     "row": 7.0
+    },
+    {
+     "t": 93366,
+     "page": 2,
+     "grid": 1,
+     "col": 2,
+     "row": 9.0
+    },
+    {
+     "t": 95597,
+     "page": 2,
+     "grid": 1,
+     "col": 3,
+     "row": 1.0
+    },
+    {
+     "t": 97610,
+     "page": 2,
+     "grid": 1,
+     "col": 3,
+     "row": 3.0
+    },
+    {
+     "t": 99488,
+     "page": 2,
+     "grid": 1,
+     "col": 3,
+     "row": 5.0
+    },
+    {
+     "t": 101453,
+     "page": 2,
+     "grid": 1,
+     "col": 3,
+     "row": 7.0
+    },
+    {
+     "t": 103147,
+     "page": 2,
+     "grid": 1,
+     "col": 3,
+     "row": 9.0
+    },
+    {
+     "t": 104627,
+     "page": 2,
+     "grid": 1,
+     "col": 4,
+     "row": 1.0
+    },
+    {
+     "t": 106571,
+     "page": 2,
+     "grid": 1,
+     "col": 4,
+     "row": 3.0
+    },
+    {
+     "t": 109006,
+     "page": 2,
+     "grid": 1,
+     "col": 4,
+     "row": 5.0
+    },
+    {
+     "t": 111334,
+     "page": 2,
+     "grid": 1,
+     "col": 4,
+     "row": 7.0
+    },
+    {
+     "t": 113303,
+     "page": 2,
+     "grid": 1,
+     "col": 4,
+     "row": 9.0
+    },
+    {
+     "t": 115093,
+     "page": 2,
+     "grid": 1,
+     "col": 5,
+     "row": 1.0
+    },
+    {
+     "t": 117287,
+     "page": 2,
+     "grid": 1,
+     "col": 5,
+     "row": 3.0
+    },
+    {
+     "t": 119482,
+     "page": 2,
+     "grid": 1,
+     "col": 5,
+     "row": 5.0
+    },
+    {
+     "t": 121281,
+     "page": 2,
+     "grid": 1,
+     "col": 5,
+     "row": 7.0
+    },
+    {
+     "t": 123078,
+     "page": 2,
+     "grid": 1,
+     "col": 5,
+     "row": 9.0
+    },
+    {
+     "t": 125058,
+     "page": 2,
+     "grid": 1,
+     "col": 6,
+     "row": 1.0
+    },
+    {
+     "t": 127138,
+     "page": 2,
+     "grid": 1,
+     "col": 6,
+     "row": 3.0
+    },
+    {
+     "t": 129000,
+     "page": 2,
+     "grid": 1,
+     "col": 6,
+     "row": 5.0
+    },
+    {
+     "t": 130797,
+     "page": 2,
+     "grid": 1,
+     "col": 6,
+     "row": 7.0
+    },
+    {
+     "t": 132710,
+     "page": 2,
+     "grid": 1,
+     "col": 6,
+     "row": 9.0
+    },
+    {
+     "t": 134492,
+     "page": 2,
+     "grid": 1,
+     "col": 7,
+     "row": 1.0
+    },
+    {
+     "t": 136238,
+     "page": 2,
+     "grid": 1,
+     "col": 7,
+     "row": 3.0
+    },
+    {
+     "t": 138028,
+     "page": 2,
+     "grid": 1,
+     "col": 7,
+     "row": 5.0
+    },
+    {
+     "t": 139885,
+     "page": 2,
+     "grid": 1,
+     "col": 7,
+     "row": 7.0
+    },
+    {
+     "t": 141949,
+     "page": 2,
+     "grid": 1,
+     "col": 7,
+     "row": 9.0
+    },
+    {
+     "t": 144400,
+     "page": 2,
+     "grid": 1,
+     "col": 8,
+     "row": 1.0
+    },
+    {
+     "t": 148124,
+     "page": 2,
+     "grid": 1,
+     "col": 8,
+     "row": 3.0
+    },
+    {
+     "t": 152178,
+     "page": 2,
+     "grid": 1,
+     "col": 8,
+     "row": 5.0
+    },
+    {
+     "t": 155395,
+     "page": 2,
+     "grid": 1,
+     "col": 8,
+     "row": 7.0
+    },
+    {
+     "t": 158408,
+     "page": 2,
+     "grid": 1,
+     "col": 8,
+     "row": 9.0
+    },
+    {
+     "t": 161772,
+     "page": 2,
+     "grid": 1,
+     "col": 9,
+     "row": 1.0
+    },
+    {
+     "t": 165895,
+     "page": 2,
+     "grid": 1,
+     "col": 9,
+     "row": 3.0
+    },
+    {
+     "t": 172033,
+     "page": 2,
+     "grid": 1,
+     "col": 9,
+     "row": 5.0
+    },
+    {
+     "t": 178975,
+     "page": 2,
+     "grid": 1,
+     "col": 9,
+     "row": 7.0
+    },
+    {
+     "t": 184658,
+     "page": 2,
+     "grid": 1,
+     "col": 9,
+     "row": 9.0
+    },
+    {
+     "t": 189371,
+     "page": 2,
+     "grid": 1,
+     "col": 10,
+     "row": 1.0
+    },
+    {
+     "t": 195162,
+     "page": 2,
+     "grid": 1,
+     "col": 10,
+     "row": 3.0
+    },
+    {
+     "t": 202953,
+     "page": 2,
+     "grid": 1,
+     "col": 10,
+     "row": 5.0
+    },
+    {
+     "t": 211552,
+     "page": 2,
+     "grid": 1,
+     "col": 10,
+     "row": 7.0
+    }
+   ],
+   "durationMs": 227624,
+   "anchorSource": "pitch",
+   "check": {
+    "method": "section-pitch",
+    "matchNew": 0.492,
+    "matchOld": 0.29,
+    "coarseCost": 0.35,
+    "filled": 0.55,
+    "sections": [
+     {
+      "title": "장 1",
+      "level": "strict",
+      "matchOld": 0.291,
+      "fineSpread": 0.17,
+      "fineMax": 0.3,
+      "keyMargin": 0.276,
+      "matchNew": 0.492
+     }
+    ],
+    "refine": {
+     "method": "refine",
+     "shift": 26,
+     "matchBefore": 0.517,
+     "cvBefore": 0.533,
+     "cv": {
+      "0": 0.535,
+      "16": 0.563,
+      "8": 0.561,
+      "4": 0.55
+     },
+     "level": 16,
+     "matchAfter": 0.578,
+     "cvAfter": 0.563,
+     "medianMoveMs": 486,
+     "maxMoveMs": 848
+    }
+   }
+  }
+ ]
+}
