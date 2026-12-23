@@ -5,7 +5,7 @@
     "1": [
       {
         "gridId": 1,
-        "cols": 10,
+        "cols": 8,
         "rows": 16,
         "columnConfigs": [
           {
@@ -47,16 +47,6 @@
             "colIndex": 8,
             "startRow": 1,
             "endRow": 16
-          },
-          {
-            "colIndex": 9,
-            "startRow": 1,
-            "endRow": 16
-          },
-          {
-            "colIndex": 10,
-            "startRow": 1,
-            "endRow": 16
           }
         ],
         "x": 0.0294,
@@ -69,7 +59,7 @@
     "2": [
       {
         "gridId": 1,
-        "cols": 7,
+        "cols": 8,
         "rows": 16,
         "columnConfigs": [
           {
@@ -106,11 +96,16 @@
             "colIndex": 7,
             "startRow": 1,
             "endRow": 16
+          },
+          {
+            "colIndex": 8,
+            "startRow": 1,
+            "endRow": 16
           }
         ],
-        "x": 0.1235,
+        "x": 0.0294,
         "y": 0.0832,
-        "width": 0.6588,
+        "width": 0.9412,
         "height": 0.8954,
         "title": "고향에 내리는 눈-정악-Eb · 고향에 내리는 눈"
       }
