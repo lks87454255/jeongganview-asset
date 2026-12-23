@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-21T10:53:26Z",
+  "generated": "2026-12-23T00:44:00Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -79,6 +79,26 @@
           ],
           "hasSync": true,
           "syncDurationSec": 270
+        },
+        {
+          "name": "고향에 내리는 눈-정악-Eb",
+          "fileName": "고향에 내리는 눈-정악-Eb.pdf",
+          "path": "book/AI 음원/고향에 내리는 눈-정악-Eb.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EA%B3%A0%ED%96%A5%EC%97%90%20%EB%82%B4%EB%A6%AC%EB%8A%94%20%EB%88%88-%EC%A0%95%EC%95%85-Eb.pdf",
+          "sizeBytes": 161526,
+          "pageCount": 2,
+          "songs": [
+            {
+              "title": "고향에 내리는 눈",
+              "page": 1
+            },
+            {
+              "title": "고향에 내리는 눈",
+              "page": 2
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 300
         },
         {
           "name": "그 저녁 무렵부터 새벽이 오기까지-정악-Bbm",
@@ -4089,6 +4109,6 @@
   "adminCategories": [],
   "_total": {
     "categories": 8,
-    "files": 266
+    "files": 267
   }
 }
