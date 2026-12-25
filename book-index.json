@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-23T01:25:49Z",
+  "generated": "2026-12-25T10:04:14Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -243,6 +243,26 @@
           ],
           "hasSync": true,
           "syncDurationSec": 202
+        },
+        {
+          "name": "사명-정악-Cm",
+          "fileName": "사명-정악-Cm.pdf",
+          "path": "book/AI 음원/사명-정악-Cm.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EC%82%AC%EB%AA%85-%EC%A0%95%EC%95%85-Cm.pdf",
+          "sizeBytes": 211720,
+          "pageCount": 2,
+          "songs": [
+            {
+              "title": "사명",
+              "page": 1
+            },
+            {
+              "title": "사명",
+              "page": 2
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 201
         },
         {
           "name": "삼포 가는 길-정악-Fm",
@@ -4109,6 +4129,6 @@
   "adminCategories": [],
   "_total": {
     "categories": 8,
-    "files": 267
+    "files": 268
   }
 }

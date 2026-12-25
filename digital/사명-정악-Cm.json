@@ -1,0 +1,2704 @@
+{
+ "title": "사명-정악-Cm",
+ "book": "AI 음원",
+ "source_pdf": "digital/민요-빈쪽.pdf",
+ "fonts": "noto",
+ "uniform_pt": 23.53,
+ "note": "사명(이권희 작곡) 정악대금 Cm. 원본: 에셋 video/사명-Cm-율명.mp4 율명 오선보 영상의 Melody 단(율명·가사·코드)을 판독. C단조 ♩=72, 4~39마디 → 44~67마디(40~43마디 간주는 영상에서 연주하지 않음), 1열 = 4마디, 정간 하나 = 한 박. scripts/make_samyeong.py",
+ "songs": [
+  {
+   "title": "사명",
+   "page": 1,
+   "grid": 1
+  },
+  {
+   "title": "사명",
+   "page": 2,
+   "grid": 1
+  }
+ ],
+ "pages": [
+  {
+   "n": 1,
+   "kind": "jeonggan",
+   "px": [
+    595,
+    841
+   ],
+   "rect": [
+    0,
+    0,
+    595.0,
+    841.0
+   ],
+   "size": [
+    595.0,
+    841.0
+   ],
+   "janggu": [],
+   "songs": [
+    {
+     "ids": [
+      1
+     ],
+     "title": null,
+     "name": "사명"
+    }
+   ],
+   "outline_pt": 1.1,
+   "uniform_size": true,
+   "texts": [
+    {
+     "t": "사명",
+     "dir": "h",
+     "font": "kob",
+     "x": 297.5,
+     "y": 0,
+     "size": 18,
+     "size_pt": 18.0,
+     "align": "center",
+     "header_of": 1,
+     "dy_pt": 17.0
+    },
+    {
+     "t": "정악대금 Cm",
+     "dir": "h",
+     "font": "ko",
+     "x": 572,
+     "y": 0,
+     "size": 11,
+     "size_pt": 11.0,
+     "align": "right",
+     "header_of": 1,
+     "dy_pt": 8.0
+    },
+    {
+     "t": "4/4 · ♩=72",
+     "dir": "h",
+     "font": "ko",
+     "x": 572,
+     "y": 0,
+     "size": 11,
+     "size_pt": 11.0,
+     "align": "right",
+     "header_of": 1,
+     "dy_pt": 27.0
+    },
+    {
+     "t": "이권희 작곡",
+     "dir": "h",
+     "font": "ko",
+     "x": 22,
+     "y": 0,
+     "size": 11,
+     "size_pt": 11.0,
+     "align": "left",
+     "header_of": 1,
+     "dy_pt": 27.0
+    },
+    {
+     "t": "이",
+     "dir": "v",
+     "font": "ko",
+     "x": 565.69,
+     "y": 718.57,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "세상",
+     "dir": "v",
+     "font": "ko",
+     "x": 565.69,
+     "y": 757.79,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "에",
+     "dir": "v",
+     "font": "ko",
+     "x": 495.69,
+     "y": 59.69,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "할",
+     "dir": "v",
+     "font": "ko",
+     "x": 495.69,
+     "y": 153.81,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "일많",
+     "dir": "v",
+     "font": "ko",
+     "x": 495.69,
+     "y": 193.04,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "다",
+     "dir": "v",
+     "font": "ko",
+     "x": 495.69,
+     "y": 247.94,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "나를",
+     "dir": "v",
+     "font": "ko",
+     "x": 495.69,
+     "y": 381.29,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "부",
+     "dir": "v",
+     "font": "ko",
+     "x": 495.69,
+     "y": 436.19,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "르",
+     "dir": "v",
+     "font": "ko",
+     "x": 495.69,
+     "y": 483.25,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "신",
+     "dir": "v",
+     "font": "ko",
+     "x": 495.69,
+     "y": 530.31,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "주",
+     "dir": "v",
+     "font": "ko",
+     "x": 495.69,
+     "y": 577.38,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "님",
+     "dir": "v",
+     "font": "ko",
+     "x": 495.69,
+     "y": 624.44,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "내욕",
+     "dir": "v",
+     "font": "ko",
+     "x": 495.69,
+     "y": 757.79,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "심",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 59.69,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "다",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 153.81,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "버리",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 193.04,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "고",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 247.94,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "순종",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 381.29,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "하",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 436.19,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "며",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 483.25,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "따",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 530.31,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "릅니",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 569.54,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "다",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 624.44,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "내",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 718.57,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "모든",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 757.79,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "것",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 59.69,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "다",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 153.81,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "바",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 200.88,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "쳐",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 247.94,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "주를",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 381.29,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "위",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 436.19,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "해",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 483.25,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "살",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 530.31,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "리",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 577.38,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "라",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 624.44,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "온세",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 757.79,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "상",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 59.69,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "땅",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 153.81,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "끝까",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 193.04,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "지",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 247.94,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "복음",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 381.29,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "들",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 436.19,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "고",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 483.25,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "가",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 530.31,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "리",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 577.38,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "라",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 624.44,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "주님",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 757.79,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "나",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 59.69,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "를",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 106.75,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "보내",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 145.97,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "옵소서",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 187.07,
+     "size": 12.89,
+     "size_pt": 12.89,
+     "step": 1.12
+    },
+    {
+     "t": "가라",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 381.29,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "시면",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 428.35,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "가겠",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 522.47,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "습니",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 569.54,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "다",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 624.44,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "값없",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 757.79,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "이",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 59.69,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "주",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 106.75,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "신",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 153.81,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "은",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 200.88,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "혜",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 247.94,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "값없",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 381.29,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "이",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 436.19,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "전하",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 522.47,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "렵니다",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 563.57,
+     "size": 12.89,
+     "size_pt": 12.89,
+     "step": 1.12
+    },
+    {
+     "t": "주",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 765.63,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "여",
+     "dir": "v",
+     "font": "ko",
+     "x": 75.69,
+     "y": 59.69,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "주",
+     "dir": "v",
+     "font": "ko",
+     "x": 75.69,
+     "y": 200.88,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "여",
+     "dir": "v",
+     "font": "ko",
+     "x": 75.69,
+     "y": 247.94,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "내게",
+     "dir": "v",
+     "font": "ko",
+     "x": 75.69,
+     "y": 381.29,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "힘",
+     "dir": "v",
+     "font": "ko",
+     "x": 75.69,
+     "y": 436.19,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "을",
+     "dir": "v",
+     "font": "ko",
+     "x": 75.69,
+     "y": 483.25,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "주시",
+     "dir": "v",
+     "font": "ko",
+     "x": 75.69,
+     "y": 522.47,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "옵소",
+     "dir": "v",
+     "font": "ko",
+     "x": 75.69,
+     "y": 569.54,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "서",
+     "dir": "v",
+     "font": "ko",
+     "x": 75.69,
+     "y": 624.44,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "주께",
+     "dir": "v",
+     "font": "ko",
+     "x": 75.69,
+     "y": 757.79,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "Cm",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 46.0,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "CmM7/B",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 140.12,
+     "size": 5.0,
+     "size_pt": 5.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G7",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 516.62,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Cm",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "CmM7/B",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.69,
+     "y": 140.12,
+     "size": 5.0,
+     "size_pt": 5.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G7sus4",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.69,
+     "y": 610.75,
+     "size": 5.0,
+     "size_pt": 5.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G7",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.69,
+     "y": 704.88,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Cm",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 46.0,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "CmM7/B",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 140.12,
+     "size": 5.0,
+     "size_pt": 5.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G7",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 516.62,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Cm",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "CmM7/B",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 140.12,
+     "size": 5.0,
+     "size_pt": 5.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G7sus4",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 610.75,
+     "size": 5.0,
+     "size_pt": 5.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G7",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 704.88,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Cm",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 46.0,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "CmM7/B",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 140.12,
+     "size": 5.0,
+     "size_pt": 5.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G7",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 516.62,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Cm",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 46.0,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 140.12,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G7sus4",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 610.75,
+     "size": 5.0,
+     "size_pt": 5.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G7",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 704.88,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Fm7",
+     "dir": "h",
+     "font": "ko",
+     "x": 145.69,
+     "y": 46.0,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 145.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 145.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Cm",
+     "dir": "h",
+     "font": "ko",
+     "x": 145.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 145.69,
+     "y": 751.94,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 75.69,
+     "y": 46.0,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 75.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Fm7",
+     "dir": "h",
+     "font": "ko",
+     "x": 75.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 75.69,
+     "y": 516.62,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G7",
+     "dir": "h",
+     "font": "ko",
+     "x": 75.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    }
+   ],
+   "blocks": [
+    {
+     "gridId": 1,
+     "cols": [
+      [
+       507.5,
+       553.88
+      ],
+      [
+       437.5,
+       483.88
+      ],
+      [
+       367.5,
+       413.88
+      ],
+      [
+       297.5,
+       343.88
+      ],
+      [
+       227.5,
+       273.88
+      ],
+      [
+       157.5,
+       203.88
+      ],
+      [
+       87.5,
+       133.88
+      ],
+      [
+       17.5,
+       63.88
+      ]
+     ],
+     "rows": [
+      44.0,
+      91.06,
+      138.12,
+      185.19,
+      232.25,
+      279.31,
+      326.38,
+      373.44,
+      420.5,
+      467.56,
+      514.62,
+      561.69,
+      608.75,
+      655.81,
+      702.88,
+      749.94,
+      797.0
+     ],
+     "columnConfigs": [
+      {
+       "colIndex": 1,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 2,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 3,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 4,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 5,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 6,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 7,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 8,
+       "startRow": 1,
+       "endRow": 16
+      }
+     ],
+     "measures": [
+      4,
+      8,
+      12
+     ],
+     "breaths": {},
+     "ticks": {},
+     "cells": [
+      "||||||||||||△|△|△/姑|南/應",
+      "潢|ㅡ|△/南|潢/㴌|汰|ㅡ|△|汰/汰|潢|ㅡ/潢|潢|ㅡ/南|應|ㅡ|△|南/應",
+      "潢|ㅡ|△/南|潢/㴌|汰|ㅡ|△|汰/汰|潢|ㅡ/南|應|潢/應|南|ㅡ|△/姑|南/應",
+      "潢|ㅡ|△/南|潢/㴌|汰|ㅡ|△|汰/汰|潢|ㅡ/潢|潢|ㅡ/南|應|ㅡ|△|南/應",
+      "潢|ㅡ|△/南|潢/㴌|汰|ㅡ|△|汰/汰|潢|ㅡ/南|應|潢/應|南|ㅡ|△|南/南",
+      "㳞|ㅡ/㴌|汰/應|潢/汰㴌|ㅡ|ㅡ|△|㳞/㴌|汰/汰|ㅡ|汰/汰|潢/汰|㴌|ㅡ|△|汰/㴌",
+      "㳞|ㅡ/㳞|㳞|ㅡ/淋|㴌|ㅡ|△|㴌/㳞|淋|ㅡ|△/淋淋|淋/淋湳|ㅡ|ㅡ|△|湳/淋",
+      "湳|ㅡ|△|淋/湳|淋|ㅡ|△|淋/淋|㳞|ㅡ/㴌|汰/潢|汰/㴌|應|ㅡ|△|南/應"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kind": "jeonggan",
+   "px": [
+    595,
+    841
+   ],
+   "rect": [
+    0,
+    0,
+    595.0,
+    841.0
+   ],
+   "size": [
+    595.0,
+    841.0
+   ],
+   "janggu": [],
+   "songs": [
+    {
+     "ids": [
+      1
+     ],
+     "title": null,
+     "name": "사명"
+    }
+   ],
+   "outline_pt": 1.1,
+   "uniform_size": true,
+   "texts": [
+    {
+     "t": "사명",
+     "dir": "h",
+     "font": "kob",
+     "x": 297.5,
+     "y": 0,
+     "size": 18,
+     "size_pt": 18.0,
+     "align": "center",
+     "header_of": 1,
+     "dy_pt": 17.0
+    },
+    {
+     "t": "정악대금 Cm",
+     "dir": "h",
+     "font": "ko",
+     "x": 572,
+     "y": 0,
+     "size": 11,
+     "size_pt": 11.0,
+     "align": "right",
+     "header_of": 1,
+     "dy_pt": 8.0
+    },
+    {
+     "t": "4/4 · ♩=72",
+     "dir": "h",
+     "font": "ko",
+     "x": 572,
+     "y": 0,
+     "size": 11,
+     "size_pt": 11.0,
+     "align": "right",
+     "header_of": 1,
+     "dy_pt": 27.0
+    },
+    {
+     "t": "이권희 작곡",
+     "dir": "h",
+     "font": "ko",
+     "x": 22,
+     "y": 0,
+     "size": 11,
+     "size_pt": 11.0,
+     "align": "left",
+     "header_of": 1,
+     "dy_pt": 27.0
+    },
+    {
+     "t": "서",
+     "dir": "v",
+     "font": "ko",
+     "x": 565.69,
+     "y": 59.69,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "맡",
+     "dir": "v",
+     "font": "ko",
+     "x": 565.69,
+     "y": 153.81,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "긴사",
+     "dir": "v",
+     "font": "ko",
+     "x": 565.69,
+     "y": 193.04,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "명",
+     "dir": "v",
+     "font": "ko",
+     "x": 565.69,
+     "y": 247.94,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "감당",
+     "dir": "v",
+     "font": "ko",
+     "x": 565.69,
+     "y": 381.29,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "하",
+     "dir": "v",
+     "font": "ko",
+     "x": 565.69,
+     "y": 436.19,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "게",
+     "dir": "v",
+     "font": "ko",
+     "x": 565.69,
+     "y": 483.25,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "하",
+     "dir": "v",
+     "font": "ko",
+     "x": 565.69,
+     "y": 530.31,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "소",
+     "dir": "v",
+     "font": "ko",
+     "x": 565.69,
+     "y": 577.38,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "서",
+     "dir": "v",
+     "font": "ko",
+     "x": 565.69,
+     "y": 624.44,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "아골",
+     "dir": "v",
+     "font": "ko",
+     "x": 495.69,
+     "y": 757.79,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "골",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 59.69,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "짝",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 106.75,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "빈들",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 145.97,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "이라도",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 187.07,
+     "size": 12.89,
+     "size_pt": 12.89,
+     "step": 1.12
+    },
+    {
+     "t": "가라",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 381.29,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "시면",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 428.35,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "가겠",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 522.47,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "습니",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 569.54,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "다",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 624.44,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "값없",
+     "dir": "v",
+     "font": "ko",
+     "x": 425.69,
+     "y": 757.79,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "이",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 59.69,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "주",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 106.75,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "신",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 153.81,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "은",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 200.88,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "혜",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 247.94,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "값없",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 381.29,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "이",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 436.19,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "전하",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 522.47,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "렵니다",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 563.57,
+     "size": 12.89,
+     "size_pt": 12.89,
+     "step": 1.12
+    },
+    {
+     "t": "아버",
+     "dir": "v",
+     "font": "ko",
+     "x": 355.69,
+     "y": 757.79,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "지여",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 51.85,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "아버",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 193.04,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "지여",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 240.1,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "내게",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 381.29,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "힘",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 436.19,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "을",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 483.25,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "주시",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 522.47,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "옵소",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 569.54,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "서",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 624.44,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "주께",
+     "dir": "v",
+     "font": "ko",
+     "x": 285.69,
+     "y": 757.79,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "서",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 59.69,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "맡",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 153.81,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "긴사",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 193.04,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "명",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 247.94,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "감당",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 381.29,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "하",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 436.19,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "게",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 483.25,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "하",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 530.31,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "소",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 577.38,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "서",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 624.44,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "주께",
+     "dir": "v",
+     "font": "ko",
+     "x": 215.69,
+     "y": 757.79,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "서",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 59.69,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "맡",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 153.81,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "긴사",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 193.04,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "명",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 247.94,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "감당",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 381.29,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "하",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 436.19,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "게",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 483.25,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "하",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 530.31,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "소",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 577.38,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "서",
+     "dir": "v",
+     "font": "ko",
+     "x": 145.69,
+     "y": 624.44,
+     "size": 14,
+     "size_pt": 14,
+     "step": 1.12
+    },
+    {
+     "t": "Cm",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 46.0,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "CmM7/B",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 140.12,
+     "size": 5.0,
+     "size_pt": 5.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G7",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 516.62,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Cm",
+     "dir": "h",
+     "font": "ko",
+     "x": 565.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "CmM7/B",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.69,
+     "y": 140.12,
+     "size": 5.0,
+     "size_pt": 5.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G7",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.69,
+     "y": 516.62,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Cm",
+     "dir": "h",
+     "font": "ko",
+     "x": 495.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 46.0,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 140.12,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G7sus4",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 610.75,
+     "size": 5.0,
+     "size_pt": 5.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G7",
+     "dir": "h",
+     "font": "ko",
+     "x": 425.69,
+     "y": 704.88,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Fm7",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 46.0,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Cm",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 355.69,
+     "y": 751.94,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 46.0,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Fm7",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "E♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 516.62,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G7",
+     "dir": "h",
+     "font": "ko",
+     "x": 285.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Cm",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 46.0,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "CmM7/B",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 140.12,
+     "size": 5.0,
+     "size_pt": 5.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G7",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 516.62,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Cm",
+     "dir": "h",
+     "font": "ko",
+     "x": 215.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "CmM7/B",
+     "dir": "h",
+     "font": "ko",
+     "x": 145.69,
+     "y": 140.12,
+     "size": 5.0,
+     "size_pt": 5.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "B♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 145.69,
+     "y": 234.25,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "A♭",
+     "dir": "h",
+     "font": "ko",
+     "x": 145.69,
+     "y": 422.5,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "G7",
+     "dir": "h",
+     "font": "ko",
+     "x": 145.69,
+     "y": 516.62,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    },
+    {
+     "t": "Cm",
+     "dir": "h",
+     "font": "ko",
+     "x": 145.69,
+     "y": 610.75,
+     "size": 8.0,
+     "size_pt": 8.0,
+     "align": "center",
+     "chord": true
+    }
+   ],
+   "blocks": [
+    {
+     "gridId": 1,
+     "cols": [
+      [
+       507.5,
+       553.88
+      ],
+      [
+       437.5,
+       483.88
+      ],
+      [
+       367.5,
+       413.88
+      ],
+      [
+       297.5,
+       343.88
+      ],
+      [
+       227.5,
+       273.88
+      ],
+      [
+       157.5,
+       203.88
+      ],
+      [
+       87.5,
+       133.88
+      ]
+     ],
+     "rows": [
+      44.0,
+      91.06,
+      138.12,
+      185.19,
+      232.25,
+      279.31,
+      326.38,
+      373.44,
+      420.5,
+      467.56,
+      514.62,
+      561.69,
+      608.75,
+      655.81,
+      702.88,
+      749.94,
+      797.0
+     ],
+     "columnConfigs": [
+      {
+       "colIndex": 1,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 2,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 3,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 4,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 5,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 6,
+       "startRow": 1,
+       "endRow": 16
+      },
+      {
+       "colIndex": 7,
+       "startRow": 1,
+       "endRow": 16
+      }
+     ],
+     "measures": [
+      4,
+      8,
+      12
+     ],
+     "breaths": {},
+     "ticks": {},
+     "cells": [
+      "潢|ㅡ|△/南|潢/㴌|汰|ㅡ|△|汰/汰|潢|ㅡ/南|應|潢/應|南|ㅡ|ㅡ|△",
+      "△|△|△|△|△|南/南|林|ㅡ|仲|ㅡ|姑|ㅡ|△|△|△|南/南",
+      "㳞|ㅡ/㴌|汰/應|潢/汰㴌|ㅡ|ㅡ|△|㳞/㴌|汰/汰|ㅡ|汰/汰|潢/汰|㴌|ㅡ|△|汰/㴌",
+      "㳞|ㅡ/㳞|㳞|ㅡ/淋|㴌|ㅡ|△|㴌/㳞|淋|ㅡ|△/淋淋|淋/淋湳|ㅡ|ㅡ|△|湳/淋",
+      "湳/湳|ㅡ|△|淋/湳|淋/淋|ㅡ|△|淋/淋|㳞|ㅡ/㴌|汰/潢|汰/㴌|應|ㅡ|△|南/應",
+      "潢|ㅡ|△/南|潢/㴌|汰|ㅡ|△|汰/汰|潢|ㅡ/南|應|潢/應|南|ㅡ|△|南/應",
+      "潢|ㅡ|△/南|潢/㴌|汰|ㅡ|△|汰/汰|潢|ㅡ/南|應|潢/應|南|ㅡ|ㅡ|△"
+     ],
+     "pad_cols": [
+      [
+       17.5,
+       63.88
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
