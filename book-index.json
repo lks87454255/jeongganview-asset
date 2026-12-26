@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-26T07:48:46Z",
+  "generated": "2026-12-26T10:58:10Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -163,6 +163,26 @@
           ],
           "hasSync": true,
           "syncDurationSec": 183
+        },
+        {
+          "name": "꽃순이를 아시나요-정악-Fm",
+          "fileName": "꽃순이를 아시나요-정악-Fm.pdf",
+          "path": "book/AI 음원/꽃순이를 아시나요-정악-Fm.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EA%BD%83%EC%88%9C%EC%9D%B4%EB%A5%BC%20%EC%95%84%EC%8B%9C%EB%82%98%EC%9A%94-%EC%A0%95%EC%95%85-Fm.pdf",
+          "sizeBytes": 156299,
+          "pageCount": 2,
+          "songs": [
+            {
+              "title": "꽃순이를 아시나요",
+              "page": 1
+            },
+            {
+              "title": "꽃순이를 아시나요",
+              "page": 2
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 144
         },
         {
           "name": "다향-단소-Ebm",
@@ -4237,6 +4257,6 @@
   "adminCategories": [],
   "_total": {
     "categories": 8,
-    "files": 273
+    "files": 274
   }
 }

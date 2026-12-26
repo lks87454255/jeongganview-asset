@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-26T07:48:47Z",
+  "generated": "2026-12-26T10:58:10Z",
   "videos": [
     {
       "fileName": "10월의 어느 멋진 날에-Ab-율명.mp4",
       "title": "10월의 어느 멋진 날에-Ab",
       "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/10%EC%9B%94%EC%9D%98%20%EC%96%B4%EB%8A%90%20%EB%A9%8B%EC%A7%84%20%EB%82%A0%EC%97%90-Ab-%EC%9C%A8%EB%AA%85.mp4",
-      "size": 3174632,
+      "size": 3274268,
       "duration": 209.1,
       "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/10%EC%9B%94%EC%9D%98%20%EC%96%B4%EB%8A%90%20%EB%A9%8B%EC%A7%84%20%EB%82%A0%EC%97%90-Ab-%EC%9C%A8%EB%AA%85.jpg"
     },
@@ -13,7 +13,7 @@
       "fileName": "10월의 어느 멋진 날에-Eb-율명.mp4",
       "title": "10월의 어느 멋진 날에-Eb",
       "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/10%EC%9B%94%EC%9D%98%20%EC%96%B4%EB%8A%90%20%EB%A9%8B%EC%A7%84%20%EB%82%A0%EC%97%90-Eb-%EC%9C%A8%EB%AA%85.mp4",
-      "size": 3137382,
+      "size": 3248777,
       "duration": 208.4,
       "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/10%EC%9B%94%EC%9D%98%20%EC%96%B4%EB%8A%90%20%EB%A9%8B%EC%A7%84%20%EB%82%A0%EC%97%90-Eb-%EC%9C%A8%EB%AA%85.jpg"
     },
@@ -29,7 +29,7 @@
       "fileName": "You raise me up-Ab-율명.mp4",
       "title": "You raise me up-Ab",
       "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/You%20raise%20me%20up-Ab-%EC%9C%A8%EB%AA%85.mp4",
-      "size": 3491808,
+      "size": 3789888,
       "duration": 228.5,
       "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/You%20raise%20me%20up-Ab-%EC%9C%A8%EB%AA%85.jpg"
     },
@@ -80,6 +80,14 @@
       "size": 2318361,
       "duration": 165.3,
       "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EA%BD%83%EC%88%9C%EC%9D%B4%EB%A5%BC%20%EC%95%84%EC%8B%9C%EB%82%98%EC%9A%94-Cm-%EC%9C%A8%EB%AA%85.jpg"
+    },
+    {
+      "fileName": "꽃순이를 아시나요-Fm-율명.mp4",
+      "title": "꽃순이를 아시나요-Fm",
+      "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EA%BD%83%EC%88%9C%EC%9D%B4%EB%A5%BC%20%EC%95%84%EC%8B%9C%EB%82%98%EC%9A%94-Fm-%EC%9C%A8%EB%AA%85.mp4",
+      "size": 2294582,
+      "duration": 144.5,
+      "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EA%BD%83%EC%88%9C%EC%9D%B4%EB%A5%BC%20%EC%95%84%EC%8B%9C%EB%82%98%EC%9A%94-Fm-%EC%9C%A8%EB%AA%85.jpg"
     },
     {
       "fileName": "내 진정 사모하는-Eb-율명.mp4",
@@ -421,7 +429,7 @@
       "fileName": "조각배 2-Dm-율명.mp4",
       "title": "조각배 2-Dm",
       "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%A1%B0%EA%B0%81%EB%B0%B0%202-Dm-%EC%9C%A8%EB%AA%85.mp4",
-      "size": 3563166,
+      "size": 3359199,
       "duration": 226.6,
       "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%A1%B0%EA%B0%81%EB%B0%B0%202-Dm-%EC%9C%A8%EB%AA%85.jpg"
     },
@@ -597,7 +605,7 @@
       "fileName": "흑산도 아가씨-Eb-율명.mp4",
       "title": "흑산도 아가씨-Eb",
       "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%ED%9D%91%EC%82%B0%EB%8F%84%20%EC%95%84%EA%B0%80%EC%94%A8-Eb-%EC%9C%A8%EB%AA%85.mp4",
-      "size": 2364925,
+      "size": 2248063,
       "duration": 143.9,
       "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%ED%9D%91%EC%82%B0%EB%8F%84%20%EC%95%84%EA%B0%80%EC%94%A8-Eb-%EC%9C%A8%EB%AA%85.jpg"
     },
