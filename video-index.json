@@ -1,6 +1,22 @@
 {
-  "generated": "2026-12-25T05:23:38Z",
+  "generated": "2026-12-26T03:45:54Z",
   "videos": [
+    {
+      "fileName": "10월의 어느 멋진 날에-Ab-율명.mp4",
+      "title": "10월의 어느 멋진 날에-Ab",
+      "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/10%EC%9B%94%EC%9D%98%20%EC%96%B4%EB%8A%90%20%EB%A9%8B%EC%A7%84%20%EB%82%A0%EC%97%90-Ab-%EC%9C%A8%EB%AA%85.mp4",
+      "size": 3174632,
+      "duration": 209.1,
+      "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/10%EC%9B%94%EC%9D%98%20%EC%96%B4%EB%8A%90%20%EB%A9%8B%EC%A7%84%20%EB%82%A0%EC%97%90-Ab-%EC%9C%A8%EB%AA%85.jpg"
+    },
+    {
+      "fileName": "10월의 어느 멋진 날에-Eb-율명.mp4",
+      "title": "10월의 어느 멋진 날에-Eb",
+      "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/10%EC%9B%94%EC%9D%98%20%EC%96%B4%EB%8A%90%20%EB%A9%8B%EC%A7%84%20%EB%82%A0%EC%97%90-Eb-%EC%9C%A8%EB%AA%85.mp4",
+      "size": 3137382,
+      "duration": 208.4,
+      "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/10%EC%9B%94%EC%9D%98%20%EC%96%B4%EB%8A%90%20%EB%A9%8B%EC%A7%84%20%EB%82%A0%EC%97%90-Eb-%EC%9C%A8%EB%AA%85.jpg"
+    },
     {
       "fileName": "Feliz Navidad-Ab-율명.mp4",
       "title": "Feliz Navidad-Ab",

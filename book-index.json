@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-26T03:09:18Z",
+  "generated": "2026-12-26T03:45:54Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -8,6 +8,54 @@
     {
       "name": "AI 음원",
       "files": [
+        {
+          "name": "10월의 어느 멋진 날에-정악-Ab",
+          "fileName": "10월의 어느 멋진 날에-정악-Ab.pdf",
+          "path": "book/AI 음원/10월의 어느 멋진 날에-정악-Ab.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/10%EC%9B%94%EC%9D%98%20%EC%96%B4%EB%8A%90%20%EB%A9%8B%EC%A7%84%20%EB%82%A0%EC%97%90-%EC%A0%95%EC%95%85-Ab.pdf",
+          "sizeBytes": 236359,
+          "pageCount": 3,
+          "songs": [
+            {
+              "title": "10월의 어느 멋진 날에",
+              "page": 1
+            },
+            {
+              "title": "10월의 어느 멋진 날에",
+              "page": 2
+            },
+            {
+              "title": "10월의 어느 멋진 날에",
+              "page": 3
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 209
+        },
+        {
+          "name": "10월의 어느 멋진 날에-정악-Eb",
+          "fileName": "10월의 어느 멋진 날에-정악-Eb.pdf",
+          "path": "book/AI 음원/10월의 어느 멋진 날에-정악-Eb.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/10%EC%9B%94%EC%9D%98%20%EC%96%B4%EB%8A%90%20%EB%A9%8B%EC%A7%84%20%EB%82%A0%EC%97%90-%EC%A0%95%EC%95%85-Eb.pdf",
+          "sizeBytes": 233780,
+          "pageCount": 3,
+          "songs": [
+            {
+              "title": "10월의 어느 멋진 날에",
+              "page": 1
+            },
+            {
+              "title": "10월의 어느 멋진 날에",
+              "page": 2
+            },
+            {
+              "title": "10월의 어느 멋진 날에",
+              "page": 3
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 208
+        },
         {
           "name": "Angel-정악-Ab",
           "fileName": "Angel-정악-Ab.pdf",
@@ -4149,6 +4197,6 @@
   "adminCategories": [],
   "_total": {
     "categories": 8,
-    "files": 269
+    "files": 271
   }
 }
