@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-25T10:04:14Z",
+  "generated": "2026-12-26T03:09:18Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -211,6 +211,26 @@
           ],
           "hasSync": true,
           "syncDurationSec": 232
+        },
+        {
+          "name": "별빛 같은 나의 사랑아-정악-Bb",
+          "fileName": "별빛 같은 나의 사랑아-정악-Bb.pdf",
+          "path": "book/AI 음원/별빛 같은 나의 사랑아-정악-Bb.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EB%B3%84%EB%B9%9B%20%EA%B0%99%EC%9D%80%20%EB%82%98%EC%9D%98%20%EC%82%AC%EB%9E%91%EC%95%84-%EC%A0%95%EC%95%85-Bb.pdf",
+          "sizeBytes": 207536,
+          "pageCount": 2,
+          "songs": [
+            {
+              "title": "별빛 같은 나의 사랑아",
+              "page": 1
+            },
+            {
+              "title": "별빛 같은 나의 사랑아",
+              "page": 2
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 194
         },
         {
           "name": "부용산-정악-Cm",
@@ -4129,6 +4149,6 @@
   "adminCategories": [],
   "_total": {
     "categories": 8,
-    "files": 268
+    "files": 269
   }
 }
