@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-26T04:43:33Z",
+  "generated": "2026-12-26T06:47:38Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -739,6 +739,26 @@
           ],
           "hasSync": true,
           "syncDurationSec": 211
+        },
+        {
+          "name": "흑산도 아가씨-산조-Eb",
+          "fileName": "흑산도 아가씨-산조-Eb.pdf",
+          "path": "book/AI 음원/흑산도 아가씨-산조-Eb.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%ED%9D%91%EC%82%B0%EB%8F%84%20%EC%95%84%EA%B0%80%EC%94%A8-%EC%82%B0%EC%A1%B0-Eb.pdf",
+          "sizeBytes": 190858,
+          "pageCount": 2,
+          "songs": [
+            {
+              "title": "흑산도 아가씨",
+              "page": 1
+            },
+            {
+              "title": "흑산도 아가씨",
+              "page": 2
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 144
         }
       ]
     },
@@ -4197,6 +4217,6 @@
   "adminCategories": [],
   "_total": {
     "categories": 8,
-    "files": 271
+    "files": 272
   }
 }

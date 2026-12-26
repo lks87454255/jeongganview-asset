@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T03:45:54Z",
+  "generated": "2026-12-26T06:47:39Z",
   "videos": [
     {
       "fileName": "10월의 어느 멋진 날에-Ab-율명.mp4",
@@ -584,6 +584,14 @@
       "size": 2653623,
       "duration": 180.3,
       "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%ED%9B%A8%ED%9B%A8%ED%9B%A8-Bbm-%EC%9C%A8%EB%AA%85.jpg"
+    },
+    {
+      "fileName": "흑산도 아가씨-Eb-율명.mp4",
+      "title": "흑산도 아가씨-Eb",
+      "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%ED%9D%91%EC%82%B0%EB%8F%84%20%EC%95%84%EA%B0%80%EC%94%A8-Eb-%EC%9C%A8%EB%AA%85.mp4",
+      "size": 2364925,
+      "duration": 143.9,
+      "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%ED%9D%91%EC%82%B0%EB%8F%84%20%EC%95%84%EA%B0%80%EC%94%A8-Eb-%EC%9C%A8%EB%AA%85.jpg"
     },
     {
       "fileName": "희망가-Bb-율명.mp4",
