@@ -4,7 +4,7 @@
  "source_pdf": "digital/민요-빈쪽.pdf",
  "fonts": "noto",
  "uniform_pt": 28,
- "note": "조각배 정악대금 Dm. 원본: 에셋 print/조각배-Dm2.mp4 오선 악보 영상의 Melody 단(율명·가사·코드)을 판독. D단조 3/4 ♩≈64, 3~82마디(3~6·41~42·75~78마디는 Melody 쉼). 1열 = 영상 한 단(4마디), 정간 하나 = 한 박. 율명은 악보에 적힌 높이 그대로(黃 = E♭4). 끝 화음은 맨 위 음. 음원 sync-audio/조각배_Dm_v1.m4a(영상 소리). scripts/make_jogakbae.py",
+ "note": "조각배 정악대금 Dm. 원본: 에셋 업로드/조각배-Dm2.mp4 오선 악보 영상의 Melody 단(율명·가사·코드)을 판독. D단조 3/4 ♩≈64, 3~82마디(3~6·41~42·75~78마디는 Melody 쉼). 1열 = 영상 한 단(4마디), 정간 하나 = 한 박. 율명은 악보에 적힌 높이 그대로(黃 = E♭4). 끝 화음은 맨 위 음. 음원 sync-audio/조각배_Dm_v1.m4a(영상 소리). scripts/make_jogakbae.py",
  "songs": [
   {
    "title": "조각배",

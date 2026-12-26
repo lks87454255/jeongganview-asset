@@ -1,7 +1,7 @@
 {
  "version": 1,
  "pdf": "book/AI 음원/꽃순이를 아시나요-정악-Fm.pdf",
- "note": "음원: 꽃순이를아시나요_Fm_v1.m4a — print/꽃순이를 아시나요-Fm.mp4 소리를 −14 LUFS 로 맞춤(길이·시각 그대로). ♩≈70(한 박 0.857초, 영상 진행선이 단마다 첫 음표에 닿는 시각), 4마디 첫 박 0.45초. 28마디 뒤 바로 33마디(29~32마디 연주 안 함). scripts/make_kkotsuni.py sync",
+ "note": "음원: 꽃순이를아시나요_Fm_v1.m4a — 업로드/꽃순이를 아시나요-Fm.mp4 소리를 −14 LUFS 로 맞춤(길이·시각 그대로). ♩≈70(한 박 0.857초, 영상 진행선이 단마다 첫 음표에 닿는 시각), 4마디 첫 박 0.45초. 28마디 뒤 바로 33마디(29~32마디 연주 안 함). scripts/make_kkotsuni.py sync",
  "tracks": [
   {
    "clipid": "asset:sync-audio/꽃순이를아시나요_Fm_v1.m4a",

@@ -1,7 +1,7 @@
 {
  "version": 1,
  "pdf": "book/AI 음원/조각배-정악-Dm.pdf",
- "note": "음원: 조각배_Dm_v1.m4a — print/조각배-Dm2.mp4 소리를 −14 LUFS 로 맞춤(길이·시각 그대로). 박 시각은 영상 진행선이 단(4마디)마다 첫 박에 닿는 시각을 잇고 그 사이를 고르게 나눔(♩≈64.0). 3마디 첫 박 0.35초. scripts/make_jogakbae.py --sync",
+ "note": "음원: 조각배_Dm_v1.m4a — 업로드/조각배-Dm2.mp4 소리를 −14 LUFS 로 맞춤(길이·시각 그대로). 박 시각은 영상 진행선이 단(4마디)마다 첫 박에 닿는 시각을 잇고 그 사이를 고르게 나눔(♩≈64.0). 3마디 첫 박 0.35초. scripts/make_jogakbae.py --sync",
  "tracks": [
   {
    "clipid": "asset:sync-audio/조각배_Dm_v1.m4a",
