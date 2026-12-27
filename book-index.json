@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-27T07:00:26Z",
+  "generated": "2026-12-27T11:20:39Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -189,7 +189,7 @@
           "fileName": "다향-단소-Ebm.pdf",
           "path": "book/AI 음원/다향-단소-Ebm.pdf",
           "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EB%8B%A4%ED%96%A5-%EB%8B%A8%EC%86%8C-Ebm.pdf",
-          "sizeBytes": 190871,
+          "sizeBytes": 190869,
           "pageCount": 2,
           "songs": [
             {
@@ -205,7 +205,7 @@
           "fileName": "다향-정악-Cm.pdf",
           "path": "book/AI 음원/다향-정악-Cm.pdf",
           "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EB%8B%A4%ED%96%A5-%EC%A0%95%EC%95%85-Cm.pdf",
-          "sizeBytes": 182805,
+          "sizeBytes": 168556,
           "pageCount": 2,
           "songs": [
             {
@@ -799,6 +799,131 @@
           ],
           "hasSync": true,
           "syncDurationSec": 144
+        }
+      ]
+    },
+    {
+      "name": "靈山會相",
+      "files": [
+        {
+          "name": "영산회상",
+          "fileName": "영산회상.pdf",
+          "path": "book/靈山會相/영산회상.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/%E9%9D%88%E5%B1%B1%E6%9C%83%E7%9B%B8/%EC%98%81%EC%82%B0%ED%9A%8C%EC%83%81.pdf",
+          "sizeBytes": 9887019,
+          "pageCount": 17,
+          "songs": [
+            {
+              "title": "상령산",
+              "page": 1
+            },
+            {
+              "title": "중령산",
+              "page": 2
+            },
+            {
+              "title": "세령산",
+              "page": 4
+            },
+            {
+              "title": "가락덜이",
+              "page": 4
+            },
+            {
+              "title": "상현도드리",
+              "page": 5
+            },
+            {
+              "title": "밑도드리",
+              "page": 6
+            },
+            {
+              "title": "상현도드리",
+              "page": 8
+            },
+            {
+              "title": "하현도드리",
+              "page": 8
+            },
+            {
+              "title": "염불도드리",
+              "page": 9
+            },
+            {
+              "title": "타령",
+              "page": 10
+            },
+            {
+              "title": "군악",
+              "page": 11
+            },
+            {
+              "title": "계면가락도드리",
+              "page": 13
+            },
+            {
+              "title": "양청도드리",
+              "page": 15
+            },
+            {
+              "title": "우조가락도드리",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "name": "취태평지곡",
+          "fileName": "취태평지곡.pdf",
+          "path": "book/靈山會相/취태평지곡.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/%E9%9D%88%E5%B1%B1%E6%9C%83%E7%9B%B8/%EC%B7%A8%ED%83%9C%ED%8F%89%EC%A7%80%EA%B3%A1.pdf",
+          "sizeBytes": 7478222,
+          "pageCount": 9,
+          "songs": [
+            {
+              "title": "상령산",
+              "page": 1
+            },
+            {
+              "title": "중령산",
+              "page": 2
+            },
+            {
+              "title": "세령산",
+              "page": 3
+            },
+            {
+              "title": "가락덜이",
+              "page": 3
+            },
+            {
+              "title": "상현도드리",
+              "page": 4
+            },
+            {
+              "title": "염불도드리",
+              "page": 4
+            },
+            {
+              "title": "타령",
+              "page": 6
+            },
+            {
+              "title": "군악",
+              "page": 6
+            },
+            {
+              "title": "계면가락도드리",
+              "page": 8
+            },
+            {
+              "title": "양청도드리",
+              "page": 8
+            },
+            {
+              "title": "우조가락도드리",
+              "page": 9
+            }
+          ]
         }
       ]
     },
@@ -4256,7 +4381,7 @@
   ],
   "adminCategories": [],
   "_total": {
-    "categories": 8,
-    "files": 274
+    "categories": 9,
+    "files": 276
   }
 }
