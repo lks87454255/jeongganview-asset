@@ -1,53 +1,2224 @@
 {
  "fileName": "취태평지곡.pdf",
  "totalPages": 9,
- "pageData": {},
- "scoreOnly": true,
  "songs": [
   {
    "title": "상령산",
-   "page": 1
+   "page": 1,
+   "grid": 1
   },
   {
    "title": "중령산",
-   "page": 2
+   "page": 2,
+   "grid": 1
   },
   {
    "title": "세령산",
-   "page": 3
+   "page": 3,
+   "grid": 1
   },
   {
    "title": "가락덜이",
-   "page": 3
+   "page": 3,
+   "grid": 2
   },
   {
    "title": "상현도드리",
-   "page": 4
+   "page": 4,
+   "grid": 1
   },
   {
    "title": "염불도드리",
-   "page": 4
+   "page": 5,
+   "grid": 1
   },
   {
    "title": "타령",
-   "page": 6
+   "page": 6,
+   "grid": 1
   },
   {
    "title": "군악",
-   "page": 6
+   "page": 6,
+   "grid": 3
   },
   {
    "title": "계면가락도드리",
-   "page": 8
+   "page": 8,
+   "grid": 1
   },
   {
    "title": "양청도드리",
-   "page": 8
+   "page": 8,
+   "grid": 4
   },
   {
    "title": "우조가락도드리",
-   "page": 9
+   "page": 9,
+   "grid": 4
   }
  ],
- "note": "김택영 편보 대금보(2025.10.14) 취태평지곡 원본 22~30쪽. 그림 없이 선으로 그린 PDF 라 스캔 분석기로 그리드를 만들지 못해 진행바 없이 쪽만 넘긴다(2026-12-27)."
+ "pageData": {
+  "1": [
+   {
+    "gridId": 1,
+    "cols": 16,
+    "rows": 20,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 12,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 13,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 14,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 15,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 16,
+      "startRow": 1,
+      "endRow": 20
+     }
+    ],
+    "x": 0.0552,
+    "y": 0.1599,
+    "width": 0.8117,
+    "height": 0.7624,
+    "title": "취태평지곡 · 상령산"
+   }
+  ],
+  "2": [
+   {
+    "gridId": 1,
+    "cols": 18,
+    "rows": 20,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 12,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 13,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 14,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 15,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 16,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 17,
+      "startRow": 1,
+      "endRow": 20
+     },
+     {
+      "colIndex": 18,
+      "startRow": 1,
+      "endRow": 20
+     }
+    ],
+    "x": 0.0484,
+    "y": 0.1592,
+    "width": 0.8927,
+    "height": 0.7624,
+    "title": "취태평지곡 · 중령산"
+   }
+  ],
+  "3": [
+   {
+    "gridId": 1,
+    "cols": 14,
+    "rows": 10,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 12,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 13,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 14,
+      "startRow": 1,
+      "endRow": 10
+     }
+    ],
+    "x": 0.0799,
+    "y": 0.1573,
+    "width": 0.8206,
+    "height": 0.3469,
+    "title": "취태평지곡 · 세령산"
+   },
+   {
+    "gridId": 2,
+    "cols": 10,
+    "rows": 10,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 10
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 10
+     }
+    ],
+    "x": 0.3235,
+    "y": 0.5744,
+    "width": 0.574,
+    "height": 0.3469,
+    "title": "취태평지곡 · 가락덜이"
+   }
+  ],
+  "4": [
+   {
+    "gridId": 1,
+    "cols": 1,
+    "rows": 20,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 10
+     }
+    ],
+    "x": 0.8424,
+    "y": 0.1598,
+    "width": 0.0645,
+    "height": 0.7631,
+    "title": "취태평지곡 · 상현도드리"
+   },
+   {
+    "gridId": 2,
+    "cols": 13,
+    "rows": 6,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 12,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 13,
+      "startRow": 1,
+      "endRow": 6
+     }
+    ],
+    "x": 0.0518,
+    "y": 0.1597,
+    "width": 0.7605,
+    "height": 0.2288,
+    "title": "취태평지곡 · 상현도드리"
+   },
+   {
+    "gridId": 3,
+    "cols": 13,
+    "rows": 6,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 12,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 13,
+      "startRow": 1,
+      "endRow": 6
+     }
+    ],
+    "x": 0.0508,
+    "y": 0.427,
+    "width": 0.7622,
+    "height": 0.2287,
+    "title": "취태평지곡 · 상현도드리"
+   },
+   {
+    "gridId": 4,
+    "cols": 8,
+    "rows": 6,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 6
+     }
+    ],
+    "x": 0.3514,
+    "y": 0.6935,
+    "width": 0.4502,
+    "height": 0.2287,
+    "title": "취태평지곡 · 상현도드리"
+   }
+  ],
+  "5": [
+   {
+    "gridId": 1,
+    "cols": 17,
+    "rows": 6,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 12,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 13,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 14,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 15,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 16,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 17,
+      "startRow": 1,
+      "endRow": 6
+     }
+    ],
+    "x": 0.0514,
+    "y": 0.1605,
+    "width": 0.8927,
+    "height": 0.2287,
+    "title": "취태평지곡 · 염불도드리"
+   },
+   {
+    "gridId": 2,
+    "cols": 16,
+    "rows": 6,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 12,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 13,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 14,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 15,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 16,
+      "startRow": 1,
+      "endRow": 6
+     }
+    ],
+    "x": 0.0529,
+    "y": 0.4274,
+    "width": 0.9007,
+    "height": 0.2288,
+    "title": "취태평지곡 · 염불도드리"
+   },
+   {
+    "gridId": 3,
+    "cols": 18,
+    "rows": 6,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 12,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 13,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 14,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 15,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 16,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 17,
+      "startRow": 1,
+      "endRow": 6
+     },
+     {
+      "colIndex": 18,
+      "startRow": 1,
+      "endRow": 6
+     }
+    ],
+    "x": 0.0524,
+    "y": 0.6937,
+    "width": 0.9074,
+    "height": 0.2287,
+    "title": "취태평지곡 · 염불도드리"
+   }
+  ],
+  "6": [
+   {
+    "gridId": 1,
+    "cols": 19,
+    "rows": 12,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 12,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 13,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 14,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 15,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 16,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 17,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 18,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 19,
+      "startRow": 1,
+      "endRow": 12
+     }
+    ],
+    "x": 0.0464,
+    "y": 0.1609,
+    "width": 0.8783,
+    "height": 0.3524,
+    "title": "취태평지곡 · 타령"
+   },
+   {
+    "gridId": 2,
+    "cols": 13,
+    "rows": 12,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 12,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 13,
+      "startRow": 1,
+      "endRow": 12
+     }
+    ],
+    "x": 0.3548,
+    "y": 0.5707,
+    "width": 0.6056,
+    "height": 0.3524,
+    "title": "취태평지곡 · 타령"
+   },
+   {
+    "gridId": 3,
+    "cols": 6,
+    "rows": 12,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 12
+     }
+    ],
+    "x": 0.0517,
+    "y": 0.5707,
+    "width": 0.2599,
+    "height": 0.3524,
+    "title": "취태평지곡 · 군악"
+   }
+  ],
+  "7": [
+   {
+    "gridId": 1,
+    "cols": 21,
+    "rows": 12,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 12,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 13,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 14,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 15,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 16,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 17,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 18,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 19,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 20,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 21,
+      "startRow": 1,
+      "endRow": 12
+     }
+    ],
+    "x": 0.0492,
+    "y": 0.1588,
+    "width": 0.9131,
+    "height": 0.3524,
+    "title": "취태평지곡 · 군악"
+   },
+   {
+    "gridId": 2,
+    "cols": 21,
+    "rows": 12,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 12,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 13,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 14,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 15,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 16,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 17,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 18,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 19,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 20,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 21,
+      "startRow": 1,
+      "endRow": 12
+     }
+    ],
+    "x": 0.0477,
+    "y": 0.5698,
+    "width": 0.9127,
+    "height": 0.3524,
+    "title": "취태평지곡 · 군악"
+   }
+  ],
+  "8": [
+   {
+    "gridId": 1,
+    "cols": 19,
+    "rows": 12,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 12,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 13,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 14,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 15,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 16,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 17,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 18,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 19,
+      "startRow": 1,
+      "endRow": 12
+     }
+    ],
+    "x": 0.0665,
+    "y": 0.0655,
+    "width": 0.8333,
+    "height": 0.2819,
+    "title": "취태평지곡 · 계면가락도드리"
+   },
+   {
+    "gridId": 2,
+    "cols": 20,
+    "rows": 12,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 12,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 13,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 14,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 15,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 16,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 17,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 18,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 19,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 20,
+      "startRow": 1,
+      "endRow": 12
+     }
+    ],
+    "x": 0.0665,
+    "y": 0.3778,
+    "width": 0.882,
+    "height": 0.2819,
+    "title": "취태평지곡 · 계면가락도드리"
+   },
+   {
+    "gridId": 3,
+    "cols": 3,
+    "rows": 12,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 12
+     }
+    ],
+    "x": 0.817,
+    "y": 0.6874,
+    "width": 0.1332,
+    "height": 0.2825,
+    "title": "취태평지곡 · 계면가락도드리"
+   },
+   {
+    "gridId": 4,
+    "cols": 16,
+    "rows": 4,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 12,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 13,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 14,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 15,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 16,
+      "startRow": 1,
+      "endRow": 4
+     }
+    ],
+    "x": 0.0606,
+    "y": 0.6874,
+    "width": 0.7027,
+    "height": 0.1286,
+    "title": "취태평지곡 · 양청도드리"
+   },
+   {
+    "gridId": 5,
+    "cols": 16,
+    "rows": 4,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 12,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 13,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 14,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 15,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 16,
+      "startRow": 1,
+      "endRow": 4
+     }
+    ],
+    "x": 0.0625,
+    "y": 0.8397,
+    "width": 0.7002,
+    "height": 0.1286,
+    "title": "취태평지곡 · 양청도드리"
+   }
+  ],
+  "9": [
+   {
+    "gridId": 1,
+    "cols": 12,
+    "rows": 4,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 12,
+      "startRow": 1,
+      "endRow": 4
+     }
+    ],
+    "x": 0.4607,
+    "y": 0.0662,
+    "width": 0.4872,
+    "height": 0.1286,
+    "title": "취태평지곡 · 양청도드리"
+   },
+   {
+    "gridId": 2,
+    "cols": 11,
+    "rows": 4,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 4
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 4
+     }
+    ],
+    "x": 0.479,
+    "y": 0.2187,
+    "width": 0.4689,
+    "height": 0.1286,
+    "title": "취태평지곡 · 양청도드리"
+   },
+   {
+    "gridId": 3,
+    "cols": 9,
+    "rows": 12,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 5,
+      "startRow": 7,
+      "endRow": 12
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 12
+     }
+    ],
+    "x": 0.0613,
+    "y": 0.0655,
+    "width": 0.3898,
+    "height": 0.2819,
+    "title": "취태평지곡 · 양청도드리"
+   },
+   {
+    "gridId": 4,
+    "cols": 19,
+    "rows": 12,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 12,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 13,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 14,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 15,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 16,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 17,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 18,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 19,
+      "startRow": 7,
+      "endRow": 12
+     }
+    ],
+    "x": 0.0665,
+    "y": 0.3776,
+    "width": 0.8411,
+    "height": 0.2818,
+    "title": "취태평지곡 · 우조가락도드리"
+   },
+   {
+    "gridId": 5,
+    "cols": 17,
+    "rows": 12,
+    "columnConfigs": [
+     {
+      "colIndex": 1,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 2,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 3,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 4,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 5,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 6,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 7,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 8,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 9,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 10,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 12,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 13,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 14,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 15,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 16,
+      "startRow": 1,
+      "endRow": 12
+     },
+     {
+      "colIndex": 17,
+      "startRow": 1,
+      "endRow": 12
+     }
+    ],
+    "x": 0.1368,
+    "y": 0.6876,
+    "width": 0.8086,
+    "height": 0.2819,
+    "title": "취태평지곡 · 우조가락도드리"
+   }
+  ]
+ },
+ "note": "김택영 편보 대금보(2025.10.14) 취태평지곡 원본 22~30쪽. 선으로 그린 PDF 라 선 좌표로 그리드를 만듦: scripts/analyze_vector_jeonggan.py(2026-12-27)."
 }

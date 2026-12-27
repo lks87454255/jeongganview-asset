@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-27T11:20:39Z",
+  "generated": "2026-12-27T11:58:37Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -189,7 +189,7 @@
           "fileName": "다향-단소-Ebm.pdf",
           "path": "book/AI 음원/다향-단소-Ebm.pdf",
           "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EB%8B%A4%ED%96%A5-%EB%8B%A8%EC%86%8C-Ebm.pdf",
-          "sizeBytes": 190869,
+          "sizeBytes": 190871,
           "pageCount": 2,
           "songs": [
             {
@@ -205,7 +205,7 @@
           "fileName": "다향-정악-Cm.pdf",
           "path": "book/AI 음원/다향-정악-Cm.pdf",
           "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EB%8B%A4%ED%96%A5-%EC%A0%95%EC%95%85-Cm.pdf",
-          "sizeBytes": 168556,
+          "sizeBytes": 182805,
           "pageCount": 2,
           "songs": [
             {
@@ -901,7 +901,7 @@
             },
             {
               "title": "염불도드리",
-              "page": 4
+              "page": 5
             },
             {
               "title": "타령",
