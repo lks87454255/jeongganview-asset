@@ -1,14 +1,14 @@
 {
  "version": 1,
- "pdf": "book/AI 음원/달빛에 그려지는-정악-C.pdf",
- "note": "음원: 달빛에그려지는_C_v1.m4a — 업로드/달빛에 그려지는 (연인 OST).mp4 소리를 −14 LUFS 로 맞춤(길이·시각 그대로). 박 시각은 음원 소리 시작에서 마디마다 첫 박을 찾아 잇고 그 사이를 고르게 나눔(마디 ≈3.245초, ♩≈74). 못갖춘마디 첫 음 3.23초, 66마디는 박마다 잼(rit.). scripts/make_dalbit_ost.py --sync",
+ "pdf": "book/AI 음원/달빛에 그려지는-정악-Db.pdf",
+ "note": "음원: 달빛에그려지는_Db_v1.m4a — 업로드/달빛에 그려지는 (연인 OST).mp4 소리를 +1반음 옮기고(rubberband) −14 LUFS 로 맞춤(길이·시각 그대로). 박 시각은 음원 소리 시작에서 마디마다 첫 박을 찾아 잇고 그 사이를 고르게 나눔(마디 ≈3.245초, ♩≈74). 못갖춘마디 첫 음 3.23초, 66마디는 박마다 잼(rit.). scripts/make_dalbit_ost.py --key Db --sync",
  "tracks": [
   {
-   "clipid": "asset:sync-audio/달빛에그려지는_C_v1.m4a",
-   "title": "달빛에 그려지는 (C → A)",
-   "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/sync-audio/%EB%8B%AC%EB%B9%9B%EC%97%90%EA%B7%B8%EB%A0%A4%EC%A7%80%EB%8A%94_C_v1.m4a",
-   "bytes": 7751594,
-   "durationMs": 246974,
+   "clipid": "asset:sync-audio/달빛에그려지는_Db_v1.m4a",
+   "title": "달빛에 그려지는 (D♭ → B♭)",
+   "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/sync-audio/%EB%8B%AC%EB%B9%9B%EC%97%90%EA%B7%B8%EB%A0%A4%EC%A7%80%EB%8A%94_Db_v1.m4a",
+   "bytes": 7792985,
+   "durationMs": 246973,
    "from": {
     "page": 1,
     "grid": 1,
@@ -2088,7 +2088,7 @@
     ],
     [
      242200,
-     246974
+     246973
     ]
    ],
    "anchorSource": "score-audio"

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-27T13:03:53Z",
+  "generated": "2026-12-27T13:18:42Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -5692,18 +5692,32 @@
           "source": "임재원 작곡(악보 사진, 2026-11-14)"
         },
         {
-          "name": "달빛에 그려지는-정악-C",
-          "title": "달빛에 그려지는-정악-C",
-          "fileName": "달빛에 그려지는-정악-C.csv",
-          "path": "sheets/대금율보/csv/외국곡·창작곡/달빛에 그려지는-정악-C.csv",
-          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/sheets/%EB%8C%80%EA%B8%88%EC%9C%A8%EB%B3%B4/csv/%EC%99%B8%EA%B5%AD%EA%B3%A1%C2%B7%EC%B0%BD%EC%9E%91%EA%B3%A1/%EB%8B%AC%EB%B9%9B%EC%97%90%20%EA%B7%B8%EB%A0%A4%EC%A7%80%EB%8A%94-%EC%A0%95%EC%95%85-C.csv",
-          "sizeBytes": 3936,
+          "name": "달빛에 그려지는-정악-Bb",
+          "title": "달빛에 그려지는-정악-Bb",
+          "fileName": "달빛에 그려지는-정악-Bb.csv",
+          "path": "sheets/대금율보/csv/외국곡·창작곡/달빛에 그려지는-정악-Bb.csv",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/sheets/%EB%8C%80%EA%B8%88%EC%9C%A8%EB%B3%B4/csv/%EC%99%B8%EA%B5%AD%EA%B3%A1%C2%B7%EC%B0%BD%EC%9E%91%EA%B3%A1/%EB%8B%AC%EB%B9%9B%EC%97%90%20%EA%B7%B8%EB%A0%A4%EC%A7%80%EB%8A%94-%EC%A0%95%EC%95%85-Bb.csv",
+          "sizeBytes": 3932,
           "beat": "4/4",
           "rows": 16,
           "pages": 2,
-          "sha256": "05d7539770f345043cfc940a2c786f68355ba4123672db8b4373fbe5caf1a964",
+          "sha256": "6008289d8aff79d6308e581392ea2365d96d7c994bb16c406c4713d94149bebf",
           "status": "오선보 판독(2026-12-27)",
-          "source": "달빛에 그려지는 (연인 OST).mp4 피아노 악보 영상(오른손 선율), 정악대금 C → A"
+          "source": "달빛에 그려지는 (연인 OST).mp4 피아노 악보 영상(오른손 선율), 정악대금 B♭ · G"
+        },
+        {
+          "name": "달빛에 그려지는-정악-Db",
+          "title": "달빛에 그려지는-정악-Db",
+          "fileName": "달빛에 그려지는-정악-Db.csv",
+          "path": "sheets/대금율보/csv/외국곡·창작곡/달빛에 그려지는-정악-Db.csv",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/sheets/%EB%8C%80%EA%B8%88%EC%9C%A8%EB%B3%B4/csv/%EC%99%B8%EA%B5%AD%EA%B3%A1%C2%B7%EC%B0%BD%EC%9E%91%EA%B3%A1/%EB%8B%AC%EB%B9%9B%EC%97%90%20%EA%B7%B8%EB%A0%A4%EC%A7%80%EB%8A%94-%EC%A0%95%EC%95%85-Db.csv",
+          "sizeBytes": 3935,
+          "beat": "4/4",
+          "rows": 16,
+          "pages": 2,
+          "sha256": "01e7ed6c431d4513c56a29814deb06595377745d81317fa62405ee69d86fa2cb",
+          "status": "오선보 판독(2026-12-27)",
+          "source": "달빛에 그려지는 (연인 OST).mp4 피아노 악보 영상(오른손 선율), 정악대금 D♭ · B♭"
         },
         {
           "name": "도미부인 中",
@@ -9435,6 +9449,6 @@
   ],
   "_total": {
     "categories": 11,
-    "files": 684
+    "files": 685
   }
 }
