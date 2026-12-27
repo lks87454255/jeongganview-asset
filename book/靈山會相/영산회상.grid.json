@@ -77,7 +77,7 @@
   "1": [
    {
     "gridId": 1,
-    "cols": 10,
+    "cols": 11,
     "rows": 20,
     "columnConfigs": [
      {
@@ -129,11 +129,16 @@
       "colIndex": 10,
       "startRow": 1,
       "endRow": 20
+     },
+     {
+      "colIndex": 11,
+      "startRow": 1,
+      "endRow": 20
      }
     ],
     "x": 0.1039,
     "y": 0.1597,
-    "width": 0.6282,
+    "width": 0.7013,
     "height": 0.763,
     "title": "영산회상 · 상령산"
    }
