@@ -62,7 +62,7 @@
   "1": [
    {
     "gridId": 1,
-    "cols": 16,
+    "cols": 17,
     "rows": 20,
     "columnConfigs": [
      {
@@ -144,11 +144,16 @@
       "colIndex": 16,
       "startRow": 1,
       "endRow": 20
+     },
+     {
+      "colIndex": 17,
+      "startRow": 1,
+      "endRow": 20
      }
     ],
     "x": 0.0552,
     "y": 0.1599,
-    "width": 0.8117,
+    "width": 0.869,
     "height": 0.7624,
     "title": "취태평지곡 · 상령산"
    }
