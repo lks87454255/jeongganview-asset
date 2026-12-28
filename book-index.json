@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-28T05:14:00Z",
+  "generated": "2026-12-28T06:58:57Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -285,7 +285,7 @@
           "fileName": "달빛에 그려지는-정악-Ab.pdf",
           "path": "book/AI 음원/달빛에 그려지는-정악-Ab.pdf",
           "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EB%8B%AC%EB%B9%9B%EC%97%90%20%EA%B7%B8%EB%A0%A4%EC%A7%80%EB%8A%94-%EC%A0%95%EC%95%85-Ab.pdf",
-          "sizeBytes": 274564,
+          "sizeBytes": 274428,
           "pageCount": 2,
           "songs": [
             {
@@ -305,7 +305,7 @@
           "fileName": "달빛에 그려지는-정악-Bb.pdf",
           "path": "book/AI 음원/달빛에 그려지는-정악-Bb.pdf",
           "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EB%8B%AC%EB%B9%9B%EC%97%90%20%EA%B7%B8%EB%A0%A4%EC%A7%80%EB%8A%94-%EC%A0%95%EC%95%85-Bb.pdf",
-          "sizeBytes": 269832,
+          "sizeBytes": 270863,
           "pageCount": 2,
           "songs": [
             {
@@ -325,7 +325,7 @@
           "fileName": "달빛에 그려지는-정악-Db.pdf",
           "path": "book/AI 음원/달빛에 그려지는-정악-Db.pdf",
           "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EB%8B%AC%EB%B9%9B%EC%97%90%20%EA%B7%B8%EB%A0%A4%EC%A7%80%EB%8A%94-%EC%A0%95%EC%95%85-Db.pdf",
-          "sizeBytes": 280888,
+          "sizeBytes": 281920,
           "pageCount": 2,
           "songs": [
             {
