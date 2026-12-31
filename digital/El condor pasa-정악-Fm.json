@@ -4,7 +4,7 @@
  "source_pdf": "digital/민요-빈쪽.pdf",
  "fonts": "noto",
  "uniform_pt": 23.53,
- "note": "El condor pasa(대금 조재수). 정간보 = 조재수 대금교본 El condor pasa 80쪽 원본(율명·시김새는 판독 CSV, 요성 물결선·숨표 꺾쇠는 원본 쪽 그림에서). 음원 = 사용자가 준 녹음(el condor pasa (철새는날아가고).mp3)을 정간보 음높이로 -3.23반음 옮김(녹음 = 정간보 + 3반음 +23센트). 조 Fm(정간보 黃 = E♭4), 정악 카드: 음원 = 정간보 黃 = E♭4 음높이(F m), 산조 카드(El condor pasa-산조-Abm)는 율명·정간 같고 음원만 3반음 위. 코드 진행 12곳(녹음 반주 화음 A♭m 를 정간보 음높이로). scripts/make_jojaesu_cards.py 박자 4/4 로 고침(사용자 지시 2026-11-27: 마디 4정간, 코드는 4정간 마디마다 가장 오래 울리는 화음). 한 열 16정간(4마디)으로 다시 배치(scripts/relayout_rows.py, 2026-11-27).",
+ "note": "El condor pasa(대금 조재수). 정간보 = 조재수 대금교본 El condor pasa 80쪽 원본(율명·시김새는 판독 CSV, 요성 물결선·숨표 꺾쇠는 원본 쪽 그림에서). 음원 = 사용자가 준 녹음(el condor pasa (철새는날아가고).mp3)을 정간보 음높이로 -3.23반음 옮김(녹음 = 정간보 + 3반음 +23센트). 조 Fm(정간보 黃 = E♭4), 정악 카드: 음원 = 정간보 黃 = E♭4 음높이(F m), 산조 카드(El condor pasa-정악-Abm)는 율명·정간 같고 음원만 3반음 위. 코드 진행 12곳(녹음 반주 화음 A♭m 를 정간보 음높이로). scripts/make_jojaesu_cards.py 박자 4/4 로 고침(사용자 지시 2026-11-27: 마디 4정간, 코드는 4정간 마디마다 가장 오래 울리는 화음). 한 열 16정간(4마디)으로 다시 배치(scripts/relayout_rows.py, 2026-11-27).",
  "songs": [
   {
    "title": "El condor pasa",
