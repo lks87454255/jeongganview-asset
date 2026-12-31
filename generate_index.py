@@ -424,6 +424,18 @@ def mp4_duration(path: str):
     return None
 
 
+def file_ver(path: str) -> str:
+    """파일 내용 표시(md5 앞 8자리). 영상·미리보기 주소 끝 ?v= 에 붙인다(2026-12-31 사용자 지시 대응):
+    앱은 받은 영상·미리보기를 주소를 키로 기기에 남겨 두므로, 같은 이름으로 다시 올린 파일도 주소가 바뀌어야 새로 받는다
+    (들녘 길에서-Gm 을 새 원본으로 바꿨는데 기기에 예전 영상이 보였음). GitHub raw·CloudFront 모두 ?v= 를 붙여도 같은 파일을 준다."""
+    import hashlib
+    h = hashlib.md5()
+    with open(path, "rb") as f:
+        for b in iter(lambda: f.read(1 << 20), b""):
+            h.update(b)
+    return h.hexdigest()[:8]
+
+
 def scan_video(video_dir: str) -> dict:
     """video/*-율명.mp4 → video-index.json (앱 YulVideoRepository)"""
     videos = []
@@ -435,7 +447,7 @@ def scan_video(video_dir: str) -> dict:
         item = {
             "fileName": n,
             "title": n[: -len(VIDEO_SUFFIX)],
-            "url": raw_url("video", n),
+            "url": raw_url("video", n) + "?v=" + file_ver(path),
             "size": os.path.getsize(path),
         }
         dur = mp4_duration(path)
@@ -443,7 +455,7 @@ def scan_video(video_dir: str) -> dict:
             item["duration"] = dur
         thumb = n[:-4] + ".jpg"          # 미리보기 그림(make_yul_video.py 가 만듦): <곡>-율명.jpg
         if os.path.isfile(os.path.join(video_dir, thumb)):
-            item["thumb"] = raw_url("video", thumb)
+            item["thumb"] = raw_url("video", thumb) + "?v=" + file_ver(os.path.join(video_dir, thumb))
         videos.append(item)
     return {"generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "videos": videos}
 
