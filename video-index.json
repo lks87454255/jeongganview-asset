@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T08:44:33Z",
+  "generated": "2027-01-01T10:12:03Z",
   "videos": [
     {
       "fileName": "10월의 어느 멋진 날에-Eb-율명.mp4",
@@ -336,6 +336,14 @@
       "size": 2433108,
       "duration": 170.8,
       "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%96%B4%EB%B6%80%EC%9D%98%20%EB%85%B8%EB%9E%98-Gm-%EC%9C%A8%EB%AA%85.jpg?v=e514a93c"
+    },
+    {
+      "fileName": "여러분-Ab-율명.mp4",
+      "title": "여러분-Ab",
+      "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%97%AC%EB%9F%AC%EB%B6%84-Ab-%EC%9C%A8%EB%AA%85.mp4?v=caee174a",
+      "size": 5146893,
+      "duration": 329.3,
+      "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%97%AC%EB%9F%AC%EB%B6%84-Ab-%EC%9C%A8%EB%AA%85.jpg?v=973980b2"
     },
     {
       "fileName": "오빠생각-Eb-율명.mp4",
