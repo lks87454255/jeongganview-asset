@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2027-01-02T05:30:23Z",
+  "generated": "2027-01-02T06:21:10Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -127,6 +127,26 @@
           ],
           "hasSync": true,
           "syncDurationSec": 270
+        },
+        {
+          "name": "고맙소-정악-Db",
+          "fileName": "고맙소-정악-Db.pdf",
+          "path": "book/AI 음원/고맙소-정악-Db.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EA%B3%A0%EB%A7%99%EC%86%8C-%EC%A0%95%EC%95%85-Db.pdf",
+          "sizeBytes": 242821,
+          "pageCount": 2,
+          "songs": [
+            {
+              "title": "고맙소",
+              "page": 1
+            },
+            {
+              "title": "고맙소",
+              "page": 2
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 217
         },
         {
           "name": "고향에 내리는 눈-정악-Eb",
@@ -4502,6 +4522,6 @@
   "adminCategories": [],
   "_total": {
     "categories": 9,
-    "files": 282
+    "files": 283
   }
 }

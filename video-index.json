@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T05:30:24Z",
+  "generated": "2027-01-02T06:21:11Z",
   "videos": [
     {
       "fileName": "10월의 어느 멋진 날에-Eb-율명.mp4",
@@ -24,6 +24,14 @@
       "size": 3789888,
       "duration": 228.5,
       "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/You%20raise%20me%20up-Ab-%EC%9C%A8%EB%AA%85.jpg?v=8577a0cf"
+    },
+    {
+      "fileName": "고맙소-Db-율명.mp4",
+      "title": "고맙소-Db",
+      "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EA%B3%A0%EB%A7%99%EC%86%8C-Db-%EC%9C%A8%EB%AA%85.mp4?v=ed9d4358",
+      "size": 3472017,
+      "duration": 217.0,
+      "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EA%B3%A0%EB%A7%99%EC%86%8C-Db-%EC%9C%A8%EB%AA%85.jpg?v=7a22c0af"
     },
     {
       "fileName": "고요한 밤 거룩한 밤-Eb-율명.mp4",
