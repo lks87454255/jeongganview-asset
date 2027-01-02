@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T10:12:03Z",
+  "generated": "2027-01-02T01:05:19Z",
   "videos": [
     {
       "fileName": "10월의 어느 멋진 날에-Eb-율명.mp4",
@@ -56,14 +56,6 @@
       "size": 3006051,
       "duration": 210.9,
       "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EA%B7%B8%EB%82%A0-Cm-%EC%9C%A8%EB%AA%85.jpg?v=23fc65ee"
-    },
-    {
-      "fileName": "기도하는 여인-Fm-율명.mp4",
-      "title": "기도하는 여인-Fm",
-      "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EA%B8%B0%EB%8F%84%ED%95%98%EB%8A%94%20%EC%97%AC%EC%9D%B8-Fm-%EC%9C%A8%EB%AA%85.mp4?v=a349d978",
-      "size": 2883261,
-      "duration": 184.5,
-      "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EA%B8%B0%EB%8F%84%ED%95%98%EB%8A%94%20%EC%97%AC%EC%9D%B8-Fm-%EC%9C%A8%EB%AA%85.jpg?v=0adacf88"
     },
     {
       "fileName": "꽃순이를 아시나요-Cm-율명.mp4",
@@ -340,10 +332,10 @@
     {
       "fileName": "여러분-Ab-율명.mp4",
       "title": "여러분-Ab",
-      "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%97%AC%EB%9F%AC%EB%B6%84-Ab-%EC%9C%A8%EB%AA%85.mp4?v=caee174a",
-      "size": 5146893,
-      "duration": 329.3,
-      "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%97%AC%EB%9F%AC%EB%B6%84-Ab-%EC%9C%A8%EB%AA%85.jpg?v=973980b2"
+      "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%97%AC%EB%9F%AC%EB%B6%84-Ab-%EC%9C%A8%EB%AA%85.mp4?v=54c3e6b3",
+      "size": 5093434,
+      "duration": 327.8,
+      "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%97%AC%EB%9F%AC%EB%B6%84-Ab-%EC%9C%A8%EB%AA%85.jpg?v=be015922"
     },
     {
       "fileName": "오빠생각-Eb-율명.mp4",
