@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2027-01-02T06:21:10Z",
+  "generated": "2027-01-02T07:52:04Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -791,6 +791,26 @@
           ],
           "hasSync": true,
           "syncDurationSec": 235
+        },
+        {
+          "name": "평양 아줌마-정악-Bb",
+          "fileName": "평양 아줌마-정악-Bb.pdf",
+          "path": "book/AI 음원/평양 아줌마-정악-Bb.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%ED%8F%89%EC%96%91%20%EC%95%84%EC%A4%8C%EB%A7%88-%EC%A0%95%EC%95%85-Bb.pdf",
+          "sizeBytes": 195091,
+          "pageCount": 2,
+          "songs": [
+            {
+              "title": "평양 아줌마",
+              "page": 1
+            },
+            {
+              "title": "평양 아줌마",
+              "page": 2
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 157
         },
         {
           "name": "하망연(何茫然)-정악-Gm",
@@ -4522,6 +4542,6 @@
   "adminCategories": [],
   "_total": {
     "categories": 9,
-    "files": 283
+    "files": 284
   }
 }
