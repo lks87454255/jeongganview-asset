@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2027-01-02T08:01:24Z",
+  "generated": "2027-01-02T08:09:28Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -797,7 +797,7 @@
           "fileName": "평양 아줌마-정악-Bb.pdf",
           "path": "book/AI 음원/평양 아줌마-정악-Bb.pdf",
           "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%ED%8F%89%EC%96%91%20%EC%95%84%EC%A4%8C%EB%A7%88-%EC%A0%95%EC%95%85-Bb.pdf",
-          "sizeBytes": 190923,
+          "sizeBytes": 190539,
           "pageCount": 2,
           "songs": [
             {
