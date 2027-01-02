@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2027-01-02T01:05:18Z",
+  "generated": "2027-01-02T04:12:38Z",
   "owner": "lks87454255",
   "repo": "jeongganview-asset",
   "branch": "main",
@@ -459,6 +459,46 @@
           ],
           "hasSync": true,
           "syncDurationSec": 192
+        },
+        {
+          "name": "송인-정악-Bbm",
+          "fileName": "송인-정악-Bbm.pdf",
+          "path": "book/AI 음원/송인-정악-Bbm.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EC%86%A1%EC%9D%B8-%EC%A0%95%EC%95%85-Bbm.pdf",
+          "sizeBytes": 180320,
+          "pageCount": 2,
+          "songs": [
+            {
+              "title": "송인",
+              "page": 1
+            },
+            {
+              "title": "송인",
+              "page": 2
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 159
+        },
+        {
+          "name": "송인-정악-Cm",
+          "fileName": "송인-정악-Cm.pdf",
+          "path": "book/AI 음원/송인-정악-Cm.pdf",
+          "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/book/AI%20%EC%9D%8C%EC%9B%90/%EC%86%A1%EC%9D%B8-%EC%A0%95%EC%95%85-Cm.pdf",
+          "sizeBytes": 177824,
+          "pageCount": 2,
+          "songs": [
+            {
+              "title": "송인",
+              "page": 1
+            },
+            {
+              "title": "송인",
+              "page": 2
+            }
+          ],
+          "hasSync": true,
+          "syncDurationSec": 159
         },
         {
           "name": "아리랑 & 어메이징 그레이스-크리스탈",
@@ -4462,6 +4502,6 @@
   "adminCategories": [],
   "_total": {
     "categories": 9,
-    "files": 280
+    "files": 282
   }
 }

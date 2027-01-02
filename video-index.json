@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T01:05:19Z",
+  "generated": "2027-01-02T04:12:39Z",
   "videos": [
     {
       "fileName": "10월의 어느 멋진 날에-Eb-율명.mp4",
@@ -272,6 +272,22 @@
       "size": 1365466,
       "duration": 107.5,
       "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%84%9C%ED%8E%B8%EC%A0%9C-%EC%B2%9C%EB%85%84%ED%95%99-Cm-%EC%9C%A8%EB%AA%85.jpg?v=502da4cd"
+    },
+    {
+      "fileName": "송인-Bbm-율명.mp4",
+      "title": "송인-Bbm",
+      "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%86%A1%EC%9D%B8-Bbm-%EC%9C%A8%EB%AA%85.mp4?v=d11935e8",
+      "size": 2394134,
+      "duration": 159.4,
+      "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%86%A1%EC%9D%B8-Bbm-%EC%9C%A8%EB%AA%85.jpg?v=bbee2185"
+    },
+    {
+      "fileName": "송인-Cm-율명.mp4",
+      "title": "송인-Cm",
+      "url": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%86%A1%EC%9D%B8-Cm-%EC%9C%A8%EB%AA%85.mp4?v=b746e48c",
+      "size": 2398135,
+      "duration": 159.3,
+      "thumb": "https://d2gw5tky9d13ec.cloudfront.net/jeongganview-assets/video/%EC%86%A1%EC%9D%B8-Cm-%EC%9C%A8%EB%AA%85.jpg?v=74cd9f48"
     },
     {
       "fileName": "송학사-A-율명.mp4",
